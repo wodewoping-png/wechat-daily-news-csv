@@ -1456,6 +1456,11 @@
     "matches": [],
     "reason": "与央行再贷款政策座谈会相关的金融新闻，无框架内产业对象"
   },
+  "e6aaa879904b0382decb99fb6ff98bd3049eab347da55ce57bbd55f4fd59a90e": {
+    "classified_at": "2026-11-29T07:33:50.766703+00:00",
+    "matches": [],
+    "reason": "新闻为OpenAI与苹果之间的商业机密诉讼纠纷，属企业法律冲突事件，无框架内明确的产业技术对象"
+  },
   "e6ab2e3cbe05e23bfc03e3b0863ec62c877722babd6b44431ce7e543932c14df": {
     "classified_at": "2026-11-06T06:43:18.087416+00:00",
     "matches": [

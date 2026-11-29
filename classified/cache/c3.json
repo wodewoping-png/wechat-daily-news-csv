@@ -1059,6 +1059,32 @@
     "matches": [],
     "reason": "宽基ETF成交量为金融市场行情资讯，无产业技术对象，不在框架内"
   },
+  "c386d27ae43e306763282e3a7c23e98d4b80be4ad21214e90613c27281de8c8c": {
+    "classified_at": "2026-11-29T07:20:22.557962+00:00",
+    "matches": [
+      {
+        "category_id": "C091",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "核心事件为谷歌拟向SpaceX租用更多AI算力及GPU算力集群租赁市场价格走势，对象为计算集群"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.4,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "文中大量涉及GB300、H200、Vera Rubin等GPU芯片代际更替对租价的影响，为次要相关"
+      }
+    ],
+    "reason": "核心事件为谷歌拟向SpaceX租用更多AI算力及GPU算力集群租赁市场价格走势，对象为计算集群"
+  },
   "c3870799f2ba24cea4a528d758d036c50b5af599c2becc260b2a40e9779ea0d9": {
     "classified_at": "2026-11-15T06:53:51.186554+00:00",
     "matches": [

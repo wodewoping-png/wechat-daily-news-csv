@@ -396,6 +396,33 @@
     ],
     "reason": "宁德时代动力及储能电池业绩失速导致股价大跌，核心产业对象为锂电池行业"
   },
+  "0e423fc2004ce41c81a7f01fc9fd423471868a2105f28e05dca20baf1ee50d2f": {
+    "classified_at": "2026-11-29T07:29:58.734399+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心事件为大模型路由（LLM Routing）的成本优化研究EquiRouter，属于AI软件层的系统工程与效率改进"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.4,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "路由对象为大语言模型（如GPT-4等文本模型），涉及模型选择与调用，为支撑性对象"
+      }
+    ],
+    "reason": "核心事件为大模型路由（LLM Routing）的成本优化研究EquiRouter，属于AI软件层的系统工程与效率改进"
+  },
   "0e44cb95af081c6f856646090d2b7b85b9d509a054364da58f13a412d945e064": {
     "classified_at": "2026-11-10T09:24:43.784725+00:00",
     "matches": [

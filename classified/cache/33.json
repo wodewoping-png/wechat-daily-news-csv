@@ -592,6 +592,43 @@
     ],
     "reason": "会议类新闻但有明确产业对象（量子信息），正文内容单薄故置信度适中"
   },
+  "3357de49dbd3d22010b8173cce5cae20f46c9340689887459310a27acca466ba": {
+    "classified_at": "2026-11-29T07:37:41.610897+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心事件为AI智能体Cogentic用于数学发现，属AI4S科学突破"
+      },
+      {
+        "category_id": "C108",
+        "confidence": 0.7,
+        "path": [
+          "通用技术",
+          "基础学科",
+          "数学"
+        ],
+        "reason": "论文内容为整数分解、图论等数学领域研究成果"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "支撑技术为Gemini 4文本大模型驱动的智能体"
+      }
+    ],
+    "reason": "核心事件为AI智能体Cogentic用于数学发现，属AI4S科学突破"
+  },
   "335a8f5b237937fc9e75a22510783bef91d2649be46703dab155fd031b0b02f8": {
     "classified_at": "2026-11-02T07:10:18.193296+00:00",
     "matches": [

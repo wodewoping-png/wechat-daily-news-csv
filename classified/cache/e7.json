@@ -760,6 +760,33 @@
     ],
     "reason": "核心事件为全固态电池设备订单与产业化进程，主产业对象是固态电池"
   },
+  "e7569889d66b859a2c23d219a5cb173ea6173e805514437c2ddf71d8dd14e911": {
+    "classified_at": "2026-11-29T07:29:20.457292+00:00",
+    "matches": [
+      {
+        "category_id": "C086",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "核心事件为开源原生多模态决策模型（Karpo Decision 31B/27B Act），带视觉编码器处理网页截图，支撑浏览器Agent"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "文章详细描述模型训练策略、checkpoint参数平均、评测基准构建等AI工程改进内容"
+      }
+    ],
+    "reason": "核心事件为开源原生多模态决策模型（Karpo Decision 31B/27B Act），带视觉编码器处理网页截图，支撑浏览器Agent"
+  },
   "e759277be34c884c0f858ba28b73486c59a54a4499e9bf38eced9953887b57d3": {
     "classified_at": "2026-10-19T13:54:35.736703+00:00",
     "matches": [
