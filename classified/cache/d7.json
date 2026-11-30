@@ -2323,5 +2323,22 @@
       }
     ],
     "reason": "新闻核心对象为稀土（钇）出口管制与储备，属稀土产业链的贸易与供应问题"
+  },
+  "d7fe7f6bed2c871aaf3e13d8a178efa0cbcf48ea7d851995ee600c2a6fec551f": {
+    "classified_at": "2026-11-30T19:56:12.350327+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件为Anthropic、OpenAI等前沿AI大模型在数学与密码学难题（VP≠VNP等）上的潜在突破及其安全影响，主体是底座大模型能力"
+      }
+    ],
+    "reason": "核心事件为Anthropic、OpenAI等前沿AI大模型在数学与密码学难题（VP≠VNP等）上的潜在突破及其安全影响，主体是底座大模型能力"
   }
 }
