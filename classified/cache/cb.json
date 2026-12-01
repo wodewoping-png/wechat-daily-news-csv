@@ -1851,6 +1851,32 @@
     ],
     "reason": "谷歌发布Gemini 4 Hydrogen底座大模型并搭载搜索，腾讯混元推出实时语音模型Hy Realtime，均为多模态大模型能力进展"
   },
+  "cbbfeb08b2dba98cb32958f318ab317faf7d350a7f7a2fb1cefcdf9c1422a447": {
+    "classified_at": "2026-12-01T16:28:08.502794+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "核心是朗矽科技以半导体工艺研发量产硅基无源器件（硅电容/电阻/电感），属AI硬件层的半导体产业"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "产品主要服务于CPU/GPU大算力芯片的近芯去耦与供电，AI芯片为重要应用对象"
+      }
+    ],
+    "reason": "核心是朗矽科技以半导体工艺研发量产硅基无源器件（硅电容/电阻/电感），属AI硬件层的半导体产业"
+  },
   "cbc15d60685b9b80627d1bb0f1e946abe97445bb84c50712d0f7f1879db3d19e": {
     "classified_at": "2026-11-06T07:21:59.779707+00:00",
     "matches": [
