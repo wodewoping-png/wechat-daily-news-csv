@@ -1309,6 +1309,43 @@
     ],
     "reason": "核心为钙钛矿光伏组件封装材料技术突破，直接服务钙钛矿太阳能电池产业化，主分类为光伏"
   },
+  "78ad1ef4eba578baefee5450652b4909c0c99802d13179a1aedf222c43c1075b": {
+    "classified_at": "2026-12-02T22:11:41.415900+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心事件为DeepMind开源生物模型CellGemma，用AI预测细胞对药物反应并支撑CAR-T抗癌虚拟筛选，是典型的AI for Science应用"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "模型基于Gemma文本大模型架构改造，将基因定制为词元以语言模型方式建模细胞状态"
+      },
+      {
+        "category_id": "C111",
+        "confidence": 0.65,
+        "path": [
+          "通用技术",
+          "基础学科",
+          "医学&生物学"
+        ],
+        "reason": "应用场景为癌细胞耐药机制、CAR-T免疫疗法与药物筛选，属医学生物学领域"
+      }
+    ],
+    "reason": "核心事件为DeepMind开源生物模型CellGemma，用AI预测细胞对药物反应并支撑CAR-T抗癌虚拟筛选，是典型的AI for Science应用"
+  },
   "78ad2f077c33f1e28efe8713aafbbde43f633952571f2d67897cb484a9c2fc0e": {
     "classified_at": "2026-11-03T15:33:09.396922+00:00",
     "matches": [
