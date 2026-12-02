@@ -15,6 +15,7 @@ from scripts.generate_cross_repo_trend import (
     call_zai,
     generate_one,
     load_news_monthly,
+    monthly_evidence,
     resolve_month,
     resolve_week,
 )
@@ -92,6 +93,19 @@ class CrossRepoTrendTests(unittest.TestCase):
             self.assertIn("跨来源 AI 趋势周度报告：2026-W29", report)
             self.assertIn("测试趋势", report)
             self.assertIn("glm-5.2", report)
+
+    def test_monthly_sampling_balances_sectors_and_month_thirds(self):
+        rows = [dict(title=f"{field}验证{day}", published_at=f"2026-11-{day:02}",
+                     url=f"https://example.org/{field}/{day}", content="证据",
+                     industry_primary_path=f"分类 > {field}")
+                for field, days in [("甲", range(1, 31)), ("乙", [2, 14, 30])]
+                for day in days]
+        result = monthly_evidence(rows + [rows[0], dict(rows[0], published_at="2026-10-31")], "2026-11", 6)
+        self.assertIn("去重记录 33 条；入模样本 6 条", result)
+        for field in ("甲", "乙"):
+            lines = [line for line in result.splitlines() if line.startswith(field + " |")]
+            self.assertEqual(len(lines), 3)
+            self.assertEqual({(int(line.split(" | ")[1][-2:])-1)//10 for line in lines}, {0, 1, 2})
 
     def test_monthly_workbook_reader(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:

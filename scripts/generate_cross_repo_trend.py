@@ -4,10 +4,11 @@ import argparse
 import csv
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.request
-from collections import Counter
+from collections import Counter, defaultdict, deque
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -133,7 +134,7 @@ def load_news_weekly(path: Path) -> str:
     return format_news_rows(rows)
 
 
-def load_news_monthly(path: Path) -> str:
+def load_news_monthly(path: Path, slug: str | None = None) -> str:
     if not path.exists():
         raise FileNotFoundError(f"news-spider monthly summary not found: {path}")
     workbook = load_workbook(path, read_only=True, data_only=True)
@@ -151,7 +152,69 @@ def load_news_monthly(path: Path) -> str:
         workbook.close()
     if not rows:
         raise ValueError(f"news-spider monthly summary is empty: {path}")
-    return format_news_rows(rows)
+    return monthly_evidence(rows, slug) if slug else format_news_rows(rows)
+
+
+def read_daily(paths):
+    for path in paths:
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.DictReader(handle)
+            if not {"title", "url"}.issubset(reader.fieldnames or []):
+                raise ValueError(f"Invalid daily CSV: {path}")
+            yield from reader
+
+
+def monthly_evidence(rows, slug, limit=150):
+    # Scan all records; budget evidence across subjects before allocating extras.
+    buckets = defaultdict(lambda: defaultdict(list))
+    counts = Counter()
+    seen = set()
+    for r in rows:
+        day = (r.get("publish_time") or r.get("published_at") or "")[:10]
+        title, url = r.get("title", "").strip(), r.get("url", "").strip()
+        if not re.fullmatch(re.escape(slug) + r"-[0-9]{2}", day) or not title:
+            continue
+        key = url or (title, day)
+        if key in seen:
+            continue
+        seen.add(key)
+        path = r.get("主分类路径") or r.get("industry_primary_path") or ""
+        field = (path.split(">")[-1].strip() if path not in ("未分类", "待复核") else "") or r.get("domain") or "未归类"
+        counts[field] += 1
+        if not url.startswith(("https://", "http://")):
+            continue
+        source = r.get("account_name") or r.get("source_name") or ""
+        body = make_excerpt(r.get("clean_text") or r.get("content"), 150)
+        score = (bool(body), bool(re.search(r"并网|投运|交付|验证|认证|试验|投产|发布|launch|commission",title,re.I)), bool(re.search(r"[0-9]",title)))
+        part = min((int(day[-2:]) - 1) // 10, 2)
+        buckets[field][part].append((score,day,title,source,url,body))
+    queues = {}
+    for field, groups in buckets.items():
+        parts = [deque(sorted(g, reverse=True)) for _,g in sorted(groups.items())]
+        queue = deque()
+        while any(parts):
+            for part in parts:
+                if part:
+                    queue.append(part.popleft())
+        queues[field] = queue
+    selected = []
+    titles = set()
+    while len(selected) < limit and any(queues.values()):
+        for field, _ in counts.most_common():
+            queue = queues.get(field)
+            while queue:
+                _,day,title,source,url,body = queue.popleft()
+                normalized = re.sub(r"\s+", "", title).casefold()
+                if normalized not in titles:
+                    titles.add(normalized)
+                    selected.append(f"{field} | {day} | {source} | [{title}]({url}) | {body}")
+                    break
+            if len(selected) >= limit:
+                break
+    if not selected:
+        raise ValueError(f"No linkable monthly evidence for {slug}")
+    return (f"当月已扫描去重记录 {len(seen)} 条；入模样本 {len(selected)} 条。分类记录数（非事件数）："
+            + "、".join(f"{k}:{n}" for k,n in counts.most_common()) + "\n" + "\n".join(selected))
 
 
 def render_prompt(template_path: Path, replacements: dict[str, str]) -> str:
@@ -175,7 +238,7 @@ def extract_zai_text(payload: dict) -> str:
     return content.strip() if isinstance(content, str) else ""
 
 
-def call_zai(prompt: str) -> tuple[str, str]:
+def call_zai(prompt: str, max_tokens: int = 5000) -> tuple[str, str]:
     api_key = os.getenv("ZAI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("ZAI_API_KEY is required for cross-repository AI trend reports")
@@ -192,7 +255,7 @@ def call_zai(prompt: str) -> tuple[str, str]:
         ],
         "thinking": {"type": "disabled"},
         "temperature": 0.3,
-        "max_tokens": 5000,
+        "max_tokens": max_tokens,
         "stream": False,
     }
     request = urllib.request.Request(
@@ -245,30 +308,29 @@ def generate_one(
     dry_run: bool = False,
 ) -> Path | None:
     wechat_path, news_path, output_path = source_paths(period, slug, wechat_root, news_root)
-    wechat_summary = compact_wechat_report(wechat_path)
-    news_input = news_path.relative_to(news_root).as_posix()
-    if period == "month" and not news_path.exists():
-        rows = []
-        seen = set()
-        day = start
-        while day <= end:
-            daily = news_root / "data" / f"articles-{day}.csv"
-            with daily.open(encoding="utf-8-sig", newline="") as handle:
-                reader = csv.DictReader(handle)
-                if not {"published_at", "title", "url"}.issubset(reader.fieldnames or []):
-                    raise ValueError(f"Invalid daily news CSV: {daily}")
-                for row in reader:
-                    key = row["url"] or (row["title"], row["published_at"])
-                    if row["published_at"][:7] == slug and row["title"] and key not in seen:
-                        seen.add(key)
-                        rows.append(row)
-            day += timedelta(days=1)
-        if not rows:
-            raise ValueError(f"No dated news articles for {slug}")
-        news_summary = format_news_rows(rows)
-        news_input = f"data/articles-{slug}-DD.csv ({start} .. {end})"
+    if period == "month":
+        def wechat_inputs(day):
+            name = f"{day}.csv"
+            classified = wechat_root / "classified/daily" / name
+            return classified if classified.exists() else wechat_root / "csv" / name
+
+        dates = [start + timedelta(days=n) for n in range((end - start).days + 1)]
+        wx_paths = [wechat_inputs(day) for day in dates]
+        wechat_summary = monthly_evidence(read_daily(wx_paths), slug)
+        wx_source = "、".join(sorted({p.parent.relative_to(wechat_root).as_posix() for p in wx_paths}))
+        wechat_input = f"{wx_source} ({start} .. {end})"
+        daily_news = [news_root / "data" / f"articles-{day}.csv" for day in dates]
+        if all(p.is_file() for p in daily_news) or not news_path.exists():
+            news_summary = monthly_evidence(read_daily(daily_news), slug)
+            news_input = f"data/articles-{slug}-DD.csv ({start} .. {end})"
+        else:
+            news_summary = load_news_monthly(news_path, slug)
+            news_input = news_path.relative_to(news_root).as_posix()
     else:
-        news_summary = load_news_weekly(news_path) if period == "week" else load_news_monthly(news_path)
+        wechat_summary = compact_wechat_report(wechat_path)
+        wechat_input = wechat_path.relative_to(wechat_root).as_posix()
+        news_input = news_path.relative_to(news_root).as_posix()
+        news_summary = load_news_weekly(news_path)
     prompt = render_prompt(
         template_path,
         {
@@ -280,12 +342,12 @@ def generate_one(
     )
     if dry_run:
         print(
-            f"Validated {period} {slug}: wechat={wechat_path}, news={news_input}, "
+            f"Validated {period} {slug}: wechat={wechat_input}, news={news_input}, "
             f"prompt_chars={len(prompt)}"
         )
         return None
 
-    analysis, model = call_zai(prompt)
+    analysis, model = call_zai(prompt, max_tokens=9000 if period == "month" else 5000)
     period_label = "周度" if period == "week" else "月度"
     lines = [
         f"# 跨来源 AI 趋势{period_label}报告：{slug}",
@@ -300,7 +362,7 @@ def generate_one(
         "",
         "## 输入文件",
         "",
-        f"- `wechat-daily-news-csv/{wechat_path.relative_to(wechat_root).as_posix()}`",
+        f"- `wechat-daily-news-csv/{wechat_input}`",
         f"- `news-spider/{news_input}`",
         "",
     ]
