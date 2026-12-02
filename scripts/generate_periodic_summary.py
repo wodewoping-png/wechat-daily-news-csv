@@ -376,6 +376,9 @@ def build_markdown_report(
             by_day.setdefault(day, []).append(article)
         lines.extend(["## 按日期归档", ""])
         for day in sorted(by_day, reverse=True):
+            if period == "monthly" and day != "日期未知":
+                lines.append(f"- [{day}](../../csv/{day}.csv)：{len(by_day[day])} 篇")
+                continue
             lines.extend([f"### {day}", ""])
             for article in by_day[day]:
                 title = markdown_title(article.get("title", ""))
@@ -395,7 +398,7 @@ def generate_period(
     allow_missing: bool = False,
     today: date | None = None,
     include_ai: bool = True,
-) -> tuple[Path, Path]:
+) -> tuple[Path | None, Path]:
     if period == "weekly":
         start_date, end_date, slug = resolve_week_range(value, today=today)
         period_name = "周报"
@@ -406,9 +409,10 @@ def generate_period(
         raise ValueError(f"Unsupported period: {period}")
 
     articles, missing_dates = load_articles(repo_root, start_date, end_date, allow_missing)
-    csv_path = repo_root / "csv" / period / f"{slug}.csv"
+    csv_path = repo_root / "csv" / period / f"{slug}.csv" if period == "weekly" else None
     report_path = repo_root / "reports" / period / f"{slug}.md"
-    write_rollup_csv(articles, csv_path)
+    if csv_path is not None:
+        write_rollup_csv(articles, csv_path)
 
     account_counter = Counter(source_name(article) for article in articles)
     tag_counter: Counter[str] = Counter()
@@ -459,7 +463,7 @@ def main(argv: list[str] | None = None) -> int:
         csv_path, report_path = generate_period(
             repo_root, internal_period, value, allow_missing=args.allow_missing
         )
-        print(f"Generated {internal_period} outputs: {csv_path} and {report_path}")
+        print(f"Generated {internal_period}: {report_path}" + (f" and {csv_path}" if csv_path else ""))
     return 0
 
 

@@ -14,7 +14,6 @@ Weekly and monthly rollups, when published, are stored here:
 
 ```text
 csv/weekly/YYYY-Www.csv
-csv/monthly/YYYY-MM.csv
 reports/weekly/YYYY-Www.md
 reports/monthly/YYYY-MM.md
 ```
@@ -50,7 +49,7 @@ Empty daily CSV files are blocked from automatic publication unless an operator 
 
 ## Published Fields
 
-New daily, weekly and monthly article CSVs omit `digest` and retain `clean_text`. Legacy digest-only rows use that text as a fallback when read or republished. Historical archives are preserved. The public ingestion workflow also removes the redundant column from legacy-format future uploads.
+New daily and weekly article CSVs omit `digest` and retain `clean_text`. Legacy digest-only rows use that text as a fallback when read or republished. Historical archives are preserved. The public ingestion workflow also removes the redundant column from legacy-format future uploads.
 
 The CSV files include article metadata, source account, publish time, digest, original URL, and cleaned text fields produced by the local pipeline.
 
@@ -69,7 +68,7 @@ Daily news is semantically classified with **glm-5.3-flash** against the uploade
 This repository generates periodic summaries directly from its own `csv/YYYY-MM-DD.csv` files. It does not need the crawler's private SQLite database.
 
 - Weekly: after daily CSV publication, automatically publish completed Monday-Sunday weeks when all seven source files exist; Monday-Wednesday 14:23 Beijing time remains a backup check.
-- Monthly: the first day of each month at 08:50 Beijing time, covering the previous calendar month.
+- Monthly: the first day of each month at 08:50 Beijing time, covering the previous calendar month. Publish only Markdown; daily records remain linked in the report and historical monthly CSVs are retained.
 - Manual: open **Actions → periodic-summary → Run workflow** and choose week, month, or both.
 
 The generator fails if a daily CSV in the requested period is missing, preventing an incomplete report from being published silently. An explicitly partial local report can be generated with `--allow-missing`.
@@ -103,4 +102,4 @@ The `cross-repo-ai-trend-summary` workflow combines matching weekly/monthly summ
 - Required secret: `ZAI_API_KEY`
 - Replaceable prompt template: `templates/cross-repo-trend-prompt.md`
 
-The workflow stops when either upstream summary is missing. The current prompt is a provisional structure and can be replaced after the final report template is provided, while keeping the workflow and source-loading logic unchanged.
+If the news-spider monthly workbook is absent, the monthly trend uses the matching daily news CSVs (one file required for every calendar day). The current prompt is a provisional structure and can be replaced after the final report template is provided, while keeping the workflow and source-loading logic unchanged.

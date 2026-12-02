@@ -246,7 +246,29 @@ def generate_one(
 ) -> Path | None:
     wechat_path, news_path, output_path = source_paths(period, slug, wechat_root, news_root)
     wechat_summary = compact_wechat_report(wechat_path)
-    news_summary = load_news_weekly(news_path) if period == "week" else load_news_monthly(news_path)
+    news_input = news_path.relative_to(news_root).as_posix()
+    if period == "month" and not news_path.exists():
+        rows = []
+        seen = set()
+        day = start
+        while day <= end:
+            daily = news_root / "data" / f"articles-{day}.csv"
+            with daily.open(encoding="utf-8-sig", newline="") as handle:
+                reader = csv.DictReader(handle)
+                if not {"published_at", "title", "url"}.issubset(reader.fieldnames or []):
+                    raise ValueError(f"Invalid daily news CSV: {daily}")
+                for row in reader:
+                    key = row["url"] or (row["title"], row["published_at"])
+                    if row["published_at"][:7] == slug and row["title"] and key not in seen:
+                        seen.add(key)
+                        rows.append(row)
+            day += timedelta(days=1)
+        if not rows:
+            raise ValueError(f"No dated news articles for {slug}")
+        news_summary = format_news_rows(rows)
+        news_input = f"data/articles-{slug}-DD.csv ({start} .. {end})"
+    else:
+        news_summary = load_news_weekly(news_path) if period == "week" else load_news_monthly(news_path)
     prompt = render_prompt(
         template_path,
         {
@@ -258,7 +280,7 @@ def generate_one(
     )
     if dry_run:
         print(
-            f"Validated {period} {slug}: wechat={wechat_path}, news={news_path}, "
+            f"Validated {period} {slug}: wechat={wechat_path}, news={news_input}, "
             f"prompt_chars={len(prompt)}"
         )
         return None
@@ -279,7 +301,7 @@ def generate_one(
         "## 输入文件",
         "",
         f"- `wechat-daily-news-csv/{wechat_path.relative_to(wechat_root).as_posix()}`",
-        f"- `news-spider/{news_path.relative_to(news_root).as_posix()}`",
+        f"- `news-spider/{news_input}`",
         "",
     ]
     output_path.parent.mkdir(parents=True, exist_ok=True)

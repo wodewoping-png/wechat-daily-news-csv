@@ -71,6 +71,16 @@ class PeriodicSummaryTests(unittest.TestCase):
             self.assertIn("文章数量：7", report)
             self.assertIn("测试来源: 7 篇", report)
 
+    def test_month_only_publishes_markdown(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            for i in range(30):
+                write_daily_csv(root, date(2026, 11, i + 1), i)
+            csv_path, md = generate_period(root, "monthly", "2026-11", include_ai=False)
+            self.assertIsNone(csv_path)
+            self.assertFalse((root / "csv/monthly").exists())
+            self.assertIn("文章数量：30", md.read_text(encoding="utf-8"))
+
     def test_missing_daily_csv_fails_closed(self) -> None:
         with tempfile.TemporaryDirectory() as temp_dir:
             with self.assertRaises(FileNotFoundError):
