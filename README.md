@@ -20,6 +20,15 @@ reports/monthly/YYYY-MM.md
 
 ## Collection Quality Monitoring
 
+### 自动补抓
+
+查看[补抓台账](quality/backfill/state.json)可核对每次尝试、结果以及各发布日期实际新增了多少篇。补抓在上游定时抓取结束后检查，北京时间 13:15 再检查一次；同一对象每天最多尝试一次。
+
+- **日文件缺失或无有效文章**：发现当天登记，从次日开始连续最多 3 天，日期、标题、渠道和链接校验通过才算找回。
+- **渠道超过停更阈值**：从检测当日开始连续最多 3 天，按渠道和历史名称回查，自上一次观测发文后找回的文章，按北京时间发文日去重写回对应 CSV。暂停监测的渠道不参与。同一段停更到期不会重复开单。
+- 台账的 `recovered` 表示已找到，`exhausted` 表示窗口已过，`no_match` 表示本次未找到，`source_error` 表示有上游查询失败。未找到不等于公众号没有发文。
+
+
 ### Continuous account monitoring
 
 The channel inventory merges the uploaded 163-account list with accounts discovered in every daily CSV. It updates automatically, records daily observed post counts and unknown/missing-data states, detects suspected interruptions, and maintains one GitHub issue with current incidents and repair suggestions.
