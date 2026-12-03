@@ -6,8 +6,13 @@
       "after": "2026-10-23",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -24,8 +29,13 @@
       "after": "2026-11-22",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -42,8 +52,13 @@
       "after": "2026-11-26",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -60,8 +75,13 @@
       "after": "2026-11-29",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -78,8 +98,13 @@
       "after": "2026-11-27",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -96,8 +121,13 @@
       "after": "2026-11-06",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -114,8 +144,13 @@
       "after": "2026-11-05",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -132,8 +167,13 @@
       "after": "2026-11-21",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -150,8 +190,13 @@
       "after": "2026-11-27",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -168,8 +213,13 @@
       "after": "2026-11-21",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -186,8 +236,13 @@
       "after": "2026-07-24",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -204,8 +259,13 @@
       "after": "2026-10-30",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
@@ -222,8 +282,13 @@
       "after": "2026-11-27",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-03",
-          "result": "reserved",
+          "errors": [
+            "21C API:CalledProcessError",
+            "RIOnews API:CalledProcessError"
+          ],
+          "result": "source_error",
           "run": "47028472867:1"
         }
       ],
