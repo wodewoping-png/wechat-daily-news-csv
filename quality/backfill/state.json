@@ -1,0 +1,259 @@
+{
+  "archive_start": "2026-06-15",
+  "channel_only_dates": [],
+  "jobs": {
+    "channel:wx:MzA3MDYzNjY1Ng==:2026-10-23": {
+      "after": "2026-10-23",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzA3MDYzNjY1Ng==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "罐坛情缘",
+      "status": "pending",
+      "threshold": 8,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzA5Mjg4MDczMw==:2026-11-22": {
+      "after": "2026-11-22",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzA5Mjg4MDczMw==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "SMM固态电池",
+      "status": "pending",
+      "threshold": 9,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzAwMDE3Njk0OA==:2026-11-26": {
+      "after": "2026-11-26",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzAwMDE3Njk0OA==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "化学进展",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzI2NDE0Mjc1Ng==:2026-11-29": {
+      "after": "2026-11-29",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzI2NDE0Mjc1Ng==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "JEnergyChem",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzI4NTE0MTI5MQ==:2026-11-27": {
+      "after": "2026-11-27",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzI4NTE0MTI5MQ==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "地热能在线",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzI4ODczODU1Mg==:2026-11-06": {
+      "after": "2026-11-06",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzI4ODczODU1Mg==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "标准化战略研究",
+      "status": "pending",
+      "threshold": 9,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzIyMzYxNDEzMg==:2026-11-05": {
+      "after": "2026-11-05",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzIyMzYxNDEzMg==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "未来智库",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzUyMzk5OTg3Ng==:2026-11-21": {
+      "after": "2026-11-21",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzUyMzk5OTg3Ng==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "科研云平台",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:Mzg2MjYwMjM0MQ==:2026-11-27": {
+      "after": "2026-11-27",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:Mzg2MjYwMjM0MQ==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "SOFC-SOEC-氢能技术",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:Mzg2Mjg2NDExNQ==:2026-11-21": {
+      "after": "2026-11-21",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:Mzg2Mjg2NDExNQ==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "钠电材料",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-05"
+    },
+    "channel:wx:Mzg3OTY0MDk1MQ==:2026-07-24": {
+      "after": "2026-07-24",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:Mzg3OTY0MDk1MQ==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "能斯特新能源情报局",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-05"
+    },
+    "channel:wx:Mzk0NTMxNTMyNA==:2026-10-30": {
+      "after": "2026-10-30",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:Mzk0NTMxNTMyNA==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "集邦固态电池",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "channel:wx:MzkwMTYxMzY2MA==:2026-11-27": {
+      "after": "2026-11-27",
+      "attempts": [
+        {
+          "day": "2026-12-03",
+          "result": "reserved",
+          "run": "47028472867:1"
+        }
+      ],
+      "channel": "wx:MzkwMTYxMzY2MA==",
+      "detected": "2026-12-03",
+      "first": "2026-12-03",
+      "kind": "channel",
+      "name": "芯联汇",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-05"
+    },
+    "file:2026-08-07": {
+      "attempts": [],
+      "date": "2026-08-07",
+      "detected": "2026-12-03",
+      "first": "2026-12-04",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-06"
+    },
+    "file:2026-08-08": {
+      "attempts": [],
+      "date": "2026-08-08",
+      "detected": "2026-12-03",
+      "first": "2026-12-04",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-06"
+    }
+  },
+  "version": 1
+}
