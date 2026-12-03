@@ -490,6 +490,11 @@
     ],
     "reason": "讲座主题为AI辅助科研数据与科学机制的可视化绘图，属于AI for Science的应用培训"
   },
+  "ea2f023bb708ccc7490d67c6665c15517969a4d3e3fd5cb68aca17ddf690719a": {
+    "classified_at": "2026-12-03T04:09:38.960118+00:00",
+    "matches": [],
+    "reason": "股市行情快讯，仅列举高位股跌停个股，无具体产业技术对象"
+  },
   "ea32a4a2f9fc5332bd5feb0eaba8e96be6c5812162b7247af0b88a58dfb13e7f": {
     "classified_at": "2026-11-04T06:58:32.466892+00:00",
     "matches": [
@@ -725,6 +730,11 @@
     "classified_at": "2026-11-14T07:06:36.830405+00:00",
     "matches": [],
     "reason": "该文为直播预告，主题是AI城市/CityAI的城市智能理论讨论，框架中无智慧城市或城市AI对应分类，AI相关类别指底座大模型、芯片等具体技术对象，均不匹配"
+  },
+  "ea3ed1f8790894bfc53c1e5ae858edb49313d5f1a78f19cf7b4ddabd957f4363": {
+    "classified_at": "2026-12-03T03:59:21.333103+00:00",
+    "matches": [],
+    "reason": "伊朗恐怖袭击治安事件报道，不含框架内产业对象"
   },
   "ea3f55ab5e60efaa1a69575277bfd2a12e2669eaa33298cabe6c19436bb3af2a": {
     "classified_at": "2026-11-15T06:57:36.234058+00:00",

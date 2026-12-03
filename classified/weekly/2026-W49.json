@@ -1,6 +1,6 @@
 {
   "articles": 1843,
-  "classification_complete": false,
+  "classification_complete": true,
   "complete": false,
   "daily_fingerprints": {
     "2026-11-30": "fe25ba8b5c60554e0a47f4fc8e741a6bfb043ad1921fc97b9f22ed075cf19233",
@@ -18,15 +18,12 @@
     "2026-12-06"
   ],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [
-    "2026-12-01"
-  ],
+  "pending_classification_dates": [],
   "start": "2026-11-30",
   "statuses": {
-    "不在框架内": 311,
-    "已分类": 745,
-    "待分类": 666,
-    "待复核": 121
+    "不在框架内": 468,
+    "已分类": 1186,
+    "待复核": 189
   },
   "taxonomy_version": "2026-10-16",
   "week": "2026-W49"
