@@ -14,6 +14,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzA3MDYzNjY1Ng==",
@@ -37,6 +42,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzA5Mjg4MDczMw==",
@@ -60,6 +70,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -83,6 +98,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzI2NDE0Mjc1Ng==",
@@ -106,6 +126,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -136,7 +161,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "标准化战略研究",
-      "status": "pending",
+      "observed": "2026-12-03",
+      "resolved": "2026-12-04",
+      "status": "recovered",
       "threshold": 9,
       "until": "2026-12-05"
     },
@@ -152,6 +179,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzIyMzYxNDEzMg==",
@@ -162,6 +194,24 @@
       "status": "pending",
       "threshold": 3,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzU2NTEwMTg0OQ==:2026-11-27": {
+      "after": "2026-11-27",
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
+      "channel": "wx:MzU2NTEwMTg0OQ==",
+      "detected": "2026-12-04",
+      "first": "2026-12-04",
+      "kind": "channel",
+      "name": "第一锂电网",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-06"
     },
     "channel:wx:MzUyMzk5OTg3Ng==:2026-11-21": {
       "after": "2026-11-21",
@@ -175,6 +225,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:MzUyMzk5OTg3Ng==",
@@ -198,6 +253,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -221,6 +281,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:Mzg2Mjg2NDExNQ==",
@@ -244,6 +309,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:Mzg3OTY0MDk1MQ==",
@@ -254,6 +324,42 @@
       "status": "pending",
       "threshold": 6,
       "until": "2026-12-05"
+    },
+    "channel:wx:Mzg4NTExMDU4NQ==:2026-11-18": {
+      "after": "2026-11-18",
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
+      "channel": "wx:Mzg4NTExMDU4NQ==",
+      "detected": "2026-12-04",
+      "first": "2026-12-04",
+      "kind": "channel",
+      "name": "电化学能源",
+      "status": "pending",
+      "threshold": 15,
+      "until": "2026-12-06"
+    },
+    "channel:wx:Mzg4NTY0OTk5OA==:2026-11-18": {
+      "after": "2026-11-18",
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
+      "channel": "wx:Mzg4NTY0OTk5OA==",
+      "detected": "2026-12-04",
+      "first": "2026-12-04",
+      "kind": "channel",
+      "name": "CSSD气候变化工作委员会",
+      "status": "pending",
+      "threshold": 15,
+      "until": "2026-12-06"
     },
     "channel:wx:Mzk0NTMxNTMyNA==:2026-10-30": {
       "after": "2026-10-30",
@@ -267,6 +373,11 @@
           ],
           "result": "source_error",
           "run": "47028472867:1"
+        },
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
         }
       ],
       "channel": "wx:Mzk0NTMxNTMyNA==",
@@ -297,26 +408,58 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "芯联汇",
-      "status": "pending",
+      "observed": "2026-12-03",
+      "resolved": "2026-12-04",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
+    "channel:wx:MzkxMzYxOTM5MQ==:2026-11-24": {
+      "after": "2026-11-24",
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
+      "channel": "wx:MzkxMzYxOTM5MQ==",
+      "detected": "2026-12-04",
+      "first": "2026-12-04",
+      "kind": "channel",
+      "name": "新能源探索录",
+      "status": "pending",
+      "threshold": 9,
+      "until": "2026-12-06"
+    },
     "file:2026-08-07": {
-      "attempts": [],
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
       "date": "2026-08-07",
       "detected": "2026-12-03",
       "first": "2026-12-04",
       "kind": "file",
-      "status": "waiting",
+      "status": "pending",
       "until": "2026-12-06"
     },
     "file:2026-08-08": {
-      "attempts": [],
+      "attempts": [
+        {
+          "day": "2026-12-04",
+          "result": "reserved",
+          "run": "47241625078:1"
+        }
+      ],
       "date": "2026-08-08",
       "detected": "2026-12-03",
       "first": "2026-12-04",
       "kind": "file",
-      "status": "waiting",
+      "status": "pending",
       "until": "2026-12-06"
     }
   },
