@@ -729,6 +729,22 @@
     ],
     "reason": "核心事件为西北五省区3262.9万千瓦煤电装机的区域整合及其合规困境，产业对象为化石燃料发电"
   },
+  "13605f46eef10eeb02b004dc8dfa33c86c428f2c0d77308b5d8153f070532173": {
+    "classified_at": "2026-12-04T03:11:19.640134+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "新闻核心是杰夫·迪恩创办的AI for Science企业Discovery Loop完成巨额种子轮融资，其技术路线为AI自动提出假设、运行仿真实验的自动化科研闭环，属AI4S范畴"
+      }
+    ],
+    "reason": "新闻核心是杰夫·迪恩创办的AI for Science企业Discovery Loop完成巨额种子轮融资，其技术路线为AI自动提出假设、运行仿真实验的自动化科研闭环，属AI4S范畴"
+  },
   "13612e3129b34ee4ef5e5d0c2b9c6c853571af13b48959f0e308fe886e91ebd0": {
     "classified_at": "2026-10-16T10:50:05.887823+00:00",
     "matches": [

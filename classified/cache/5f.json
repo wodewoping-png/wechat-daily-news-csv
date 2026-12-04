@@ -1,4 +1,31 @@
 {
+  "5f01de9af8936f8727f20d3e7a585311f8b0dbf5e9c5186182bf5e1e7de2886f": {
+    "classified_at": "2026-12-04T03:28:04.837592+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "消息面核心为DeepSeek推理引擎在华为昇腾芯片平台开源落地，国产算力芯片为产业主体"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.45,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "DeepSeek V4.1 Flash等大模型在昇腾平台的推理承接是事件组成部分"
+      }
+    ],
+    "reason": "股市行情新闻但产业对象明确为昇腾算力芯片适配大模型推理"
+  },
   "5f01fbc8a1956374ab642ba759d6ad7463871e61cec54f5a9597f55a28e37c7c": {
     "classified_at": "2026-11-03T15:17:50.811336+00:00",
     "matches": [

@@ -1,5 +1,6 @@
 {
   "checked_dates": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",
@@ -261,20 +262,20 @@
       "week": "2026-W48"
     },
     {
-      "articles": 1843,
+      "articles": 2479,
       "classification_complete": true,
       "complete": false,
       "daily_fingerprints": {
         "2026-11-30": "fe25ba8b5c60554e0a47f4fc8e741a6bfb043ad1921fc97b9f22ed075cf19233",
         "2026-12-01": "4792f26e368205a42bf1f43c2ccd4da72d6497844dbf12e0935a1526eb070d39",
-        "2026-12-02": "f96d57429474917045ac4814aee86c0fef2d1c937f8e897b34c0ccc7bfe94e24"
+        "2026-12-02": "32378c943d62d0f01711dda81f2ba9720140410db22eb2b751be81dfedad2705",
+        "2026-12-03": "9a8cd7e02d7f38b2388816fcb0ea2832ca610097730f0dd17bed1d5dfc8f48a4"
       },
       "data_complete": false,
       "end": "2026-12-06",
       "failed_or_stale_dates": [],
       "file": "2026-W49.partial.csv",
       "missing_dates": [
-        "2026-12-03",
         "2026-12-04",
         "2026-12-05",
         "2026-12-06"
@@ -283,9 +284,9 @@
       "pending_classification_dates": [],
       "start": "2026-11-30",
       "statuses": {
-        "不在框架内": 468,
-        "已分类": 1186,
-        "待复核": 189
+        "不在框架内": 611,
+        "已分类": 1604,
+        "待复核": 264
       },
       "taxonomy_version": "2026-10-16",
       "week": "2026-W49"

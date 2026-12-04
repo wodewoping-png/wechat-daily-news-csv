@@ -1,4 +1,20 @@
 {
+  "3f025e242b53067a90d97fe1c4d09922e5b945694e5c152da689b549e95a90c2": {
+    "classified_at": "2026-12-04T03:19:00.430389+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "文章核心是AI芯片先进封装技术（2.5D异构集成、chiplet、HBM、TSV、中介层等），属AI硬件层半导体封装工艺。"
+      }
+    ],
+    "reason": "文章核心是AI芯片先进封装技术（2.5D异构集成、chiplet、HBM、TSV、中介层等），属AI硬件层半导体封装工艺。"
+  },
   "3f0489c6d0ef8a769167566da0ce59230bd78301a78fb7ccaec5d633b5e7610a": {
     "classified_at": "2026-11-06T07:29:25.263505+00:00",
     "matches": [
@@ -419,6 +435,43 @@
       }
     ],
     "reason": "鹏辉能源587Ah储能大电芯量产下线，面向大型储能场景的锂电池电芯产品"
+  },
+  "3f2d4e7dad8055859fd9ab55e2d19f672b56f1e4c8dfc22ef6c097fb208459b9": {
+    "classified_at": "2026-12-04T03:04:41.412859+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "亚马逊发布开放权重文本模型Ergo，主打编程与Agent长任务，英伟达同期推出Nemotron 4开放模型"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "大会重点发布Trainium3SR推理加速芯片、Graviton5自研CPU及Trainium4路线图等AI硬件"
+      },
+      {
+        "category_id": "C092",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "数据中心"
+        ],
+        "reason": "核心叙事是云计算数据中心基础设施（EC2、Nitro、数据底座等）围绕Agent工作负载重构"
+      }
+    ],
+    "reason": "亚马逊发布开放权重文本模型Ergo，主打编程与Agent长任务，英伟达同期推出Nemotron 4开放模型"
   },
   "3f2f1eccc203dfd7be647ff49fa6b758d757f02549bd0859b275defbe4c6633b": {
     "classified_at": "2026-10-30T04:32:22.574458+00:00",
