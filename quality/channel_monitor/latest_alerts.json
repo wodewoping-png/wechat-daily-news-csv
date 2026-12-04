@@ -61,16 +61,6 @@
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
     {
-      "account_name": "SMM固态电池",
-      "channel_id": "wx:MzA5Mjg4MDczMw==",
-      "detail": "连续11个完整数据日未抓到文章，历史发文间隔中位数3天；原因待核查",
-      "first_detected": "2026-12-02",
-      "key": "wx:MzA5Mjg4MDczMw==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    {
       "account_name": "SOFC-SOEC-氢能技术",
       "channel_id": "wx:Mzg2MjYwMjM0MQ==",
       "detail": "连续6个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
