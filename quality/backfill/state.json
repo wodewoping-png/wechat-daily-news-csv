@@ -16,9 +16,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzA3MDYzNjY1Ng==",
@@ -44,9 +62,29 @@
           "run": "47028472867:1"
         },
         {
+          "added": {
+            "2026-12-02": 2
+          },
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "found",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzA5Mjg4MDczMw==",
@@ -54,7 +92,8 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "SMM固态电池",
-      "status": "pending",
+      "resolved": "2026-12-04",
+      "status": "recovered",
       "threshold": 9,
       "until": "2026-12-05"
     },
@@ -72,9 +111,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -100,9 +157,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzI2NDE0Mjc1Ng==",
@@ -128,9 +203,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -181,9 +274,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzIyMzYxNDEzMg==",
@@ -199,9 +310,27 @@
       "after": "2026-11-27",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzU2NTEwMTg0OQ==",
@@ -227,9 +356,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzUyMzk5OTg3Ng==",
@@ -255,9 +402,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -283,9 +448,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzg2Mjg2NDExNQ==",
@@ -311,9 +494,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzg3OTY0MDk1MQ==",
@@ -329,9 +530,27 @@
       "after": "2026-11-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzg4NTExMDU4NQ==",
@@ -347,9 +566,27 @@
       "after": "2026-11-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzg4NTY0OTk5OA==",
@@ -375,9 +612,27 @@
           "run": "47028472867:1"
         },
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:Mzk0NTMxNTMyNA==",
@@ -418,9 +673,27 @@
       "after": "2026-11-24",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
-          "run": "47241625078:1"
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "recent_unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [],
+            "start": "2026-12-02"
+          },
+          "result": "source_error",
+          "run": "47241625078:1",
+          "unfiltered_check": {
+            "end": "2026-12-03",
+            "errors": [
+              "21C API:TimeoutExpired",
+              "RIOnews API:TimeoutExpired"
+            ],
+            "start": "2026-07-25"
+          }
         }
       ],
       "channel": "wx:MzkxMzYxOTM5MQ==",
@@ -435,8 +708,13 @@
     "file:2026-08-07": {
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "result": "source_error",
           "run": "47241625078:1"
         }
       ],
@@ -450,8 +728,13 @@
     "file:2026-08-08": {
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-04",
-          "result": "reserved",
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "result": "source_error",
           "run": "47241625078:1"
         }
       ],
