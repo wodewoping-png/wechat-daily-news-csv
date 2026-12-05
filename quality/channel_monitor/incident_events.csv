@@ -608,3 +608,22 @@
 2026-12-03,recovered,wx:MzkzODYxNTc2OA==|volume_drop,wx:MzkzODYxNTc2OA==,锂电前沿,volume_drop,warning,2026-12-02,当天抓到0篇，同类工作日/周末基线中位数8篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
 2026-12-03,recovered,wx:MzkzOTU2ODEzMw==|volume_drop,wx:MzkzOTU2ODEzMw==,钙钛矿工厂,volume_drop,warning,2026-12-02,当天抓到0篇，同类工作日/周末基线中位数5篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
 2026-12-03,recovered,wx:MzA5Mjg4MDczMw==|suspected_silence,wx:MzA5Mjg4MDczMw==,SMM固态电池,suspected_silence,warning,2026-12-02,连续11个完整数据日未抓到文章，历史发文间隔中位数3天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:MzUyMDk5MjA2NQ==|suspected_silence,wx:MzUyMDk5MjA2NQ==,The Hydrogen Online,suspected_silence,warning,2026-12-04,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:MzU0MTkxODU2Mw==|volume_drop,wx:MzU0MTkxODU2Mw==,东亚能源产业观察,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:Mzk0MDQ5MTE5OQ==|suspected_silence,wx:Mzk0MDQ5MTE5OQ==,中国可再生能源学会地热能专委会,suspected_silence,warning,2026-12-04,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:Mzk0MDY0OTQxOA==|suspected_silence,wx:Mzk0MDY0OTQxOA==,亚化固态电池,suspected_silence,warning,2026-12-04,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:MzI5NzQwMjAxNQ==|volume_drop,wx:MzI5NzQwMjAxNQ==,先进能源科技战略情报研究中心,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:MzIwMTU0MTM4OA==|volume_drop,wx:MzIwMTU0MTM4OA==,国家能源局,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数6篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:MzA5MzkwMDQ0Mw==|volume_drop,wx:MzA5MzkwMDQ0Mw==,核闻天下,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:MzI2NTI1Njk5Mw==|volume_drop,wx:MzI2NTI1Njk5Mw==,深水科技咨询,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:Mzk4ODgzNTcxMw==|suspected_silence,wx:Mzk4ODgzNTcxMw==,焦耳时代,suspected_silence,warning,2026-12-04,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:MzUxMDMzODg2Ng==|volume_drop,wx:MzUxMDMzODg2Ng==,研之成理,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数8篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:MzUzOTUzMDYxNw==|volume_drop,wx:MzUzOTUzMDYxNw==,能源学人,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数7篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,opened,wx:Mzk0NzY5Mzg1OA==|suspected_silence,wx:Mzk0NzY5Mzg1OA==,风光储知识分享库,suspected_silence,warning,2026-12-04,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,opened,wx:MzA4MDE0NzI0Mg==|volume_drop,wx:MzA4MDE0NzI0Mg==,饶议科学,volume_drop,warning,2026-12-04,当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,recovered,wx:MzAwMDE3Njk0OA==|suspected_silence,wx:MzAwMDE3Njk0OA==,化学进展,suspected_silence,warning,2026-12-02,连续7个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,recovered,wx:MzU0Nzg5OTM1MA==|volume_drop,wx:MzU0Nzg5OTM1MA==,中国能源研究会核能专委会,volume_drop,warning,2026-12-03,当天抓到0篇，同类工作日/周末基线中位数6.5篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-04,recovered,wx:MzUyMzk5OTg3Ng==|suspected_silence,wx:MzUyMzk5OTg3Ng==,科研云平台,suspected_silence,warning,2026-12-02,连续12个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,recovered,wx:Mzg2Mjg2NDExNQ==|suspected_silence,wx:Mzg2Mjg2NDExNQ==,钠电材料,suspected_silence,warning,2026-12-02,连续12个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,recovered,wx:Mzg4NTY0OTk5OA==|suspected_silence,wx:Mzg4NTY0OTk5OA==,CSSD气候变化工作委员会,suspected_silence,warning,2026-12-03,连续15个完整数据日未抓到文章，历史发文间隔中位数5天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-04,recovered,wx:Mzk0NzY5Mzg1OA==|volume_drop,wx:Mzk0NzY5Mzg1OA==,风光储知识分享库,volume_drop,warning,2026-12-02,当天抓到0篇，同类工作日/周末基线中位数6篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
