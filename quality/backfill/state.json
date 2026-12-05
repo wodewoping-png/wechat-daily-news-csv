@@ -37,6 +37,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzA3MDYzNjY1Ng==",
@@ -139,7 +144,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "化学进展",
-      "status": "pending",
+      "observed": "2026-12-04",
+      "resolved": "2026-12-05",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
@@ -178,6 +185,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzI2NDE0Mjc1Ng==",
@@ -224,6 +236,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -295,6 +312,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzIyMzYxNDEzMg==",
@@ -331,6 +353,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzU2NTEwMTg0OQ==",
@@ -384,7 +411,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "科研云平台",
-      "status": "pending",
+      "observed": "2026-12-04",
+      "resolved": "2026-12-05",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
@@ -423,6 +452,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -476,7 +510,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "钠电材料",
-      "status": "pending",
+      "observed": "2026-12-04",
+      "resolved": "2026-12-05",
+      "status": "recovered",
       "threshold": 6,
       "until": "2026-12-05"
     },
@@ -515,6 +551,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:Mzg3OTY0MDk1MQ==",
@@ -551,6 +592,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:Mzg4NTExMDU4NQ==",
@@ -594,7 +640,9 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "CSSD气候变化工作委员会",
-      "status": "pending",
+      "observed": "2026-12-04",
+      "resolved": "2026-12-05",
+      "status": "recovered",
       "threshold": 15,
       "until": "2026-12-06"
     },
@@ -633,6 +681,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:Mzk0NTMxNTMyNA==",
@@ -694,6 +747,11 @@
             ],
             "start": "2026-07-25"
           }
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "channel": "wx:MzkxMzYxOTM5MQ==",
@@ -716,6 +774,11 @@
           ],
           "result": "source_error",
           "run": "47241625078:1"
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "date": "2026-08-07",
@@ -736,6 +799,11 @@
           ],
           "result": "source_error",
           "run": "47241625078:1"
+        },
+        {
+          "day": "2026-12-05",
+          "result": "reserved",
+          "run": "47494746198:1"
         }
       ],
       "date": "2026-08-08",
