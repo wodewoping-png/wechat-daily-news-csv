@@ -463,9 +463,16 @@
       "after": "2026-12-01",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-05",
-          "result": "reserved",
-          "run": "47530172115:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47530172115:1",
+          "unfiltered_check": {
+            "end": "2026-12-04",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:MzUyMDk5MjA2NQ==",
@@ -812,9 +819,16 @@
       "after": "2026-12-01",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-05",
-          "result": "reserved",
-          "run": "47530172115:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47530172115:1",
+          "unfiltered_check": {
+            "end": "2026-12-04",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:Mzk0MDQ5MTE5OQ==",
@@ -830,9 +844,16 @@
       "after": "2026-12-01",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-05",
-          "result": "reserved",
-          "run": "47530172115:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47530172115:1",
+          "unfiltered_check": {
+            "end": "2026-12-04",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:Mzk0MDY0OTQxOA==",
@@ -917,9 +938,16 @@
       "after": "2026-12-01",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-05",
-          "result": "reserved",
-          "run": "47530172115:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47530172115:1",
+          "unfiltered_check": {
+            "end": "2026-12-04",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:Mzk0NzY5Mzg1OA==",
@@ -935,9 +963,16 @@
       "after": "2026-12-01",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-05",
-          "result": "reserved",
-          "run": "47530172115:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47530172115:1",
+          "unfiltered_check": {
+            "end": "2026-12-04",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:Mzk4ODgzNTcxMw==",
