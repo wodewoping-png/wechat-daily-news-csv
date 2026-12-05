@@ -1109,6 +1109,11 @@
     ],
     "reason": "可拉伸显示的材料—结构—集成协同设计综述，核心为柔性电子先进材料体系（电极、发光、弹性体材料）"
   },
+  "2b60674db702977e7c2edb52097d3931f49e3299d020ab9f23fe267a0cd897cd": {
+    "classified_at": "2026-12-05T08:31:34.496134+00:00",
+    "matches": [],
+    "reason": "江苏成立70亿元产业并购基金，属纯投资机构设立新闻，出资方及经营范围均未指向框架内的具体产业技术对象"
+  },
   "2b62cae821d8730acc34fbc2bf3a7bf52c081e925dbaae1afb73aa1dc73afdb7": {
     "classified_at": "2026-11-01T06:46:06.548214+00:00",
     "matches": [
@@ -2079,6 +2084,42 @@
       }
     ],
     "reason": "天齐锂业为锂矿开采龙头，业绩增长源于锂产品价格上涨，核心产业对象为锂资源获取"
+  },
+  "2bc1fc6af79fdb84a3baee027bfbeacbbfaca0da23dd45141789b202b069c6d9": {
+    "classified_at": "2026-12-05T08:27:10.653305+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心内容为CPU/GPU芯片缓存架构、Tensor Core与RISC-V等处理器性能瓶颈分析与优化"
+      },
+      {
+        "category_id": "C091",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "CARM性能分析工具部署于MareNostrum 5、Jupiter等超级计算集群，涉及HPC系统"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.4,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "缓存分块、寄存器复用、AVX-512向量化等矩阵乘法内核优化属AI/HPC计算工程改进"
+      }
+    ],
+    "reason": "核心内容为CPU/GPU芯片缓存架构、Tensor Core与RISC-V等处理器性能瓶颈分析与优化"
   },
   "2bc36596e53cd1a490a70f30009dfc17aa9bc6959cd396cfcba5b2a9bc028583": {
     "classified_at": "2026-10-18T04:37:25.253456+00:00",
