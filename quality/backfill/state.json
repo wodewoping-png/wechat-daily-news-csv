@@ -550,9 +550,18 @@
       "after": "2026-12-02",
       "attempts": [
         {
+          "added": {
+            "2026-12-03": 1
+          },
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47660770968:1"
+          "errors": [],
+          "result": "found",
+          "run": "47660770968:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-12-03"
+          }
         }
       ],
       "channel": "wx:MzY4MjA3MDE4MA==",
@@ -560,7 +569,8 @@
       "first": "2026-12-06",
       "kind": "channel",
       "name": "地学前沿观察",
-      "status": "pending",
+      "resolved": "2026-12-06",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-08"
     },
@@ -1166,9 +1176,16 @@
       "after": "2026-12-02",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47660770968:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47660770968:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-12-03"
+          }
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
