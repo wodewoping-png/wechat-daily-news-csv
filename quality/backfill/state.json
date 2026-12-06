@@ -546,6 +546,24 @@
       "threshold": 3,
       "until": "2026-12-05"
     },
+    "channel:wx:MzY4MjA3MDE4MA==:2026-12-02": {
+      "after": "2026-12-02",
+      "attempts": [
+        {
+          "day": "2026-12-06",
+          "result": "reserved",
+          "run": "47660770968:1"
+        }
+      ],
+      "channel": "wx:MzY4MjA3MDE4MA==",
+      "detected": "2026-12-06",
+      "first": "2026-12-06",
+      "kind": "channel",
+      "name": "地学前沿观察",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-08"
+    },
     "channel:wx:Mzg2MjYwMjM0MQ==:2026-11-27": {
       "after": "2026-11-27",
       "attempts": [
@@ -1143,6 +1161,24 @@
       "status": "exhausted",
       "threshold": 9,
       "until": "2026-12-06"
+    },
+    "channel:wx:MzkyOTIwNzE3Mg==:2026-12-02": {
+      "after": "2026-12-02",
+      "attempts": [
+        {
+          "day": "2026-12-06",
+          "result": "reserved",
+          "run": "47660770968:1"
+        }
+      ],
+      "channel": "wx:MzkyOTIwNzE3Mg==",
+      "detected": "2026-12-06",
+      "first": "2026-12-06",
+      "kind": "channel",
+      "name": "碳中和资料库",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-08"
     },
     "file:2026-08-07": {
       "attempts": [
