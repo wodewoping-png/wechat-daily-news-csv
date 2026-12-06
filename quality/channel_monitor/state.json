@@ -110,16 +110,6 @@
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
-    "wx:MzY4MjA3MDE4MA==|suspected_silence": {
-      "account_name": "地学前沿观察",
-      "channel_id": "wx:MzY4MjA3MDE4MA==",
-      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-05",
-      "key": "wx:MzY4MjA3MDE4MA==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
     "wx:Mzg2MjYwMjM0MQ==|suspected_silence": {
       "account_name": "SOFC-SOEC-氢能技术",
       "channel_id": "wx:Mzg2MjYwMjM0MQ==",
@@ -7910,6 +7900,18 @@
       "rule": "volume_drop",
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "地学前沿观察",
+      "channel_id": "wx:MzY4MjA3MDE4MA==",
+      "date": "2026-12-05",
+      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "recovered",
+      "first_detected": "2026-12-05",
+      "key": "wx:MzY4MjA3MDE4MA==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     }
   ]
 }
