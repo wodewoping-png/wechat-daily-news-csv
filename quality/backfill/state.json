@@ -450,9 +450,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzU2NTEwMTg0OQ==",
@@ -460,7 +467,7 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "第一锂电网",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 6,
       "until": "2026-12-06"
     },
@@ -775,9 +782,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg4NTExMDU4NQ==",
@@ -785,7 +799,7 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "电化学能源",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 15,
       "until": "2026-12-06"
     },
@@ -843,9 +857,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzk0MDQ5MTE5OQ==",
@@ -873,9 +894,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzk0MDY0OTQxOA==",
@@ -972,9 +1000,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzk0NzY5Mzg1OA==",
@@ -1088,9 +1123,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
-          "run": "47622484721:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47622484721:1",
+          "unfiltered_check": {
+            "end": "2026-12-05",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzkxMzYxOTM5MQ==",
@@ -1098,7 +1140,7 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "新能源探索录",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 9,
       "until": "2026-12-06"
     },
@@ -1125,8 +1167,13 @@
           "run": "47494746198:1"
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "result": "source_error",
           "run": "47622484721:1"
         }
       ],
@@ -1134,7 +1181,7 @@
       "detected": "2026-12-03",
       "first": "2026-12-04",
       "kind": "file",
-      "status": "pending",
+      "status": "exhausted",
       "until": "2026-12-06"
     },
     "file:2026-08-08": {
@@ -1160,8 +1207,13 @@
           "run": "47494746198:1"
         },
         {
+          "added": {},
           "day": "2026-12-06",
-          "result": "reserved",
+          "errors": [
+            "21C API:TimeoutExpired",
+            "RIOnews API:TimeoutExpired"
+          ],
+          "result": "source_error",
           "run": "47622484721:1"
         }
       ],
@@ -1169,7 +1221,7 @@
       "detected": "2026-12-03",
       "first": "2026-12-04",
       "kind": "file",
-      "status": "pending",
+      "status": "exhausted",
       "until": "2026-12-06"
     }
   },
