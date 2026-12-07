@@ -1042,9 +1042,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-07",
-          "result": "reserved",
-          "run": "47775870106:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47775870106:1",
+          "unfiltered_check": {
+            "end": "2026-12-06",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:Mzk0NzY5Mzg1OA==",
@@ -1052,7 +1059,7 @@
       "first": "2026-12-05",
       "kind": "channel",
       "name": "风光储知识分享库",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-07"
     },
@@ -1195,9 +1202,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-07",
-          "result": "reserved",
-          "run": "47775870106:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47775870106:1",
+          "unfiltered_check": {
+            "end": "2026-12-06",
+            "errors": [],
+            "start": "2026-12-02"
+          }
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
