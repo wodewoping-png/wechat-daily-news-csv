@@ -120,6 +120,24 @@
       "threshold": 9,
       "until": "2026-12-05"
     },
+    "channel:wx:MzA5MzkwMDQ0Mw==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzA5MzkwMDQ0Mw==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "核闻天下",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-10"
+    },
     "channel:wx:MzAwMDE3Njk0OA==:2026-11-26": {
       "after": "2026-11-26",
       "attempts": [
@@ -167,6 +185,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzAwNTc5OTM3Mg==:2026-11-18": {
+      "after": "2026-11-18",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzAwNTc5OTM3Mg==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "数据与情报科学英文刊",
+      "status": "pending",
+      "threshold": 18,
+      "until": "2026-12-10"
     },
     "channel:wx:MzI2NDE0Mjc1Ng==:2026-11-29": {
       "after": "2026-11-29",
@@ -331,6 +367,42 @@
       "threshold": 9,
       "until": "2026-12-05"
     },
+    "channel:wx:MzI5NzQwMjAxNQ==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzI5NzQwMjAxNQ==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "先进能源科技战略情报研究中心",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-10"
+    },
+    "channel:wx:MzIxMTQyMzE0OQ==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzIxMTQyMzE0OQ==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "先进电池材料",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-10"
+    },
     "channel:wx:MzIyMzYxNDEzMg==:2026-11-05": {
       "after": "2026-11-05",
       "attempts": [
@@ -471,6 +543,24 @@
       "threshold": 6,
       "until": "2026-12-06"
     },
+    "channel:wx:MzU2OTczMzI1MQ==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzU2OTczMzI1MQ==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "低碳节能环保技术",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-10"
+    },
     "channel:wx:MzUyMDk5MjA2NQ==:2026-12-01": {
       "after": "2026-12-01",
       "attempts": [
@@ -573,6 +663,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-08"
+    },
+    "channel:wx:MzY4MjA3MDE4MA==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
+        }
+      ],
+      "channel": "wx:MzY4MjA3MDE4MA==",
+      "detected": "2026-12-08",
+      "first": "2026-12-08",
+      "kind": "channel",
+      "name": "地学前沿观察",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-10"
     },
     "channel:wx:Mzg2MjYwMjM0MQ==:2026-11-27": {
       "after": "2026-11-27",
@@ -1212,6 +1320,11 @@
             "errors": [],
             "start": "2026-12-02"
           }
+        },
+        {
+          "day": "2026-12-08",
+          "result": "reserved",
+          "run": "47873289656:1"
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
@@ -1302,6 +1415,15 @@
       "kind": "file",
       "status": "exhausted",
       "until": "2026-12-06"
+    },
+    "file:2026-12-07": {
+      "attempts": [],
+      "date": "2026-12-07",
+      "detected": "2026-12-08",
+      "first": "2026-12-09",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-11"
     }
   },
   "version": 1
