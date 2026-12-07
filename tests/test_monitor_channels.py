@@ -58,6 +58,30 @@ class ChannelMonitorTests(unittest.TestCase):
         self.assertEqual(self.latest()[0]['account_name'], '正式新名称')
         self.assertEqual(self.latest()[0]['channel_id'], 'wx:AAA==')
 
+    def test_dated_roster_preserves_history_pauses_outsiders_and_separates_same_names(self):
+        old = self.root / 'channels/legacy.csv'
+        seed = self.root / 'channels/seed_accounts.csv'
+        seed.rename(old)
+        seed.write_text('account_name,fakeid,wechat_alias,listed_since,source_reference\n'
+                        '原名称,BBB==,,2026-12-03,new\n仅名称,,,2026-12-03,new\n')
+        self.configure(active_roster_from='2026-12-03', previous_seed_file='channels/legacy.csv')
+        before, after = date(2026,12,2), date(2026,12,3)
+        self.daily(before, [('原名称','AAA==','1',2)])
+        self.daily(after, [('原名称','AAA==','2',1),('改名','BBB==','3',1),('非名单','CCC==','4',1)])
+        old_report = self.execute(before)
+        self.assertEqual((old_report['enabled_channel_count'], old_report['channel_count']), (1,1))
+        report = self.execute(after)
+        self.assertEqual((report['enabled_channel_count'],report['paused_channel_count']), (2,2))
+        states = {r['channel_id']:r['status'] for r in self.latest()}
+        self.assertEqual((states['wx:AAA=='],states['wx:BBB=='],states['wx:CCC==']),
+                         ('disabled','observed','disabled'))
+        with (self.root/'quality/channel_monitor/daily_history.csv').open(encoding='utf-8-sig') as f:
+            history = {(r['date'],r['channel_id']):r for r in csv.DictReader(f)}
+        self.assertEqual(history[(str(before),'wx:AAA==')]['observed_articles'],'2')
+        self.assertNotIn((str(before),'wx:BBB=='),history)
+        self.assertEqual(history[(str(after),'wx:AAA==')]['observed_articles'],'')
+        self.assertFalse(any(a['channel_id'] in {'wx:AAA==','wx:CCC=='} for a in report['alerts']))
+
     def test_exact_fakeid_exclusion_keeps_correct_same_named_channel(self):
         self.configure(excluded_fakeids=['BBB=='])
         day = date(2026, 10, 1)

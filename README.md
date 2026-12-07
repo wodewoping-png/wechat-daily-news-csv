@@ -31,7 +31,7 @@ reports/monthly/YYYY-MM.md
 
 ### Continuous account monitoring
 
-The channel inventory merges the uploaded 163-account list with accounts discovered in every daily CSV. It updates automatically, records daily observed post counts and unknown/missing-data states, detects suspected interruptions, and maintains one GitHub issue with current incidents and repair suggestions.
+From 2026-12-03, the [tracking roster](channels/seed_accounts.csv) selects 183 monitored accounts. Other sources discovered in the daily CSVs remain in the inventory with monitoring paused; prior records are retained. It updates automatically, records daily observed post counts and unknown/missing-data states, detects suspected interruptions, and maintains one GitHub issue with current incidents and repair suggestions.
 
 - [Channel inventory](channels/channel_summary.csv)
 - [Daily channel count matrix](channels/channel_daily_counts.csv): one channel per row, one date per column; adds dates as CSVs arrive and updates past counts after backfills.

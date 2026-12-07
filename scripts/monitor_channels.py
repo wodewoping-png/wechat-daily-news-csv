@@ -48,6 +48,9 @@ def channel_override(cfg, entry):
     if {normalized(n) for n in names}.intersection(normalized(n) for n in cfg.get("paused_accounts", [])):
         override["enabled"] = False
         override.setdefault("paused_from", cfg.get("paused_from", ""))
+    if entry.get("in_active_roster") is False:
+        override["enabled"] = False
+        override.setdefault("paused_from", cfg["active_roster_from"])
     return override
 
 
@@ -154,18 +157,41 @@ def read_inputs(root, target):
             by_biz[biz] = cid
         return cid
 
-    with (root / "channels/seed_accounts.csv").open(encoding="utf-8-sig", newline="") as f:
-        for row in csv.DictReader(f):
-            if row.get("account_name") and row.get("fakeid") not in excluded:
-                add(row["account_name"], row.get("fakeid", ""), row.get("wechat_alias", ""),
-                    row.get("listed_since", ""), row.get("source_reference", ""))
-
-    for cid, override in cfg.get("overrides", {}).items():
-        if cid in registry:
-            for name in override.get("aliases", []):
+    cutoff = cfg.get("active_roster_from", "")
+    roster_ids = set()
+    def load_seed(path, active=False):
+        with (root / path).open(encoding="utf-8-sig", newline="") as f:
+            for row in csv.DictReader(f):
+                name, biz = row["account_name"], row.get("fakeid", "")
+                if not name or biz in excluded:
+                    continue
+                cid = by_biz.get(biz) if biz else None
+                if cid is None:
+                    cid = add(name, biz, row.get("wechat_alias", ""),
+                              row.get("listed_since", ""), row.get("source_reference", ""))
                 by_name[normalized(name)].add(cid)
-                if name not in registry[cid]["aliases"]:
-                    registry[cid]["aliases"].append(name)
+                entry = registry[cid]
+                if active:
+                    roster_ids.add(cid)
+                    entry["seed_name"] = name
+                    entry["listed_since"] = entry["listed_since"] or row["listed_since"]
+                    entry["source_reference"] = row["source_reference"]
+                    entry["wechat_alias"] = row["wechat_alias"] or entry["wechat_alias"]
+                    entry["origin"] = "名单+每日CSV"
+                    entry["source_type"] = "微信公众号"
+                    if name not in entry["aliases"]:
+                        entry["aliases"].append(name)
+                for alias in cfg.get("overrides", {}).get(cid, {}).get("aliases", []):
+                    by_name[normalized(alias)].add(cid)
+                    if alias not in entry["aliases"]:
+                        entry["aliases"].append(alias)
+    load_seed(cfg["previous_seed_file"] if cutoff else "channels/seed_accounts.csv")
+    active_loaded = False
+    def apply_roster(day):
+        nonlocal active_loaded
+        if cutoff and day.isoformat() >= cutoff and not active_loaded:
+            load_seed("channels/seed_accounts.csv", active=True)
+            active_loaded = True
 
     counts, totals, feed = defaultdict(Counter), {}, {}
     duplicate_counts = defaultdict(Counter)
@@ -178,6 +204,7 @@ def read_inputs(root, target):
             continue
         if day > target:
             continue
+        apply_roster(day)
         status = {"status": "ok", "rows": 0, "unique_articles": 0, "errors": 0,
                   "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
         try:
@@ -245,7 +272,10 @@ def read_inputs(root, target):
             status["error"] = str(exc)
         feed[day] = status
         totals[day] = status["unique_articles"]
+    apply_roster(target)  # Also works when the first day of the new roster has no CSV.
     for entry in registry.values():
+        if active_loaded:
+            entry["in_active_roster"] = entry["channel_id"] in roster_ids
         override = channel_override(cfg, entry)
         if override.get("display_name"):
             entry["account_name"] = override["display_name"]
@@ -334,7 +364,7 @@ def assess(entry, day, counts, feed, cfg, events, historical=False):
         elif not last:
             row["status"] = "never_observed"
             days = len([d for d in feed if start <= d <= day and feed[d]["status"] == "ok"])
-            if entry["listed_since"] and days >= cfg["never_observed_days"]:
+            if entry["listed_since"] and entry["listed_since"] <= day.isoformat() and days >= cfg["never_observed_days"]:
                 row.update(severity="warning", evidence=f"名单渠道在{days}个完整数据日均未观测；不能据此证明抓取失败",
                            suggested_action="核查是否已订阅/启用，fakeid与名称是否匹配，并人工查看最近发文")
         elif len(prior) >= cfg["minimum_baseline_days"] and (len(active) >= 7 or override.get("expected_interval_days")) and silence >= warn_days:
@@ -449,7 +479,7 @@ def run(root, target):
         "observed_articles_7d": "近7日已观测文章数", "observed_articles_28d": "近28日已观测文章数",
         "latest_status": "最新检测状态", "latest_severity": "告警级别", "enabled": "启用监测",
         "open_incident_count": "未解除问题数", "open_incident_rules": "未解除问题类型",
-        "as_of": "统计截至日期", "listed_since": "名单生效日期", "sample_url": "最近文章示例链接", "source_reference": "来源依据"
+        "as_of": "统计截至日期", "listed_since": "名单生效日期", "sample_url": "最近文章示例链接", "source_reference": "来源依据", "in_active_roster": "在现行名录中"
     }
     table = [{label: c.get(key, "") for key, label in headings.items()} for c in catalog]
     write_csv(root / "channels/channel_summary.csv", table, list(headings.values()))
@@ -465,7 +495,7 @@ def run(root, target):
                "observed_active_channels": sum(bool(r["observed_articles"]) for r in current),
                "observed_articles": active_totals.get(target, 0) if feed.get(target, {}).get("status") == "ok" else None, "alerts": alerts}
     write_json(root / "quality/channel_monitor/latest_alerts.json", payload)
-    lines = [f"# 公众号渠道每日监测：{target}", "", f"- 渠道总数：{len(catalog)}（名单渠道 {sum(bool(c['listed_since']) for c in catalog)}）",
+    lines = [f"# 公众号渠道每日监测：{target}", "", f"- 渠道总数：{len(catalog)}（现行名单渠道 {sum(c.get('in_active_roster', bool(c['listed_since'])) for c in catalog)}）",
              f"- 启用渠道：{len(enabled_ids)}；暂停统计：{len(catalog) - len(enabled_ids)}",
              f"- 启用渠道当天已抓到文章：{payload['observed_articles'] if payload['observed_articles'] is not None else '未知'}；有文章的渠道：{payload['observed_active_channels']}",
              f"- 当前待核查问题：{len(alerts)}；全量数据状态：{payload['feed_status']}", "",

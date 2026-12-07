@@ -51,5 +51,7 @@
   "excluded_fakeids": [
     "MzkyNzU5MTc5OA==",
     "Mzg3NDE1NjE5MA=="
-  ]
+  ],
+  "active_roster_from": "2026-12-03",
+  "previous_seed_file": "channels/rosters/2026-08-18.csv"
 }
