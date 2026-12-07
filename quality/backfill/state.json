@@ -124,9 +124,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzA5MzkwMDQ0Mw==",
@@ -190,9 +197,16 @@
       "after": "2026-11-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzAwNTc5OTM3Mg==",
@@ -371,9 +385,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzI5NzQwMjAxNQ==",
@@ -389,9 +410,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzIxMTQyMzE0OQ==",
@@ -547,9 +575,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzU2OTczMzI1MQ==",
@@ -668,9 +703,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzY4MjA3MDE4MA==",
@@ -1322,9 +1364,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-08",
-          "result": "reserved",
-          "run": "47873289656:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "47873289656:1",
+          "unfiltered_check": {
+            "end": "2026-12-07",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
@@ -1332,7 +1381,7 @@
       "first": "2026-12-06",
       "kind": "channel",
       "name": "碳中和资料库",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-08"
     },
