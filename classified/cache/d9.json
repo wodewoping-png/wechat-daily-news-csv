@@ -2806,6 +2806,33 @@
     ],
     "reason": "企业访谈核心为锂电池主业，固态电池与钠电池作为新技术方向有实质讨论"
   },
+  "d9c90a09cce0f6dada2d6049a86737a1cfc8c8b6f67fd34572c445f17f0ebe28": {
+    "classified_at": "2026-12-07T08:13:14.195592+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心是Agentic Geometric Perception方法：AI Agent现场编写程序、动态组织已有视觉模型与几何算法求解3D视觉任务，属AI推理流程工程范式创新"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "以GPT-6 Astra驱动的Codex等底座大模型Agent为执行主体，展示大语言模型的代码生成与推理编排能力"
+      }
+    ],
+    "reason": "核心是Agentic Geometric Perception方法：AI Agent现场编写程序、动态组织已有视觉模型与几何算法求解3D视觉任务，属AI推理流程工程范式创新"
+  },
   "d9c9710c7328a92338a4a2c7953a6fff7fad88021a1503ec8910780ea29493b8": {
     "classified_at": "2026-11-07T06:12:43.741812+00:00",
     "matches": [

@@ -509,6 +509,32 @@
     "matches": [],
     "reason": "核心是英国RUSI提出的'原型战争'国防采办与装备迭代理念，属国防采办管理制度讨论，涉及无人装备仅为案例，框架内无对应类别。"
   },
+  "192bfedc95afb3f03a3c14c113f47e8f776e3e228a00cef4f205c29d31431503": {
+    "classified_at": "2026-12-07T08:38:49.734314+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心内容为SoC片上互连与APB/AHB/AXI总线架构设计，属芯片设计技术"
+      },
+      {
+        "category_id": "C089",
+        "confidence": 0.65,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "内容涉及半导体工艺演进对片上通信延迟的影响，属半导体技术背景"
+      }
+    ],
+    "reason": "核心内容为SoC片上互连与APB/AHB/AXI总线架构设计，属芯片设计技术"
+  },
   "192e285eb0d0cdb36e032762cd906d5b3e7f8812874c49ceda468530a2b12fbd": {
     "classified_at": "2026-11-19T07:44:21.221493+00:00",
     "matches": [

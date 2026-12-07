@@ -1895,6 +1895,32 @@
     ],
     "reason": "公司核心产品为三维激光轮廓测量仪、激光位移、光谱共焦位移等工业传感器，用于制造产线检测，IPO主体即传感器业务"
   },
+  "ddb7d64fe9bfc7f0471806eddc19e9e3d6a65d707755c28685058c120235b97a": {
+    "classified_at": "2026-12-07T08:12:32.146003+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "核心为FinFET、GAA纳米片、TFET等先进半导体器件结构与技术演进"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "涉及SRAM存储单元、VLSI电路与低功耗芯片设计等芯片层技术"
+      }
+    ],
+    "reason": "核心为FinFET、GAA纳米片、TFET等先进半导体器件结构与技术演进"
+  },
   "ddb92c4939664454af1f4fbd10fffae6bb1635a4bc3328acc8a38a4379c57425": {
     "classified_at": "2026-11-04T16:14:11.661659+00:00",
     "matches": [],
