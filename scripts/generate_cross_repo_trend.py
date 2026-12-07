@@ -16,6 +16,12 @@ from zoneinfo import ZoneInfo
 from openpyxl import load_workbook
 
 
+try:
+    from scripts import reporting_week
+except ModuleNotFoundError:
+    import reporting_week
+
+
 BEIJING_TZ = ZoneInfo("Asia/Shanghai")
 REQUIRED_TEMPLATE_TOKENS = (
     "{{PERIOD_TYPE}}",
@@ -43,18 +49,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def resolve_week(value: str, today: date | None = None) -> tuple[date, date, str]:
     today = today or datetime.now(BEIJING_TZ).date()
-    if value in {"last-week", "previous-week"}:
-        start = today - timedelta(days=today.weekday() + 7)
-        iso_year, iso_week, _ = start.isocalendar()
-        slug = f"{iso_year}-W{iso_week:02d}"
-    else:
-        try:
-            year_text, week_text = value.split("-W", 1)
-            start = date.fromisocalendar(int(year_text), int(week_text), 1)
-        except (ValueError, TypeError) as exc:
-            raise ValueError("week must be last-week or YYYY-Www") from exc
-        slug = f"{start.isocalendar().year}-W{start.isocalendar().week:02d}"
-    return start, start + timedelta(days=6), slug
+    return reporting_week.resolve(value, today)
 
 
 def resolve_month(value: str, today: date | None = None) -> tuple[date, date, str]:
@@ -329,8 +324,20 @@ def generate_one(
     else:
         wechat_summary = compact_wechat_report(wechat_path)
         wechat_input = wechat_path.relative_to(wechat_root).as_posix()
-        news_input = news_path.relative_to(news_root).as_posix()
-        news_summary = load_news_weekly(news_path)
+        if start >= reporting_week.FIRST_SATURDAY:
+            # Independent repositories can use the same week label for different dates.
+            paths = [news_root / "data" / f"articles-{start + timedelta(days=n)}.csv" for n in range(7)]
+            rows = {}
+            for row in read_daily(paths):
+                key = row.get("url") or (row.get("source_name"),row.get("title"),row.get("published_at"))
+                rows.setdefault(key, row)
+            if not rows:
+                raise ValueError(f"No news articles in {start} .. {end}")
+            news_summary = format_news_rows(list(rows.values()))
+            news_input = f"data/articles-YYYY-MM-DD.csv ({start} .. {end})"
+        else:
+            news_input = news_path.relative_to(news_root).as_posix()
+            news_summary = load_news_weekly(news_path)
     prompt = render_prompt(
         template_path,
         {

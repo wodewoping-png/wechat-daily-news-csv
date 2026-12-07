@@ -48,6 +48,24 @@ class WeeklyReconciliationTests(unittest.TestCase):
         self.assertTrue(meta['data_complete'])
         self.assertFalse(meta['classification_complete'])
 
+    def test_saturday_cutover_and_late_friday(self):
+        from scripts.reporting_week import resolve
+        saturday = date(2026,12,5)
+        start = date(2026,11,28)
+        self.assertEqual(resolve('last-week', saturday), (start, date(2026,12,4), '2026-W49'))
+        self.assertEqual(resolve('last-week', date(2027,1,2)), (date(2026,12,26), date(2027,1,1), '2026-W53'))
+        for offset in range(6):
+            self.source(start + timedelta(days=offset))
+        self.source(saturday)
+        self.assertNotIn('2026-W49', reconcile(self.root, today=saturday)[0])
+        self.source(saturday - timedelta(days=1))
+        self.assertNotIn('2026-W49', reconcile(self.root, today=saturday-timedelta(days=1))[0])
+        self.assertIn('2026-W49', reconcile(self.root, today=saturday)[0])
+        metadata = json.loads((self.root / 'classified/weekly/2026-W49.json').read_text())
+        self.assertEqual(set(metadata['daily_fingerprints']), {str(start + timedelta(days=i)) for i in range(7)})
+        self.assertEqual(metadata['articles'],7)
+        self.assertFalse((self.root / 'classified/weekly/2026-W50.partial.csv').exists())
+
     def test_new_workflows_are_source_driven_and_downstream_runs_after_summary(self):
         periodic = (REPO / '.github/workflows/periodic-summary.yml').read_text()
         trend = (REPO / '.github/workflows/cross-repo-ai-trend-summary.yml').read_text()

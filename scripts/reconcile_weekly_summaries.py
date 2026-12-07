@@ -11,6 +11,12 @@ except ModuleNotFoundError:
     from generate_periodic_summary import generate_period
 
 
+try:
+    from scripts import reporting_week
+except ModuleNotFoundError:
+    import reporting_week
+
+
 def reconcile(root, today=None):
     today = today or datetime.now(TZ).date()
     config = read_json(root / 'config/industry_classification.json')
@@ -19,11 +25,12 @@ def reconcile(root, today=None):
     state_path = root / 'quality/weekly_summary_state.json'
     state = read_json(state_path, {})
     generated, unavailable = [], []
-    start = first
-    while start + timedelta(days=6) < today:
+    key = reporting_week.containing_monday(first)
+    while True:
+        start, end, slug = reporting_week.window(key)
+        if end >= today:
+            break
         days = [start + timedelta(days=i) for i in range(7)]
-        year, week, _ = start.isocalendar()
-        slug = f'{year}-W{week:02d}'
         paths = [root / 'csv' / f'{day}.csv' for day in days]
         missing = [str(day) for day, path in zip(days, paths) if not path.exists()]
         if missing:
@@ -34,13 +41,13 @@ def reconcile(root, today=None):
             if state.get(slug) != fingerprint or not all(p.exists() for p in outputs):
                 # Plain weekly exports are independent of the semantic API. Optional
                 # AI trend generation runs downstream, after these files are published.
-                generate_period(root, 'weekly', str(start), today=today, include_ai=False)
+                generate_period(root, 'weekly', slug, today=today, include_ai=False)
                 state[slug] = fingerprint
                 generated.append(slug)
-        start += timedelta(days=7)
+        key += reporting_week.WEEK
     write_json(state_path, state)
     taxonomy, _ = load_taxonomy(root)
-    weeks = merge_weeks(root, config, taxonomy)
+    weeks = merge_weeks(root, config, taxonomy, today=today)
     print({'generated_weeks': generated, 'missing_source_weeks': unavailable,
            'classified_week_files': [w['file'] for w in weeks]})
     return generated, unavailable

@@ -14,6 +14,12 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
+try:
+    from scripts import reporting_week
+except ModuleNotFoundError:
+    import reporting_week
+
+
 CSV_COLUMNS = [
     "title",
     "account_name",
@@ -49,10 +55,6 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
-def start_of_week(value: date) -> date:
-    return value - timedelta(days=value.weekday())
-
-
 def last_day_of_month(value: date) -> date:
     if value.month == 12:
         next_month = date(value.year + 1, 1, 1)
@@ -63,16 +65,7 @@ def last_day_of_month(value: date) -> date:
 
 def resolve_week_range(value: str, today: date | None = None) -> tuple[date, date, str]:
     today = today or datetime.now(BEIJING_TZ).date()
-    normalized = (value or "last-week").strip().lower()
-    if normalized in {"last-week", "previous-week"}:
-        start_date = start_of_week(today) - timedelta(days=7)
-    elif normalized == "this-week":
-        start_date = start_of_week(today)
-    else:
-        start_date = start_of_week(datetime.strptime(value, "%Y-%m-%d").date())
-    end_date = start_date + timedelta(days=6)
-    iso_year, iso_week, _ = start_date.isocalendar()
-    return start_date, end_date, f"{iso_year}-W{iso_week:02d}"
+    return reporting_week.resolve((value or "last-week").strip(), today)
 
 
 def resolve_month_range(value: str, today: date | None = None) -> tuple[date, date, str]:
@@ -446,7 +439,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.period == "auto":
         today = datetime.now(BEIJING_TZ).date()
         periods = []
-        if today.weekday() == 0:
+        if today.weekday() == 5:
             periods.append("week")
         if today.day == 1:
             periods.append("month")

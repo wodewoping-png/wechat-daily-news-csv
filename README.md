@@ -66,7 +66,7 @@ This repository does not publish crawler credentials, exporter auth keys, SQLite
 
 ## Update Flow
 
-The source download and merge run locally. After each daily run, the generated CSV file is committed here for public download. Weekly summaries are generated for the previous Monday-Sunday window, and monthly summaries are generated for the previous calendar month.
+The source download and merge run locally. After each daily run, the generated CSV file is committed here for public download. Weekly summaries are generated for the previous Saturday–Friday window, and monthly summaries are generated for the previous calendar month.
 
 ## Automated Weekly and Monthly Summaries
 
@@ -76,7 +76,7 @@ Daily news is semantically classified with **glm-5.3-flash** against the uploade
 
 This repository generates periodic summaries directly from its own `csv/YYYY-MM-DD.csv` files. It does not need the crawler's private SQLite database.
 
-- Weekly: after daily CSV publication, automatically publish completed Monday-Sunday weeks when all seven source files exist; Monday-Wednesday 14:23 Beijing time remains a backup check.
+- Weekly: 北京时间每周六 14:23 定时检查，汇总上周六至本周五的 7 个日文件；当日文件齐全时也可由入库事件提前生成，迟到或补抓后自动更新。首期 2026-W49 对应 11 月 28 日至 12 月 4 日；文件按周五所在的 ISO 周命名。更早的周报沿用原周期。
 - Monthly: the first day of each month at 08:50 Beijing time, covering the previous calendar month. Publish only Markdown; daily records remain linked in the report and historical monthly CSVs are retained.
 - Manual: open **Actions → periodic-summary → Run workflow** and choose week, month, or both.
 

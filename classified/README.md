@@ -4,7 +4,7 @@
 
 - `daily/YYYY-MM-DD.csv`：每日分类表，UTF-8 BOM，可用 Excel 打开。前8列为框架层级，随后是主分类路径、其他相关类别及置信度/依据/状态，原始标题、公众号、时间、URL、完整正文等字段随后保留；不输出 `digest`。
 - `daily/YYYY-MM-DD.json`：原始条数、排除数、去重数、各分类状态数及源文件指纹，用于核查是否完整。
-- `weekly/YYYY-Www.csv`：周一至周日七天原始新闻齐全的分类合并表；不再调用模型。同一篇文章只占一行，按框架路径排序。尚未分类或分类失败的文章仍完整保留，并逐条标记；是否全部分类完成以同名JSON的 `classification_complete` 为准。
+- `weekly/YYYY-Www.csv`：自 2026-W49 起，周六至次周五七天原始新闻齐全的分类合并表；不再调用模型。同一篇文章只占一行，按框架路径排序。尚未分类或分类失败的文章仍完整保留，并逐条标记；是否全部分类完成以同名JSON的 `classification_complete` 为准。
 - `weekly/YYYY-Www.partial.csv`：尚未收齐7天原始CSV时的部分周表。真实原始日期缺口记录在同名JSON的 `missing_dates`；`data_complete` 表示七天原始数据是否齐全，`classification_complete` 表示AI分类是否全部完成，`complete` 仅在两者均完成时为真。原始数据补齐后自动替换成常规周文件，分类进度不会阻止新闻进入周表。
 - `weekly/YYYY-Www.counts.csv`：每条主分类路径的文章数量，其他相关类别不重复累计。
 - `cache/xx.json`：按哈希前两位分片保存的成功模型结果缓存，避免长期积累成单个超大文件。重跑、重复抓取和跨日重复文章复用结果，正文、标题、模型或框架变化时重新判断。API失败不缓存，后续运行继续重试。

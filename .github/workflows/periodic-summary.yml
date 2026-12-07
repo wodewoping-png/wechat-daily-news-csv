@@ -28,6 +28,8 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/periodic-summary.yml"
+      - "scripts/reporting_week.py"
+      - "scripts/generate_periodic_summary.py"
       - "scripts/reconcile_weekly_summaries.py"
       - "tests/test_weekly_reconciliation.py"
       - "config/industry_*.json"
@@ -36,10 +38,10 @@ on:
       - "tests/test_industry_classification.py"
       - ".github/workflows/industry-classification.yml"
   schedule:
-    # Beijing time: Monday-Wednesday 14:23, after the previous day's CSV
-    # normally lands in this repository. Tuesday/Wednesday retry late uploads.
+    # Beijing time: Saturday 14:23, after Friday's CSV
+    # normally lands; publication events also reconcile late or backfilled inputs.
     # The first day of each month at 08:50 generates the monthly summary.
-    - cron: "23 6 * * 1-3"
+    - cron: "23 6 * * 6"
     - cron: "50 0 1 * *"
 
 permissions:
@@ -86,7 +88,7 @@ jobs:
           fi
           if [ "$EVENT_NAME" = "schedule" ]; then
             case "$EVENT_SCHEDULE" in
-              "23 6 * * 1-3") exit 0 ;;
+              "23 6 * * 6") exit 0 ;;
               "50 0 1 * *") period="month" ;;
               *) echo "Unknown schedule: $EVENT_SCHEDULE"; exit 1 ;;
             esac

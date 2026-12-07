@@ -24,6 +24,12 @@ except ModuleNotFoundError:
     from monitor_channels import url_identity
     from zai_industry_client import MODEL, ModelError, TerminalModelError, ZAIClient
 
+try:
+    from scripts import reporting_week
+except ModuleNotFoundError:
+    import reporting_week
+
+
 csv.field_size_limit(20 * 1024 * 1024)
 TZ = ZoneInfo("Asia/Shanghai")
 PROMPT_VERSION = "wechat-industry-v1"
@@ -341,19 +347,21 @@ def classify_day(root, day, config, taxonomy, allowed, client, cache):
     return len(errors)
 
 
-def merge_weeks(root, config, taxonomy, cache=None):
+def merge_weeks(root, config, taxonomy, cache=None, today=None):
     """Include every source article; distinguish source and semantic completeness."""
+    today = today or datetime.now(TZ).date()
     first = date.fromisoformat(config["start_date"])
     first -= timedelta(days=first.weekday())
     days = [date.fromisoformat(p.stem) for p in (root / "csv").glob("????-??-??.csv")
-            if first <= date.fromisoformat(p.stem) < datetime.now(TZ).date()]
+            if first <= date.fromisoformat(p.stem) < today]
     days.extend(date.fromisoformat(p.stem) for p in (root / "classified/daily").glob("????-??-??.csv"))
     cache = load_cache(root) if cache is None else cache
-    starts = sorted({d - timedelta(days=d.weekday()) for d in days})
+    keys = sorted({reporting_week.containing_monday(d) for d in days if first <= d < today})
     all_stats = []
-    for start in starts:
-        year, week, _ = start.isocalendar()
-        slug = f"{year}-W{week:02d}"
+    for key in keys:
+        start, end, slug = reporting_week.window(key)
+        if start >= reporting_week.FIRST_SATURDAY and end >= today:
+            continue  # Do not publish the upcoming Saturday edition early.
         missing, failed, pending_dates, rows, seen = [], [], [], [], set()
         fields = list(CLASS_FIELDS)
         fingerprints = {}
@@ -440,7 +448,7 @@ def run(root, start=None, end=None, merge_only=False, client=None, today=None):
         client = client or ZAIClient(model=config["model"])
         for day in dates:
             errors += classify_day(root, day, config, taxonomy, allowed, client, cache)
-    weeks = merge_weeks(root, config, taxonomy, cache=cache)
+    weeks = merge_weeks(root, config, taxonomy, cache=cache, today=today)
     summary = {"model": config["model"], "taxonomy_paths": len(allowed), "checked_dates": [str(d) for d in dates], "failed_articles": errors, "weeks": weeks}
     write_json(root / "classified/latest_run.json", summary)
     print(json_text({k: v for k, v in summary.items() if k != "weeks"}), flush=True)
