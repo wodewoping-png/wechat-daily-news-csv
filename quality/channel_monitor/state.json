@@ -1,45 +1,5 @@
 {
   "active": {
-    "wx:MzA3MDYzNjY1Ng==|suspected_silence": {
-      "account_name": "罐坛情缘",
-      "channel_id": "wx:MzA3MDYzNjY1Ng==",
-      "detail": "连续43个完整数据日未抓到文章，历史发文间隔中位数2.5天；原因待核查",
-      "first_detected": "2026-12-02",
-      "key": "wx:MzA3MDYzNjY1Ng==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "critical",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzI0NjE4MTkwMg==|identity_conflict": {
-      "account_name": "能斯特新能源情报局",
-      "channel_id": "wx:MzI0NjE4MTkwMg==",
-      "detail": "同名渠道出现不同fakeid，已保留独立记录，未自动合并",
-      "first_detected": "2026-10-18",
-      "key": "wx:MzI0NjE4MTkwMg==|identity_conflict",
-      "rule": "identity_conflict",
-      "severity": "warning",
-      "suggested_action": "核查名录fakeid与同名公众号，确认后修正seed_accounts.csv中的名称或fakeid"
-    },
-    "wx:MzI2NDE0Mjc1Ng==|suspected_silence": {
-      "account_name": "JEnergyChem",
-      "channel_id": "wx:MzI2NDE0Mjc1Ng==",
-      "detail": "连续6个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-02",
-      "key": "wx:MzI2NDE0Mjc1Ng==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzI2NTI1Njk5Mw==|volume_drop": {
-      "account_name": "深水科技咨询",
-      "channel_id": "wx:MzI2NTI1Njk5Mw==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数3.5篇；原因待核查",
-      "first_detected": "2026-12-04",
-      "key": "wx:MzI2NTI1Njk5Mw==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
-    },
     "wx:MzI4NTE0MTI5MQ==|suspected_silence": {
       "account_name": "地热能在线",
       "channel_id": "wx:MzI4NTE0MTI5MQ==",
@@ -49,16 +9,6 @@
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzIwMTU0MTM4OA==|volume_drop": {
-      "account_name": "国家能源局",
-      "channel_id": "wx:MzIwMTU0MTM4OA==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数4.5篇；原因待核查",
-      "first_detected": "2026-12-04",
-      "key": "wx:MzIwMTU0MTM4OA==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
     "wx:MzIyMzYxNDEzMg==|suspected_silence": {
       "account_name": "未来智库",
@@ -70,82 +20,12 @@
       "severity": "critical",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
-    "wx:MzU1ODczMDk3MQ==|never_observed": {
-      "account_name": "深储科技",
-      "channel_id": "wx:MzU1ODczMDk3MQ==",
-      "detail": "名单渠道在110个完整数据日均未观测；不能据此证明抓取失败",
-      "first_detected": "2026-10-11",
-      "key": "wx:MzU1ODczMDk3MQ==|never_observed",
-      "rule": "never_observed",
-      "severity": "warning",
-      "suggested_action": "核查是否已订阅/启用，fakeid与名称是否匹配，并人工查看最近发文"
-    },
-    "wx:MzU2NTEwMTg0OQ==|suspected_silence": {
-      "account_name": "第一锂电网",
-      "channel_id": "wx:MzU2NTEwMTg0OQ==",
-      "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查",
-      "first_detected": "2026-12-03",
-      "key": "wx:MzU2NTEwMTg0OQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzUxMDMzODg2Ng==|volume_drop": {
-      "account_name": "研之成理",
-      "channel_id": "wx:MzUxMDMzODg2Ng==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数8篇；原因待核查",
-      "first_detected": "2026-12-04",
-      "key": "wx:MzUxMDMzODg2Ng==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
-    },
-    "wx:MzUzOTUzMDYxNw==|volume_drop": {
-      "account_name": "能源学人",
-      "channel_id": "wx:MzUzOTUzMDYxNw==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数7篇；原因待核查",
-      "first_detected": "2026-12-04",
-      "key": "wx:MzUzOTUzMDYxNw==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
-    },
     "wx:Mzg2MjYwMjM0MQ==|suspected_silence": {
       "account_name": "SOFC-SOEC-氢能技术",
       "channel_id": "wx:Mzg2MjYwMjM0MQ==",
       "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-02",
       "key": "wx:Mzg2MjYwMjM0MQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:Mzg2Mjg2NDExNQ==|identity_conflict": {
-      "account_name": "钠电材料",
-      "channel_id": "wx:Mzg2Mjg2NDExNQ==",
-      "detail": "同名渠道出现不同fakeid，已保留独立记录，未自动合并",
-      "first_detected": "2026-10-11",
-      "key": "wx:Mzg2Mjg2NDExNQ==|identity_conflict",
-      "rule": "identity_conflict",
-      "severity": "warning",
-      "suggested_action": "核查名录fakeid与同名公众号，确认后修正seed_accounts.csv中的名称或fakeid"
-    },
-    "wx:Mzg3OTY0MDk1MQ==|suspected_silence": {
-      "account_name": "能斯特新能源情报局",
-      "channel_id": "wx:Mzg3OTY0MDk1MQ==",
-      "detail": "连续119个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查",
-      "first_detected": "2026-12-02",
-      "key": "wx:Mzg3OTY0MDk1MQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "critical",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:Mzg4NTExMDU4NQ==|suspected_silence": {
-      "account_name": "电化学能源",
-      "channel_id": "wx:Mzg4NTExMDU4NQ==",
-      "detail": "连续17个完整数据日未抓到文章，历史发文间隔中位数5天；原因待核查",
-      "first_detected": "2026-12-03",
-      "key": "wx:Mzg4NTExMDU4NQ==|suspected_silence",
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
@@ -159,26 +39,6 @@
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:Mzk0MDY0OTQxOA==|suspected_silence": {
-      "account_name": "亚化固态电池",
-      "channel_id": "wx:Mzk0MDY0OTQxOA==",
-      "detail": "连续4个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-04",
-      "key": "wx:Mzk0MDY0OTQxOA==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:Mzk0NDQ5MjcxMg==|volume_drop": {
-      "account_name": "今日钠电",
-      "channel_id": "wx:Mzk0NDQ5MjcxMg==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
-      "first_detected": "2026-12-05",
-      "key": "wx:Mzk0NDQ5MjcxMg==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
     "wx:Mzk0NTMxNTMyNA==|suspected_silence": {
       "account_name": "集邦固态电池",
@@ -199,26 +59,6 @@
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzkxMzYxOTM5MQ==|suspected_silence": {
-      "account_name": "新能源探索录",
-      "channel_id": "wx:MzkxMzYxOTM5MQ==",
-      "detail": "连续11个完整数据日未抓到文章，历史发文间隔中位数3天；原因待核查",
-      "first_detected": "2026-12-03",
-      "key": "wx:MzkxMzYxOTM5MQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:MzkyNzc0MDc0MA==|volume_drop": {
-      "account_name": "今日锂电",
-      "channel_id": "wx:MzkyNzc0MDc0MA==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查",
-      "first_detected": "2026-12-05",
-      "key": "wx:MzkyNzc0MDc0MA==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
     "wx:MzkyOTIwNzE3Mg==|suspected_silence": {
       "account_name": "碳中和资料库",
@@ -7912,6 +7752,198 @@
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "罐坛情缘",
+      "channel_id": "wx:MzA3MDYzNjY1Ng==",
+      "date": "2026-12-05",
+      "detail": "连续43个完整数据日未抓到文章，历史发文间隔中位数2.5天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-02",
+      "key": "wx:MzA3MDYzNjY1Ng==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "critical",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "能斯特新能源情报局",
+      "channel_id": "wx:MzI0NjE4MTkwMg==",
+      "date": "2026-12-05",
+      "detail": "同名渠道出现不同fakeid，已保留独立记录，未自动合并",
+      "event": "paused",
+      "first_detected": "2026-10-18",
+      "key": "wx:MzI0NjE4MTkwMg==|identity_conflict",
+      "rule": "identity_conflict",
+      "severity": "warning",
+      "suggested_action": "核查名录fakeid与同名公众号，确认后修正seed_accounts.csv中的名称或fakeid"
+    },
+    {
+      "account_name": "JEnergyChem",
+      "channel_id": "wx:MzI2NDE0Mjc1Ng==",
+      "date": "2026-12-05",
+      "detail": "连续6个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-02",
+      "key": "wx:MzI2NDE0Mjc1Ng==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "深水科技咨询",
+      "channel_id": "wx:MzI2NTI1Njk5Mw==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3.5篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-04",
+      "key": "wx:MzI2NTI1Njk5Mw==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "国家能源局",
+      "channel_id": "wx:MzIwMTU0MTM4OA==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数4.5篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-04",
+      "key": "wx:MzIwMTU0MTM4OA==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "深储科技",
+      "channel_id": "wx:MzU1ODczMDk3MQ==",
+      "date": "2026-12-05",
+      "detail": "名单渠道在110个完整数据日均未观测；不能据此证明抓取失败",
+      "event": "paused",
+      "first_detected": "2026-10-11",
+      "key": "wx:MzU1ODczMDk3MQ==|never_observed",
+      "rule": "never_observed",
+      "severity": "warning",
+      "suggested_action": "核查是否已订阅/启用，fakeid与名称是否匹配，并人工查看最近发文"
+    },
+    {
+      "account_name": "第一锂电网",
+      "channel_id": "wx:MzU2NTEwMTg0OQ==",
+      "date": "2026-12-05",
+      "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-03",
+      "key": "wx:MzU2NTEwMTg0OQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "研之成理",
+      "channel_id": "wx:MzUxMDMzODg2Ng==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数8篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-04",
+      "key": "wx:MzUxMDMzODg2Ng==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "能源学人",
+      "channel_id": "wx:MzUzOTUzMDYxNw==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数7篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-04",
+      "key": "wx:MzUzOTUzMDYxNw==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "钠电材料",
+      "channel_id": "wx:Mzg2Mjg2NDExNQ==",
+      "date": "2026-12-05",
+      "detail": "同名渠道出现不同fakeid，已保留独立记录，未自动合并",
+      "event": "paused",
+      "first_detected": "2026-10-11",
+      "key": "wx:Mzg2Mjg2NDExNQ==|identity_conflict",
+      "rule": "identity_conflict",
+      "severity": "warning",
+      "suggested_action": "核查名录fakeid与同名公众号，确认后修正seed_accounts.csv中的名称或fakeid"
+    },
+    {
+      "account_name": "能斯特新能源情报局",
+      "channel_id": "wx:Mzg3OTY0MDk1MQ==",
+      "date": "2026-12-05",
+      "detail": "连续119个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-02",
+      "key": "wx:Mzg3OTY0MDk1MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "critical",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "电化学能源",
+      "channel_id": "wx:Mzg4NTExMDU4NQ==",
+      "date": "2026-12-05",
+      "detail": "连续17个完整数据日未抓到文章，历史发文间隔中位数5天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-03",
+      "key": "wx:Mzg4NTExMDU4NQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "亚化固态电池",
+      "channel_id": "wx:Mzk0MDY0OTQxOA==",
+      "date": "2026-12-05",
+      "detail": "连续4个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-04",
+      "key": "wx:Mzk0MDY0OTQxOA==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "今日钠电",
+      "channel_id": "wx:Mzk0NDQ5MjcxMg==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-05",
+      "key": "wx:Mzk0NDQ5MjcxMg==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "新能源探索录",
+      "channel_id": "wx:MzkxMzYxOTM5MQ==",
+      "date": "2026-12-05",
+      "detail": "连续11个完整数据日未抓到文章，历史发文间隔中位数3天；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-03",
+      "key": "wx:MzkxMzYxOTM5MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "今日锂电",
+      "channel_id": "wx:MzkyNzc0MDc0MA==",
+      "date": "2026-12-05",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查",
+      "event": "paused",
+      "first_detected": "2026-12-05",
+      "key": "wx:MzkyNzc0MDc0MA==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     }
   ]
 }
