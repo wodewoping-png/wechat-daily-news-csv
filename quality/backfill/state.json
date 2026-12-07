@@ -902,7 +902,9 @@
       "first": "2026-12-05",
       "kind": "channel",
       "name": "中国可再生能源学会地热能专委会",
-      "status": "pending",
+      "observed": "2026-12-06",
+      "resolved": "2026-12-07",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-07"
     },
@@ -939,7 +941,7 @@
       "first": "2026-12-05",
       "kind": "channel",
       "name": "亚化固态电池",
-      "status": "pending",
+      "status": "disabled",
       "threshold": 3,
       "until": "2026-12-07"
     },
@@ -1038,6 +1040,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-07",
+          "result": "reserved",
+          "run": "47775870106:1"
         }
       ],
       "channel": "wx:Mzk0NzY5Mzg1OA==",
@@ -1186,6 +1193,11 @@
             "errors": [],
             "start": "2026-12-03"
           }
+        },
+        {
+          "day": "2026-12-07",
+          "result": "reserved",
+          "run": "47775870106:1"
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
