@@ -1,29 +1,28 @@
 {
-  "articles": 3640,
+  "articles": 3936,
   "classification_complete": true,
-  "complete": false,
+  "complete": true,
   "daily_fingerprints": {
+    "2026-11-28": "3564ba6bf4b0dcd0d153cdf59a89c05b6a443e01315b2dba3037e814aa23ba5a",
+    "2026-11-29": "61ae85a6acb86254b2e4ef44ccef714d2aab72951a3e5e7ff2be491d00afb0d3",
     "2026-11-30": "fe25ba8b5c60554e0a47f4fc8e741a6bfb043ad1921fc97b9f22ed075cf19233",
     "2026-12-01": "4792f26e368205a42bf1f43c2ccd4da72d6497844dbf12e0935a1526eb070d39",
     "2026-12-02": "32378c943d62d0f01711dda81f2ba9720140410db22eb2b751be81dfedad2705",
     "2026-12-03": "4b7c3a88e803f3584c8a9ab56fcf316cb1b3e7bd02ebfb661555dc5140c93258",
-    "2026-12-04": "fb4baac3d409af197b3f58a4a7736b28dfffbc89308b01dc574f5cdbad33a044",
-    "2026-12-05": "7c1b7fc9e0a6c5e72d9a34482cb2a476b2e88fd14a894d856c1b85e139f94073"
+    "2026-12-04": "fb4baac3d409af197b3f58a4a7736b28dfffbc89308b01dc574f5cdbad33a044"
   },
-  "data_complete": false,
-  "end": "2026-12-06",
+  "data_complete": true,
+  "end": "2026-12-04",
   "failed_or_stale_dates": [],
-  "file": "2026-W49.partial.csv",
-  "missing_dates": [
-    "2026-12-06"
-  ],
+  "file": "2026-W49.csv",
+  "missing_dates": [],
   "model": "glm-5.3-flash",
   "pending_classification_dates": [],
-  "start": "2026-11-30",
+  "start": "2026-11-28",
   "statuses": {
-    "不在框架内": 911,
-    "已分类": 2319,
-    "待复核": 410
+    "不在框架内": 970,
+    "已分类": 2502,
+    "待复核": 464
   },
   "taxonomy_version": "2026-10-16",
   "week": "2026-W49"
