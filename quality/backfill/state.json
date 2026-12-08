@@ -141,7 +141,9 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "核闻天下",
-      "status": "pending",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -402,7 +404,9 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "先进能源科技战略情报研究中心",
-      "status": "pending",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -720,7 +724,9 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "地学前沿观察",
-      "status": "pending",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -789,7 +795,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "SOFC-SOEC-氢能技术",
-      "status": "exhausted",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
@@ -1381,7 +1389,9 @@
       "first": "2026-12-06",
       "kind": "channel",
       "name": "碳中和资料库",
-      "status": "exhausted",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-08"
     },
@@ -1471,7 +1481,8 @@
       "detected": "2026-12-08",
       "first": "2026-12-09",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-08",
+      "status": "recovered",
       "until": "2026-12-11"
     }
   },
