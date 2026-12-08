@@ -37,6 +37,11 @@
     ],
     "reason": "核心是开发Vivace机器学习力场用于聚合物大规模分子动力学模拟，预测密度与玻璃化转变"
   },
+  "610160f4233c9a231daaae28d9ddea98f651d064eec9ec7baa7a3dd4c58890c4": {
+    "classified_at": "2026-12-08T11:29:54.482588+00:00",
+    "matches": [],
+    "reason": "中央政治局综合经济工作会议，绿色低碳转型仅泛泛提及，无明确主要产业对象，不宜强配"
+  },
   "6105511f4b34921be80f425063d8d60c9a70f0974e2b3f967e129f8ecbef8672": {
     "classified_at": "2026-11-18T07:51:54.765964+00:00",
     "matches": [
@@ -525,6 +530,33 @@
       }
     ],
     "reason": "电力市场与储能收益机制主题"
+  },
+  "613fba2909e1d44dea6bc3353014f2fce0b5ba047d3f9583a9bf53c418ff2070": {
+    "classified_at": "2026-12-08T11:38:30.131677+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "发布基于DeepSeek V4.1 Flash深度训练的网络安全垂域文本大模型MopMonk-DS-1.0-Preview，覆盖漏洞利用等能力"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.55,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "技术报告包含MoE架构算子级推理优化（RoPE-Attention融合、专家投影融合等），属模型工程改进"
+      }
+    ],
+    "reason": "安全垂域大模型发布及其推理优化技术"
   },
   "6146b59eccb3d40786e09eff410997343d4d56edd824fb8290d6b6991add5bac": {
     "classified_at": "2026-11-25T17:30:22.533266+00:00",

@@ -1438,6 +1438,32 @@
     ],
     "reason": "标题显示电规总院对人工智能与能源融合发展的思考，推测核心为算力能源基础设施，但正文缺失，证据不足故低置信度"
   },
+  "bc83c8b3f6b24d37589cff0ad82a645a5cc6d37165bcd85c3f5f8ab6f2f04c3a": {
+    "classified_at": "2026-12-08T10:58:30.317610+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "核心事件为美银研判AI服务器需求驱动下DRAM、NAND、HBM等存储半导体市场景气延续至2030年"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.35,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "存储芯片价格、供应与HBM产品为具体讨论对象，可作为次要芯片类补充"
+      }
+    ],
+    "reason": "核心事件为美银研判AI服务器需求驱动下DRAM、NAND、HBM等存储半导体市场景气延续至2030年"
+  },
   "bc87be41c923e5f56aa6be279b397a62e249cfdb559d4b17afc1e3d8313bbbdd": {
     "classified_at": "2026-11-15T07:16:15.764145+00:00",
     "matches": [

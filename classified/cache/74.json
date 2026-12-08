@@ -331,6 +331,22 @@
     ],
     "reason": "行业动态新闻，核心对象为AI芯片用存储芯片供需"
   },
+  "7419e11409051080b13423bce286cc8d3e10c0614bd2dc17d739665284c677cb": {
+    "classified_at": "2026-12-08T11:46:05.594155+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "全文深入解析半导体前道制造中的STI浅沟槽隔离、CMP平坦化、SiN衬层应力工程等芯片制造工艺技术"
+      }
+    ],
+    "reason": "核心技术对象为半导体制造工艺（STI隔离结构与相关材料应力调控），拉曼检测与TCAD仅为分析手段"
+  },
   "7419f318a9ba95f8f8122dd46369a6efdb1359d51a7a7a136165eaa7396e3f77": {
     "classified_at": "2026-11-21T07:08:58.572805+00:00",
     "matches": [
@@ -1306,6 +1322,53 @@
     ],
     "reason": "Anthropic红队研究评估Qwen、GLM等文本大模型在陌生硬件上的自主部署与复制能力前沿，属大模型能力边界研究，框架内无AI安全专类故给低置信度"
   },
+  "7468b0bae1d0ada07bcd096b81b3fb0555a4b11b7e6082c1c64ef53db1fe8f7d": {
+    "classified_at": "2026-12-08T11:25:43.929665+00:00",
+    "matches": [
+      {
+        "category_id": "C036",
+        "confidence": 0.85,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量存储",
+          "化学能",
+          "氢基能源",
+          "可再生燃料",
+          "绿甲醇"
+        ],
+        "reason": "招标公告核心为20.83万吨/年绿色甲醇装置初步设计，绿色甲醇是项目主要产品"
+      },
+      {
+        "category_id": "C037",
+        "confidence": 0.65,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量存储",
+          "化学能",
+          "氢基能源",
+          "可再生燃料",
+          "绿色油品"
+        ],
+        "reason": "项目配套建设1万吨/年SAF装置，绿色航油为次要产品"
+      },
+      {
+        "category_id": "C002",
+        "confidence": 0.6,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能源测",
+          "一次能源转化",
+          "燃料转化（热/电）",
+          "生物质燃料"
+        ],
+        "reason": "第二项招标为60MW生物质发电EPC项目，含生物质锅炉与汽轮发电机组"
+      }
+    ],
+    "reason": "绿氢耦合生物质绿色醇油一体化项目招标，绿醇为主、SAF和生物质发电为辅"
+  },
   "7469debd8e7132226d813388e0ecd0b7bdf8dbcf071f8f48b9706823a6d22207": {
     "classified_at": "2026-11-03T15:28:11.614400+00:00",
     "matches": [
@@ -1891,6 +1954,43 @@
       }
     ],
     "reason": "核心为无人机F10的气动构型设计、模型预测控制与MegaDock自主收放系统，属具身智能硬件与控制"
+  },
+  "74a252c1707a1c26ce2a90d060f51b9e840dcf43e99c57556b8f3e1511a4e806": {
+    "classified_at": "2026-12-08T11:59:22.750963+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "AI速递主体为底座大模型进展：Claude预训练曲线、Gemini编程调用、MiniMax M4、OpenAI与Anthropic模型能力等"
+      },
+      {
+        "category_id": "C088",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "多条涉及AI4S：DeepMind用AI形式化2.8万篇数学论文、腾讯混元Hy4数学证明、Isomorphic Labs AI制药、阶跃科研助力计划"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "EwOS与KUDA框架兼容CUDA跨GPU运行、MiniMax自建基础设施与训练效率优化等属AI工程改进"
+      }
+    ],
+    "reason": "AI速递主体为底座大模型进展：Claude预训练曲线、Gemini编程调用、MiniMax M4、OpenAI与Anthropic模型能力等"
   },
   "74a4766a4744fbbb3e18f3ebe466e98fbf3fdd380ab1be43272b8a82ad0cd9da": {
     "classified_at": "2026-11-01T09:45:15.373603+00:00",
