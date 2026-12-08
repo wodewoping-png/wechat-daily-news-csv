@@ -1,0 +1,15 @@
+{
+  "articles": 1,
+  "complete": true,
+  "date": "2026-12-08",
+  "duplicate_rows": 0,
+  "excluded_rows": 0,
+  "model": "glm-5.3-flash",
+  "output_sha256": "5daccbe9d106bba88c43bc93d76631ca33fad1563c9ca8d3a1e71c035563c0a3",
+  "source_fingerprint": "bca731aec70d817bfdb58554e0dd6e8ca918dd66dafa815b51e966218635a601",
+  "source_rows": 1,
+  "statuses": {
+    "不在框架内": 1
+  },
+  "taxonomy_version": "2026-10-16"
+}
