@@ -1,6 +1,8 @@
 {
   "archive_start": "2026-06-15",
-  "channel_only_dates": [],
+  "channel_only_dates": [
+    "2026-12-08"
+  ],
   "jobs": {
     "channel:wx:MzA3MDYzNjY1Ng==:2026-10-23": {
       "after": "2026-10-23",
@@ -151,9 +153,18 @@
       "after": "2026-12-04",
       "attempts": [
         {
+          "added": {
+            "2026-12-08": 1
+          },
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "found",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -161,7 +172,8 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "Gartner公司",
-      "status": "pending",
+      "resolved": "2026-12-09",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
     },
@@ -229,9 +241,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzAwNTc5OTM3Mg==",
@@ -449,9 +468,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzIxMTQyMzE0OQ==",
@@ -536,9 +562,16 @@
       "after": "2026-12-04",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzIzMjAwNzAyOA==",
@@ -637,9 +670,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzU2OTczMzI1MQ==",
@@ -655,9 +695,16 @@
       "after": "2026-12-04",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48109558095:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48109558095:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzU3Mjk1OTQ0Ng==",
