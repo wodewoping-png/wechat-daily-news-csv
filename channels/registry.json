@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "channels": [
     {
       "account_name": "北京大学能源研究院",
@@ -3105,10 +3105,10 @@
       "fakeid": "MzA5NjQyNjMxNA==",
       "first_observed": "2026-06-15",
       "in_active_roster": true,
-      "last_observed": "2026-12-04",
+      "last_observed": "2026-12-08",
       "listed_since": "2026-08-18",
       "origin": "名单+每日CSV",
-      "sample_url": "http://mp.weixin.qq.com/s?__biz=MzA5NjQyNjMxNA==&mid=2651422561&idx=1&sn=d3de8bb87a293b76fd5acf7e63442bbd",
+      "sample_url": "http://mp.weixin.qq.com/s?__biz=MzA5NjQyNjMxNA==&mid=2651422575&idx=1&sn=7d1a63d9115baf7ed7493616317cd0d2",
       "seed_name": "Gartner公司",
       "source_reference": "项目公众号完整名录 2026-12-03",
       "source_type": "微信公众号",
