@@ -147,6 +147,24 @@
       "threshold": 3,
       "until": "2026-12-10"
     },
+    "channel:wx:MzA5NjQyNjMxNA==:2026-12-04": {
+      "after": "2026-12-04",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
+        }
+      ],
+      "channel": "wx:MzA5NjQyNjMxNA==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "Gartner公司",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-11"
+    },
     "channel:wx:MzAwMDE3Njk0OA==:2026-11-26": {
       "after": "2026-11-26",
       "attempts": [
@@ -209,6 +227,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
         }
       ],
       "channel": "wx:MzAwNTc5OTM3Mg==",
@@ -424,6 +447,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
         }
       ],
       "channel": "wx:MzIxMTQyMzE0OQ==",
@@ -503,6 +531,24 @@
       "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzIzMjAwNzAyOA==:2026-12-04": {
+      "after": "2026-12-04",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
+        }
+      ],
+      "channel": "wx:MzIzMjAwNzAyOA==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "清华大学能源互联网创新研究院",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-11"
     },
     "channel:wx:MzU2NTEwMTg0OQ==:2026-11-27": {
       "after": "2026-11-27",
@@ -589,6 +635,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
         }
       ],
       "channel": "wx:MzU2OTczMzI1MQ==",
@@ -599,6 +650,24 @@
       "status": "pending",
       "threshold": 3,
       "until": "2026-12-10"
+    },
+    "channel:wx:MzU3Mjk1OTQ0Ng==:2026-12-04": {
+      "after": "2026-12-04",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48109558095:1"
+        }
+      ],
+      "channel": "wx:MzU3Mjk1OTQ0Ng==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "晚点LatePost",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-11"
     },
     "channel:wx:MzUyMDk5MjA2NQ==:2026-12-01": {
       "after": "2026-12-01",
@@ -1099,7 +1168,9 @@
       "first": "2026-12-05",
       "kind": "channel",
       "name": "亚化固态电池",
-      "status": "disabled",
+      "observed": "2026-12-07",
+      "resolved": "2026-12-09",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-07"
     },
@@ -1484,6 +1555,15 @@
       "resolved": "2026-12-08",
       "status": "recovered",
       "until": "2026-12-11"
+    },
+    "file:2026-12-08": {
+      "attempts": [],
+      "date": "2026-12-08",
+      "detected": "2026-12-09",
+      "first": "2026-12-10",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-12"
     }
   },
   "version": 1
