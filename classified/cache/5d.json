@@ -784,6 +784,22 @@
     ],
     "reason": "核心为DN-SBF分子桥提升无机钙钛矿太阳能电池效率至22.40%，属光伏技术进展"
   },
+  "5d48e3e260baf93ce7476e16460cbcf136c5e89880c51adc6a41878d64fdd962": {
+    "classified_at": "2026-12-09T12:12:22.561913+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "OpenAI、英伟达、微软等推动AI Agent上下文跨平台互操作标准（MCP、Skills等），属AI软件层生态工程与标准化工作"
+      }
+    ],
+    "reason": "AI Agent互操作标准倡议，非模型本身发布，归入AI软件层工程改进"
+  },
   "5d491560582560dd1ebe8b60b589f17b8ba8fae8d6f9199125fc475617fc3db5": {
     "classified_at": "2026-10-17T05:49:44.506537+00:00",
     "matches": [

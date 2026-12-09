@@ -2083,6 +2083,27 @@
     ],
     "reason": "报道中南大学Nature Nanotechnology锂电正极材料研究，核心对象为锂电体系"
   },
+  "43d78d950cb019c3073bca4e5892fafb1dbdf5336e7658dbb63b622aba88e57d": {
+    "classified_at": "2026-12-09T12:10:26.365102+00:00",
+    "matches": [
+      {
+        "category_id": "C020",
+        "confidence": 0.9,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量存储",
+          "电化学储能",
+          "二次电池",
+          "传统蓄电池",
+          "有机体系",
+          "锂电"
+        ],
+        "reason": "核心为锂离子电池（NCA/NMC/LFP电芯）日历老化容量衰减的实验研究"
+      }
+    ],
+    "reason": "核心为锂离子电池（NCA/NMC/LFP电芯）日历老化容量衰减的实验研究"
+  },
   "43d8337e64c5d6ba17cc79b7387e9c3b2cba5ea989e73fcc427b1e85ea74bb57": {
     "classified_at": "2026-11-01T09:03:12.208259+00:00",
     "matches": [
