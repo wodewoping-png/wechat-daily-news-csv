@@ -425,6 +425,24 @@
       "threshold": 9,
       "until": "2026-12-05"
     },
+    "channel:wx:MzI5MTcxMTA3Mw==:2026-12-05": {
+      "after": "2026-12-05",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48288305861:1"
+        }
+      ],
+      "channel": "wx:MzI5MTcxMTA3Mw==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "麻省理工科技评论APP",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-11"
+    },
     "channel:wx:MzI5NzQwMjAxNQ==:2026-12-03": {
       "after": "2026-12-03",
       "attempts": [
@@ -743,6 +761,24 @@
       "threshold": 3,
       "until": "2026-12-07"
     },
+    "channel:wx:MzUyMDk5MjA2NQ==:2026-12-05": {
+      "after": "2026-12-05",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48288305861:1"
+        }
+      ],
+      "channel": "wx:MzUyMDk5MjA2NQ==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "The Hydrogen Online",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-11"
+    },
     "channel:wx:MzUyMzk5OTg3Ng==:2026-11-21": {
       "after": "2026-11-21",
       "attempts": [
@@ -964,6 +1000,24 @@
       "status": "recovered",
       "threshold": 6,
       "until": "2026-12-05"
+    },
+    "channel:wx:Mzg3ODk3MTcwOA==:2026-12-02": {
+      "after": "2026-12-02",
+      "attempts": [
+        {
+          "day": "2026-12-09",
+          "result": "reserved",
+          "run": "48288305861:1"
+        }
+      ],
+      "channel": "wx:Mzg3ODk3MTcwOA==",
+      "detected": "2026-12-09",
+      "first": "2026-12-09",
+      "kind": "channel",
+      "name": "中国国际可再生能源署合作办公室",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-11"
     },
     "channel:wx:Mzg3OTY0MDk1MQ==:2026-07-24": {
       "after": "2026-07-24",
