@@ -251,6 +251,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
         }
       ],
       "channel": "wx:MzAwNTc5OTM3Mg==",
@@ -507,6 +512,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
         }
       ],
       "channel": "wx:MzIxMTQyMzE0OQ==",
@@ -608,7 +618,9 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "清华大学能源互联网创新研究院",
-      "status": "pending",
+      "observed": "2026-12-08",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
     },
@@ -709,6 +721,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
         }
       ],
       "channel": "wx:MzU2OTczMzI1MQ==",
@@ -741,7 +758,9 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "晚点LatePost",
-      "status": "pending",
+      "observed": "2026-12-08",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
     },
@@ -786,6 +805,11 @@
             "errors": [],
             "start": "2026-12-03"
           }
+        },
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
         }
       ],
       "channel": "wx:MzUyMDk5MjA2NQ==",
@@ -1033,6 +1057,11 @@
             "errors": [],
             "start": "2026-12-03"
           }
+        },
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
         }
       ],
       "channel": "wx:Mzg3ODk3MTcwOA==",
@@ -1537,7 +1566,9 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "新能源探索录",
-      "status": "exhausted",
+      "observed": "2026-12-08",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 9,
       "until": "2026-12-06"
     },
@@ -1683,13 +1714,28 @@
       "until": "2026-12-11"
     },
     "file:2026-12-08": {
-      "attempts": [],
+      "attempts": [
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48380265968:1"
+        }
+      ],
       "date": "2026-12-08",
       "detected": "2026-12-09",
       "first": "2026-12-10",
       "kind": "file",
-      "status": "waiting",
+      "status": "pending",
       "until": "2026-12-12"
+    },
+    "file:2026-12-09": {
+      "attempts": [],
+      "date": "2026-12-09",
+      "detected": "2026-12-10",
+      "first": "2026-12-11",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-13"
     }
   },
   "version": 1
