@@ -1,7 +1,7 @@
 {
   "archive_start": "2026-06-15",
   "channel_only_dates": [
-    "2026-12-08"
+    "2026-12-09"
   ],
   "jobs": {
     "channel:wx:MzA3MDYzNjY1Ng==:2026-10-23": {
@@ -253,9 +253,18 @@
           }
         },
         {
+          "added": {
+            "2026-12-09": 1
+          },
           "day": "2026-12-10",
-          "result": "reserved",
-          "run": "48380265968:1"
+          "errors": [],
+          "result": "found",
+          "run": "48380265968:1",
+          "unfiltered_check": {
+            "end": "2026-12-09",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzAwNTc5OTM3Mg==",
@@ -263,7 +272,8 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "数据与情报科学英文刊",
-      "status": "pending",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 18,
       "until": "2026-12-10"
     },
@@ -514,9 +524,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-10",
-          "result": "reserved",
-          "run": "48380265968:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48380265968:1",
+          "unfiltered_check": {
+            "end": "2026-12-09",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzIxMTQyMzE0OQ==",
@@ -524,7 +541,7 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "先进电池材料",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -723,9 +740,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-10",
-          "result": "reserved",
-          "run": "48380265968:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48380265968:1",
+          "unfiltered_check": {
+            "end": "2026-12-09",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzU2OTczMzI1MQ==",
@@ -733,7 +757,7 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "低碳节能环保技术",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -807,9 +831,18 @@
           }
         },
         {
+          "added": {
+            "2026-12-09": 4
+          },
           "day": "2026-12-10",
-          "result": "reserved",
-          "run": "48380265968:1"
+          "errors": [],
+          "result": "found",
+          "run": "48380265968:1",
+          "unfiltered_check": {
+            "end": "2026-12-09",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:MzUyMDk5MjA2NQ==",
@@ -817,7 +850,8 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "The Hydrogen Online",
-      "status": "pending",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
     },
@@ -1059,9 +1093,18 @@
           }
         },
         {
+          "added": {
+            "2026-12-09": 2
+          },
           "day": "2026-12-10",
-          "result": "reserved",
-          "run": "48380265968:1"
+          "errors": [],
+          "result": "found",
+          "run": "48380265968:1",
+          "unfiltered_check": {
+            "end": "2026-12-09",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg3ODk3MTcwOA==",
@@ -1069,7 +1112,8 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "中国国际可再生能源署合作办公室",
-      "status": "pending",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "threshold": 6,
       "until": "2026-12-11"
     },
@@ -1716,8 +1760,12 @@
     "file:2026-12-08": {
       "attempts": [
         {
+          "added": {
+            "2026-12-08": 9
+          },
           "day": "2026-12-10",
-          "result": "reserved",
+          "errors": [],
+          "result": "found",
           "run": "48380265968:1"
         }
       ],
@@ -1725,7 +1773,8 @@
       "detected": "2026-12-09",
       "first": "2026-12-10",
       "kind": "file",
-      "status": "pending",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "until": "2026-12-12"
     },
     "file:2026-12-09": {
