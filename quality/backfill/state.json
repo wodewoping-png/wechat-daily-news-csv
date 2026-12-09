@@ -429,9 +429,19 @@
       "after": "2026-12-05",
       "attempts": [
         {
+          "added": {
+            "2026-12-07": 1,
+            "2026-12-08": 0
+          },
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48288305861:1"
+          "errors": [],
+          "result": "found",
+          "run": "48288305861:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-12-03"
+          }
         }
       ],
       "channel": "wx:MzI5MTcxMTA3Mw==",
@@ -439,7 +449,8 @@
       "first": "2026-12-09",
       "kind": "channel",
       "name": "麻省理工科技评论APP",
-      "status": "pending",
+      "resolved": "2026-12-09",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
     },
@@ -765,9 +776,16 @@
       "after": "2026-12-05",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48288305861:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48288305861:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-12-03"
+          }
         }
       ],
       "channel": "wx:MzUyMDk5MjA2NQ==",
@@ -1005,9 +1023,16 @@
       "after": "2026-12-02",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-09",
-          "result": "reserved",
-          "run": "48288305861:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48288305861:1",
+          "unfiltered_check": {
+            "end": "2026-12-08",
+            "errors": [],
+            "start": "2026-12-03"
+          }
         }
       ],
       "channel": "wx:Mzg3ODk3MTcwOA==",
