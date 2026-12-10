@@ -82,10 +82,10 @@
     }
   ],
   "as_of": "2026-12-09",
-  "channel_count": 277,
+  "channel_count": 278,
   "enabled_channel_count": 183,
   "feed_status": "ok",
   "observed_active_channels": 127,
   "observed_articles": 573,
-  "paused_channel_count": 94
+  "paused_channel_count": 95
 }
