@@ -1,15 +1,15 @@
 {
-  "articles": 3936,
-  "classification_complete": true,
-  "complete": true,
+  "articles": 4061,
+  "classification_complete": false,
+  "complete": false,
   "daily_fingerprints": {
     "2026-11-28": "3564ba6bf4b0dcd0d153cdf59a89c05b6a443e01315b2dba3037e814aa23ba5a",
     "2026-11-29": "61ae85a6acb86254b2e4ef44ccef714d2aab72951a3e5e7ff2be491d00afb0d3",
     "2026-11-30": "fe25ba8b5c60554e0a47f4fc8e741a6bfb043ad1921fc97b9f22ed075cf19233",
     "2026-12-01": "4792f26e368205a42bf1f43c2ccd4da72d6497844dbf12e0935a1526eb070d39",
     "2026-12-02": "32378c943d62d0f01711dda81f2ba9720140410db22eb2b751be81dfedad2705",
-    "2026-12-03": "4b7c3a88e803f3584c8a9ab56fcf316cb1b3e7bd02ebfb661555dc5140c93258",
-    "2026-12-04": "fb4baac3d409af197b3f58a4a7736b28dfffbc89308b01dc574f5cdbad33a044"
+    "2026-12-03": "27b0a11d9d74a506b9202ffc7fe9769bb1cf1c911f8b2fa75f451d1e07be7653",
+    "2026-12-04": "917624ba0a9ca1c6fd34205e0aba305fc9256baa1fcb092414b89ff5a5e39475"
   },
   "data_complete": true,
   "end": "2026-12-04",
@@ -17,11 +17,15 @@
   "file": "2026-W49.csv",
   "missing_dates": [],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [],
+  "pending_classification_dates": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
   "start": "2026-11-28",
   "statuses": {
     "不在框架内": 970,
     "已分类": 2502,
+    "待分类": 125,
     "待复核": 464
   },
   "taxonomy_version": "2026-10-16",
