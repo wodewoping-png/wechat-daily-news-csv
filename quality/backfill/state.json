@@ -1309,9 +1309,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-11",
-          "result": "reserved",
-          "run": "48645213328:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48645213328:1",
+          "unfiltered_check": {
+            "end": "2026-12-10",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg4OTgyMTc1OA==",
@@ -1378,9 +1385,18 @@
           }
         },
         {
+          "added": {
+            "2026-12-10": 1
+          },
           "day": "2026-12-11",
-          "result": "reserved",
-          "run": "48645213328:1"
+          "errors": [],
+          "result": "found",
+          "run": "48645213328:1",
+          "unfiltered_check": {
+            "end": "2026-12-10",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzk0MDQ5MTE5OQ==",
@@ -1388,7 +1404,8 @@
       "first": "2026-12-10",
       "kind": "channel",
       "name": "中国可再生能源学会地热能专委会",
-      "status": "pending",
+      "resolved": "2026-12-11",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-12"
     },
