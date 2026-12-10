@@ -1293,6 +1293,24 @@
       "threshold": 15,
       "until": "2026-12-06"
     },
+    "channel:wx:Mzg4OTgyMTc1OA==:2026-11-18": {
+      "after": "2026-11-18",
+      "attempts": [
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48443352284:1"
+        }
+      ],
+      "channel": "wx:Mzg4OTgyMTc1OA==",
+      "detected": "2026-12-10",
+      "first": "2026-12-10",
+      "kind": "channel",
+      "name": "光本位",
+      "status": "pending",
+      "threshold": 21,
+      "until": "2026-12-12"
+    },
     "channel:wx:Mzk0MDQ5MTE5OQ==:2026-12-01": {
       "after": "2026-12-01",
       "attempts": [
@@ -1331,6 +1349,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-07"
+    },
+    "channel:wx:Mzk0MDQ5MTE5OQ==:2026-12-06": {
+      "after": "2026-12-06",
+      "attempts": [
+        {
+          "day": "2026-12-10",
+          "result": "reserved",
+          "run": "48443352284:1"
+        }
+      ],
+      "channel": "wx:Mzk0MDQ5MTE5OQ==",
+      "detected": "2026-12-10",
+      "first": "2026-12-10",
+      "kind": "channel",
+      "name": "中国可再生能源学会地热能专委会",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-12"
     },
     "channel:wx:Mzk0MDY0OTQxOA==:2026-12-01": {
       "after": "2026-12-01",
@@ -1781,7 +1817,8 @@
       "detected": "2026-12-10",
       "first": "2026-12-11",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-10",
+      "status": "recovered",
       "until": "2026-12-13"
     }
   },
