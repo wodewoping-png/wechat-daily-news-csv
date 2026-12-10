@@ -1,7 +1,7 @@
 {
   "articles": 4061,
-  "classification_complete": false,
-  "complete": false,
+  "classification_complete": true,
+  "complete": true,
   "daily_fingerprints": {
     "2026-11-28": "3564ba6bf4b0dcd0d153cdf59a89c05b6a443e01315b2dba3037e814aa23ba5a",
     "2026-11-29": "61ae85a6acb86254b2e4ef44ccef714d2aab72951a3e5e7ff2be491d00afb0d3",
@@ -17,16 +17,12 @@
   "file": "2026-W49.csv",
   "missing_dates": [],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [
-    "2026-12-03",
-    "2026-12-04"
-  ],
+  "pending_classification_dates": [],
   "start": "2026-11-28",
   "statuses": {
-    "不在框架内": 970,
-    "已分类": 2502,
-    "待分类": 125,
-    "待复核": 464
+    "不在框架内": 1016,
+    "已分类": 2558,
+    "待复核": 487
   },
   "taxonomy_version": "2026-10-16",
   "week": "2026-W49"

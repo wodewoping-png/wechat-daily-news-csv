@@ -2029,6 +2029,32 @@
     ],
     "reason": "锂电池市场综述，锂电为主分类，废电池回收为明确辅类；钠电、固态电池仅顺带提及不触发"
   },
+  "aaf2e78a8258ddfc3876d6f497218bca85bfc4784a787fc49333c41897c8e8c4": {
+    "classified_at": "2026-12-10T22:07:51.117019+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "核心事件为存储芯片（DRAM/NAND/HBM）产业格局与晶圆厂产能、设备国产化分析，属AI硬件层半导体产业"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.55,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "以DRAM、NAND、HBM等存储芯片产品价格与市场份额为核心讨论对象"
+      }
+    ],
+    "reason": "核心事件为存储芯片（DRAM/NAND/HBM）产业格局与晶圆厂产能、设备国产化分析，属AI硬件层半导体产业"
+  },
   "aaf669e92376c920ea6f5a3f770077b288c26bc0d6153df0f56161ac06a1afb5": {
     "classified_at": "2026-10-31T07:05:08.513061+00:00",
     "matches": [

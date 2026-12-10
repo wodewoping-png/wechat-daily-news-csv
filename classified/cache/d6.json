@@ -2394,6 +2394,22 @@
     "matches": [],
     "reason": "内容为文学期刊抄袭致歉事件，属文化出版领域，框架内无对应分类"
   },
+  "d6e4840ccbbad30776fd970fa62909bd80e9dfcd1f83dbfbaa31b26365dea107": {
+    "classified_at": "2026-12-10T21:42:15.283692+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.65,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "系统介绍MOSFET、IGBT、SiC/GaN、新型存储器、传感器与光电器件的半导体器件技术体系"
+      }
+    ],
+    "reason": "通用半导体器件技术综述，框架内最接近的是半导体类别，非AI专属故置信度中等"
+  },
   "d6e551c5b39c19b07b8981944e0bf03bbbc2cdc57f80c58b8f997efa7f1c2725": {
     "classified_at": "2026-12-06T07:52:29.381161+00:00",
     "matches": [
