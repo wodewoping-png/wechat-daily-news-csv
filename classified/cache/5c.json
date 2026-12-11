@@ -139,6 +139,33 @@
     ],
     "reason": "表面科学/催化基础研究，辅以DFT理论建模"
   },
+  "5c0ab451d84d9fd5bc86a6ea5cea804859d2c41c79610615ea39777c042966b0": {
+    "classified_at": "2026-12-11T15:34:19.303285+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "对谈核心聚焦AI驱动科学研究：虚拟细胞模拟、AI药物设计、AlphaFold蛋白质结构预测等，属AI4S"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "文中大量讨论大语言模型（Gemini、RLHF、Transformer）的爆发与AGI进程，涉及文本底座大模型"
+      }
+    ],
+    "reason": "对谈核心聚焦AI驱动科学研究：虚拟细胞模拟、AI药物设计、AlphaFold蛋白质结构预测等，属AI4S"
+  },
   "5c0b1d09fdd4046cb30abc2f3a3003eb9f10473b2a4fac92bc095f8e476cf3cd": {
     "classified_at": "2026-12-03T03:47:23.914847+00:00",
     "matches": [],

@@ -1362,6 +1362,22 @@
     ],
     "reason": "核心事件为442MWh电池储能项目订单，采用700Ah+锂电大电芯的Gen 8储能系统"
   },
+  "979e61318613c402599bb667d737a4866fde017ba799a1fe7f775614e10d2d9e": {
+    "classified_at": "2026-12-11T16:06:42.167350+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心事件为博通财报超预期，增长主要由AI芯片（为OpenAI、Anthropic、Meta、谷歌定制的AI半导体）业务驱动，属AI硬件层芯片产业"
+      }
+    ],
+    "reason": "核心事件为博通财报超预期，增长主要由AI芯片（为OpenAI、Anthropic、Meta、谷歌定制的AI半导体）业务驱动，属AI硬件层芯片产业"
+  },
   "979f9f7cacaf14edc055c6721527fdcfa13e09b3f080b23dde3f796ec573ab64": {
     "classified_at": "2026-10-19T05:16:04.150727+00:00",
     "matches": [
