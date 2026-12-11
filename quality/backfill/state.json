@@ -409,7 +409,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "地热能在线",
-      "status": "exhausted",
+      "observed": "2026-12-10",
+      "resolved": "2026-12-11",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
@@ -1868,7 +1870,8 @@
       "detected": "2026-12-11",
       "first": "2026-12-12",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-11",
+      "status": "recovered",
       "until": "2026-12-14"
     }
   },
