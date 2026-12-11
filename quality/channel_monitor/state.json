@@ -1,19 +1,9 @@
 {
   "active": {
-    "wx:MzI4NTE0MTI5MQ==|suspected_silence": {
-      "account_name": "地热能在线",
-      "channel_id": "wx:MzI4NTE0MTI5MQ==",
-      "detail": "连续12个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-02",
-      "key": "wx:MzI4NTE0MTI5MQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
     "wx:MzIxMTQyMzE0OQ==|suspected_silence": {
       "account_name": "先进电池材料",
       "channel_id": "wx:MzIxMTQyMzE0OQ==",
-      "detail": "连续6个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续7个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-06",
       "key": "wx:MzIxMTQyMzE0OQ==|suspected_silence",
       "rule": "suspected_silence",
@@ -23,7 +13,7 @@
     "wx:MzIyMzYxNDEzMg==|suspected_silence": {
       "account_name": "未来智库",
       "channel_id": "wx:MzIyMzYxNDEzMg==",
-      "detail": "连续34个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续35个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-02",
       "key": "wx:MzIyMzYxNDEzMg==|suspected_silence",
       "rule": "suspected_silence",
@@ -33,9 +23,29 @@
     "wx:MzU2OTczMzI1MQ==|suspected_silence": {
       "account_name": "低碳节能环保技术",
       "channel_id": "wx:MzU2OTczMzI1MQ==",
-      "detail": "连续6个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续7个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-06",
       "key": "wx:MzU2OTczMzI1MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    "wx:Mzg2MjYwMjM0MQ==|suspected_silence": {
+      "account_name": "SOFC-SOEC-氢能技术",
+      "channel_id": "wx:Mzg2MjYwMjM0MQ==",
+      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "first_detected": "2026-12-10",
+      "key": "wx:Mzg2MjYwMjM0MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    "wx:Mzg2ODg1NTYyNw==|suspected_silence": {
+      "account_name": "落基山研究所RMI-北京",
+      "channel_id": "wx:Mzg2ODg1NTYyNw==",
+      "detail": "连续21个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
+      "first_detected": "2026-12-10",
+      "key": "wx:Mzg2ODg1NTYyNw==|suspected_silence",
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
@@ -43,19 +53,9 @@
     "wx:Mzg4OTgyMTc1OA==|suspected_silence": {
       "account_name": "光本位",
       "channel_id": "wx:Mzg4OTgyMTc1OA==",
-      "detail": "连续21个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
+      "detail": "连续22个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
       "first_detected": "2026-12-09",
       "key": "wx:Mzg4OTgyMTc1OA==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    "wx:Mzk0MDQ5MTE5OQ==|suspected_silence": {
-      "account_name": "中国可再生能源学会地热能专委会",
-      "channel_id": "wx:Mzk0MDQ5MTE5OQ==",
-      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-09",
-      "key": "wx:Mzk0MDQ5MTE5OQ==|suspected_silence",
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
@@ -63,7 +63,7 @@
     "wx:Mzk0NTMxNTMyNA==|suspected_silence": {
       "account_name": "集邦固态电池",
       "channel_id": "wx:Mzk0NTMxNTMyNA==",
-      "detail": "连续40个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续41个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-02",
       "key": "wx:Mzk0NTMxNTMyNA==|suspected_silence",
       "rule": "suspected_silence",
@@ -73,7 +73,7 @@
     "wx:Mzk0NzY5Mzg1OA==|suspected_silence": {
       "account_name": "风光储知识分享库",
       "channel_id": "wx:Mzk0NzY5Mzg1OA==",
-      "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续9个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-04",
       "key": "wx:Mzk0NzY5Mzg1OA==|suspected_silence",
       "rule": "suspected_silence",
@@ -81,7 +81,7 @@
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     }
   },
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "events": [
     {
       "account_name": "JEnergyChem",
@@ -10510,6 +10510,54 @@
       "rule": "aggregate_volume_drop",
       "severity": "warning",
       "suggested_action": "优先检查上游接口、认证和合并流程，再核查单渠道"
+    },
+    {
+      "account_name": "SOFC-SOEC-氢能技术",
+      "channel_id": "wx:Mzg2MjYwMjM0MQ==",
+      "date": "2026-12-10",
+      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "opened",
+      "first_detected": "2026-12-10",
+      "key": "wx:Mzg2MjYwMjM0MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "落基山研究所RMI-北京",
+      "channel_id": "wx:Mzg2ODg1NTYyNw==",
+      "date": "2026-12-10",
+      "detail": "连续21个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
+      "event": "opened",
+      "first_detected": "2026-12-10",
+      "key": "wx:Mzg2ODg1NTYyNw==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "地热能在线",
+      "channel_id": "wx:MzI4NTE0MTI5MQ==",
+      "date": "2026-12-10",
+      "detail": "连续12个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "recovered",
+      "first_detected": "2026-12-02",
+      "key": "wx:MzI4NTE0MTI5MQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "中国可再生能源学会地热能专委会",
+      "channel_id": "wx:Mzk0MDQ5MTE5OQ==",
+      "date": "2026-12-10",
+      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "recovered",
+      "first_detected": "2026-12-09",
+      "key": "wx:Mzk0MDQ5MTE5OQ==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     }
   ]
 }

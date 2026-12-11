@@ -868,3 +868,7 @@
 2026-12-09,recovered,wx:MzkzNjIwODM3MA==|volume_drop,wx:MzkzNjIwODM3MA==,能源技术情报,volume_drop,warning,2026-12-09,当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
 2026-12-09,recovered,wx:MzkzOTU2ODEzMw==|volume_drop,wx:MzkzOTU2ODEzMw==,钙钛矿工厂,volume_drop,warning,2026-12-09,当天抓到0篇，同类工作日/周末基线中位数5篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
 2026-12-09,recovered,|aggregate_volume_drop,,,aggregate_volume_drop,warning,2026-12-09,启用渠道仅7篇，同类日期基线476.5篇；可能存在全局漏抓,优先检查上游接口、认证和合并流程，再核查单渠道
+2026-12-10,opened,wx:Mzg2MjYwMjM0MQ==|suspected_silence,wx:Mzg2MjYwMjM0MQ==,SOFC-SOEC-氢能技术,suspected_silence,warning,2026-12-10,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-10,opened,wx:Mzg2ODg1NTYyNw==|suspected_silence,wx:Mzg2ODg1NTYyNw==,落基山研究所RMI-北京,suspected_silence,warning,2026-12-10,连续21个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-10,recovered,wx:MzI4NTE0MTI5MQ==|suspected_silence,wx:MzI4NTE0MTI5MQ==,地热能在线,suspected_silence,warning,2026-12-02,连续12个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-10,recovered,wx:Mzk0MDQ5MTE5OQ==|suspected_silence,wx:Mzk0MDQ5MTE5OQ==,中国可再生能源学会地热能专委会,suspected_silence,warning,2026-12-09,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
