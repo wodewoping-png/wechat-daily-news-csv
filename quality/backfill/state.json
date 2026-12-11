@@ -1033,9 +1033,16 @@
       "after": "2026-12-07",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-12",
-          "result": "reserved",
-          "run": "48884356629:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48884356629:1",
+          "unfiltered_check": {
+            "end": "2026-12-11",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -1099,9 +1106,16 @@
       "after": "2026-11-19",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-12",
-          "result": "reserved",
-          "run": "48884356629:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48884356629:1",
+          "unfiltered_check": {
+            "end": "2026-12-11",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1359,9 +1373,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-12",
-          "result": "reserved",
-          "run": "48884356629:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "48884356629:1",
+          "unfiltered_check": {
+            "end": "2026-12-11",
+            "errors": [],
+            "start": "2026-11-19"
+          }
         }
       ],
       "channel": "wx:Mzg4OTgyMTc1OA==",
@@ -1369,7 +1390,7 @@
       "first": "2026-12-10",
       "kind": "channel",
       "name": "光本位",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 21,
       "until": "2026-12-12"
     },
