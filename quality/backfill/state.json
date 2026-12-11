@@ -1029,6 +1029,24 @@
       "threshold": 3,
       "until": "2026-12-05"
     },
+    "channel:wx:Mzg2MjYwMjM0MQ==:2026-12-07": {
+      "after": "2026-12-07",
+      "attempts": [
+        {
+          "day": "2026-12-12",
+          "result": "reserved",
+          "run": "48884356629:1"
+        }
+      ],
+      "channel": "wx:Mzg2MjYwMjM0MQ==",
+      "detected": "2026-12-12",
+      "first": "2026-12-12",
+      "kind": "channel",
+      "name": "SOFC-SOEC-氢能技术",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-14"
+    },
     "channel:wx:Mzg2Mjg2NDExNQ==:2026-11-21": {
       "after": "2026-11-21",
       "attempts": [
@@ -1076,6 +1094,24 @@
       "status": "recovered",
       "threshold": 6,
       "until": "2026-12-05"
+    },
+    "channel:wx:Mzg2ODg1NTYyNw==:2026-11-19": {
+      "after": "2026-11-19",
+      "attempts": [
+        {
+          "day": "2026-12-12",
+          "result": "reserved",
+          "run": "48884356629:1"
+        }
+      ],
+      "channel": "wx:Mzg2ODg1NTYyNw==",
+      "detected": "2026-12-12",
+      "first": "2026-12-12",
+      "kind": "channel",
+      "name": "落基山研究所RMI-北京",
+      "status": "pending",
+      "threshold": 21,
+      "until": "2026-12-14"
     },
     "channel:wx:Mzg3ODk3MTcwOA==:2026-12-02": {
       "after": "2026-12-02",
@@ -1321,6 +1357,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-12",
+          "result": "reserved",
+          "run": "48884356629:1"
         }
       ],
       "channel": "wx:Mzg4OTgyMTc1OA==",
@@ -1873,6 +1914,15 @@
       "resolved": "2026-12-11",
       "status": "recovered",
       "until": "2026-12-14"
+    },
+    "file:2026-12-11": {
+      "attempts": [],
+      "date": "2026-12-11",
+      "detected": "2026-12-12",
+      "first": "2026-12-13",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-15"
     }
   },
   "version": 1
