@@ -253,6 +253,33 @@
     ],
     "reason": "天山铝业电解车间电解质取样实拍，核心对象为电解铝生产，属于铝业"
   },
+  "2f1437462fa3740f0f2083b2e9bc83d636b354a6dfb7f1251747dcb3e9443ddc": {
+    "classified_at": "2026-12-11T22:05:21.266653+00:00",
+    "matches": [
+      {
+        "category_id": "C086",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "核心事件是发布开源视频生成模型Dragon-1.0（DiT骨干、世界模型方向），属于多模态视频生成大模型"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "Loop状态循环、Attention LoRA、Post-training轻量接口等属于大模型架构与训练工程改进方法"
+      }
+    ],
+    "reason": "核心事件是发布开源视频生成模型Dragon-1.0（DiT骨干、世界模型方向），属于多模态视频生成大模型"
+  },
   "2f15395459dbade5da7cf4df3b021c9ed6a1101e40151231db2b968bb345f308": {
     "classified_at": "2026-11-19T07:58:25.316883+00:00",
     "matches": [
@@ -1097,6 +1124,11 @@
       }
     ],
     "reason": "核心事件为DeepSeek V4.1 Flash与MiniMax M3.1 Flash两款国产文本大模型发布，比拼编程、Agent基准与性价比。"
+  },
+  "2f70d3a4deb1c08c6af6e0ac256c658d58cbd6efc6433832a5e76c8bed205e03": {
+    "classified_at": "2026-12-11T22:04:42.990803+00:00",
+    "matches": [],
+    "reason": "为财联社付费栏目推广文案，仅罗列昇腾、超级电容、光刻胶等多个股票概念关键词，无单一核心产业事件"
   },
   "2f70d999e7bda40b28cd70cfaf8dd876337a9050138406e8d6d08b9cd13b550a": {
     "classified_at": "2026-12-04T03:20:37.119094+00:00",
