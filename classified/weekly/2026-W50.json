@@ -1,5 +1,5 @@
 {
-  "articles": 3844,
+  "articles": 3858,
   "classification_complete": false,
   "complete": false,
   "daily_fingerprints": {
@@ -8,7 +8,7 @@
     "2026-12-07": "ee7b946569297d73475634b9ca70c38ee920ea20f332e8e49a70ea1090b3d6b2",
     "2026-12-08": "25ec08d60bb1cb0152a7d913a58b73d877b09aacbd83d409dbb9527917de56ea",
     "2026-12-09": "f0b74c82061b3421b5fda013019f7c49ae7662ad3a1b546ae2d6a44c0c03caa4",
-    "2026-12-10": "82293130f748b90acc0dbbc98e554b731e7fba6812cc57f2e78e160baf587d76"
+    "2026-12-10": "57a1b6e826bd7d8fb48a3f3266132334929803d01f1d9a50ad5ea87401e5f0ea"
   },
   "data_complete": false,
   "end": "2026-12-11",
@@ -20,12 +20,15 @@
     "2026-12-11"
   ],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [],
+  "pending_classification_dates": [
+    "2026-12-10"
+  ],
   "start": "2026-12-05",
   "statuses": {
     "不在框架内": 991,
     "分类失败": 1,
     "已分类": 2420,
+    "待分类": 14,
     "待复核": 432
   },
   "taxonomy_version": "2026-10-16",
