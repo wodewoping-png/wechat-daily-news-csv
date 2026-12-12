@@ -708,7 +708,9 @@
       "first": "2026-12-04",
       "kind": "channel",
       "name": "第一锂电网",
-      "status": "exhausted",
+      "observed": "2026-12-11",
+      "resolved": "2026-12-12",
+      "status": "recovered",
       "threshold": 6,
       "until": "2026-12-06"
     },
@@ -1942,7 +1944,8 @@
       "detected": "2026-12-12",
       "first": "2026-12-13",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-12",
+      "status": "recovered",
       "until": "2026-12-15"
     }
   },
