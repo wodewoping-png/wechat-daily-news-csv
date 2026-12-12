@@ -175,6 +175,24 @@
       "threshold": 3,
       "until": "2026-12-11"
     },
+    "channel:wx:MzA5NjQyNjMxNA==:2026-12-08": {
+      "after": "2026-12-08",
+      "attempts": [
+        {
+          "day": "2026-12-13",
+          "result": "reserved",
+          "run": "49024025924:1"
+        }
+      ],
+      "channel": "wx:MzA5NjQyNjMxNA==",
+      "detected": "2026-12-13",
+      "first": "2026-12-13",
+      "kind": "channel",
+      "name": "Gartner公司",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-15"
+    },
     "channel:wx:MzAwMDE3Njk0OA==:2026-11-26": {
       "after": "2026-11-26",
       "attempts": [
@@ -1045,6 +1063,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-13",
+          "result": "reserved",
+          "run": "49024025924:1"
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -1118,6 +1141,11 @@
             "errors": [],
             "start": "2026-11-19"
           }
+        },
+        {
+          "day": "2026-12-13",
+          "result": "reserved",
+          "run": "49024025924:1"
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1947,6 +1975,15 @@
       "resolved": "2026-12-12",
       "status": "recovered",
       "until": "2026-12-15"
+    },
+    "file:2026-12-12": {
+      "attempts": [],
+      "date": "2026-12-12",
+      "detected": "2026-12-13",
+      "first": "2026-12-14",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-16"
     }
   },
   "version": 1
