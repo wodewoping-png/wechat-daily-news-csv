@@ -1262,6 +1262,33 @@
     ],
     "reason": "蚂蚁入股清华团队的FacePhys，摄像头视频读取心率/情绪的感知模型，文中明确定位为具身智能感知层，配套康养机器人"
   },
+  "b4683b770ab7ee615a7f7dad05dcde0f949fee602efc4342ae541edac290928b": {
+    "classified_at": "2026-12-12T14:49:36.756557+00:00",
+    "matches": [
+      {
+        "category_id": "C086",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "核心为代码世界模型视频生成的训练数据集HyperScene与Object Anchor技术，属视频生成多模态模型"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "通过InstRoPE相对位置编码改进视频Transformer及半自动标注工程，属AI工程改进"
+      }
+    ],
+    "reason": "AI视频生成/世界模型数据集与技术改进报道，主分类为多模态模型"
+  },
   "b4691670ace16c1e98ce3bda3cc298fef58de632e14363b63ccf3aead7af06a6": {
     "classified_at": "2026-11-25T17:52:44.945022+00:00",
     "matches": [

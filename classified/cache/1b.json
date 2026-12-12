@@ -2191,6 +2191,33 @@
     "matches": [],
     "reason": "新闻为港澳治理与发展主题论坛的会议报道，属于政治治理与学术研讨内容，无明确产业对象，不匹配框架内分类。"
   },
+  "1ba934688355cafd1d21ad4d2c144eae8d20d5a689e5efcaf2ea2c514c18eeb6": {
+    "classified_at": "2026-12-12T15:40:54.917527+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心是用ChatGPT等文本大模型评估论文质量，研究不同输入与提示词下文本模型表现"
+      },
+      {
+        "category_id": "C088",
+        "confidence": 0.45,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "AI用于科研评价属于AI4Science应用范畴的探索"
+      }
+    ],
+    "reason": "LLM科研评价可靠性研究，主对象为文本模型能力评估"
+  },
   "1bafbd4d2277c7689dae3874f6fb3257d2f6adc9f8831b2bc90ada094b8cbcc5": {
     "classified_at": "2026-11-13T07:51:46.527435+00:00",
     "matches": [
