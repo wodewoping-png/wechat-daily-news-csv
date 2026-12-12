@@ -30,16 +30,6 @@
       "severity": "critical",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
-    "wx:MzU0MTkxODU2Mw==|volume_drop": {
-      "account_name": "东亚能源产业观察",
-      "channel_id": "wx:MzU0MTkxODU2Mw==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查",
-      "first_detected": "2026-12-11",
-      "key": "wx:MzU0MTkxODU2Mw==|volume_drop",
-      "rule": "volume_drop",
-      "severity": "warning",
-      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
-    },
     "wx:MzU0Nzg5OTM1MA==|volume_drop": {
       "account_name": "中国能源研究会核能专委会",
       "channel_id": "wx:MzU0Nzg5OTM1MA==",
@@ -10643,6 +10633,18 @@
       "event": "opened",
       "first_detected": "2026-12-11",
       "key": "wx:MzkwMDcyODUwMg==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "东亚能源产业观察",
+      "channel_id": "wx:MzU0MTkxODU2Mw==",
+      "date": "2026-12-11",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查",
+      "event": "recovered",
+      "first_detected": "2026-12-11",
+      "key": "wx:MzU0MTkxODU2Mw==|volume_drop",
       "rule": "volume_drop",
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
