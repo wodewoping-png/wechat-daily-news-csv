@@ -179,9 +179,16 @@
       "after": "2026-12-08",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-13",
-          "result": "reserved",
-          "run": "49024025924:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49024025924:1",
+          "unfiltered_check": {
+            "end": "2026-12-12",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -1065,9 +1072,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-13",
-          "result": "reserved",
-          "run": "49024025924:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49024025924:1",
+          "unfiltered_check": {
+            "end": "2026-12-12",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -1143,9 +1157,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-13",
-          "result": "reserved",
-          "run": "49024025924:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49024025924:1",
+          "unfiltered_check": {
+            "end": "2026-12-12",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
