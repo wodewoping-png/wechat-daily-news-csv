@@ -3030,5 +3030,21 @@
       }
     ],
     "reason": "核心事件为钙钛矿整线订单，服务于钙钛矿光伏电池产业化制造"
+  },
+  "e6fe4f7618c26de486ad568354bf94550289ebf08bede745d09468c82c805b20": {
+    "classified_at": "2026-12-13T13:32:13.916254+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心事件是利用AI工具（Blacklight、rngdetect）对百万篇学术论文中的随机数造假数据进行规模化自动检测，属于AI应用于科研数据审计的AI4S场景"
+      }
+    ],
+    "reason": "核心事件是利用AI工具（Blacklight、rngdetect）对百万篇学术论文中的随机数造假数据进行规模化自动检测，属于AI应用于科研数据审计的AI4S场景"
   }
 }

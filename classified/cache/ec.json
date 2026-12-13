@@ -159,6 +159,32 @@
     "matches": [],
     "reason": "美国CPI通胀数据与美联储加息预期的宏观经济金融新闻，无框架内明确产业对象"
   },
+  "ec11ae6ee78b2b0d79712a1aa6c5dc6ad4be37c252711c0fe2600c13e6f31f94": {
+    "classified_at": "2026-12-13T13:24:59.540988+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心对象是HBM/DRAM/NAND等存储芯片的技术演进、产品路线与AI服务器存储架构，属芯片类别"
+      },
+      {
+        "category_id": "C089",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "文中大量讨论晶圆厂建设、DRAM制造工艺与产能布局，涉及半导体制造产业，作为支撑性次类"
+      }
+    ],
+    "reason": "存储芯片技术趋势报告，以芯片为核心，半导体制造为辅"
+  },
   "ec12609482e40c23f4d7c8366c9f8b34d835ddfd15bf249d7c8ac49f4baf8d9d": {
     "classified_at": "2026-11-02T18:58:25.401296+00:00",
     "matches": [

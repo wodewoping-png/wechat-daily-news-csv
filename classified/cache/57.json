@@ -2602,6 +2602,23 @@
     ],
     "reason": "人工嗅觉系统以气体传感器阵列为核心，综述涵盖气敏材料与传感器件进展"
   },
+  "57f45b4d24ebf69dced891d5fdab75b1ddb67ff8f66ec46b0b97ef810ad470fc": {
+    "classified_at": "2026-12-13T13:27:31.750261+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心为Anthropic前沿文本大模型（Claude系列）的训练节奏、能力与AI安全产业争论"
+      }
+    ],
+    "reason": "核心为Anthropic前沿文本大模型（Claude系列）的训练节奏、能力与AI安全产业争论"
+  },
   "57f4b288a3b07d54bb9027d9c333d3fe6447b54896aea8e2782def59c81051db": {
     "classified_at": "2026-12-11T15:17:23.770581+00:00",
     "matches": [

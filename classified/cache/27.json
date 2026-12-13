@@ -1570,6 +1570,33 @@
     ],
     "reason": "智能纤维/发光纺织电子研究，框架内无柔性电子专门类目，按其电学功能材料与传感交互归入材料工程与传感器"
   },
+  "278e6e0ddaf4cb786cfb295e646029b3a654caf39e88995e448b0118fe0bbb34": {
+    "classified_at": "2026-12-13T13:39:58.525494+00:00",
+    "matches": [
+      {
+        "category_id": "C096",
+        "confidence": 0.92,
+        "path": [
+          "AI与智能科技",
+          "具身智能",
+          "模型和具身操作系统"
+        ],
+        "reason": "核心事件为北大DAGroup提出Code as Action与RCR新范式，发布具身智能机器人控制模型PyRUA-Coder，属具身智能的模型与操作系统范畴"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "模型基于Qwen3.8-27B大语言文本模型构建，底座大模型为支撑技术"
+      }
+    ],
+    "reason": "核心事件为北大DAGroup提出Code as Action与RCR新范式，发布具身智能机器人控制模型PyRUA-Coder，属具身智能的模型与操作系统范畴"
+  },
   "278e72a1b8de4898d2f8f24c5662e2bac056bb54aaf29c3ef1aac859a4412646": {
     "classified_at": "2026-11-19T08:35:21.418927+00:00",
     "matches": [],

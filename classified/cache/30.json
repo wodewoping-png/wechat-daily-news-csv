@@ -160,6 +160,22 @@
     "matches": [],
     "reason": "该通知为新一代人工智能国家科技重大专项的申报流程性公告，仅含申报资格、时间、限项等程序性内容，未披露指南具体技术方向，框架AI类别（文本/多模态模型等）需具体技术对象，不宜强行归类。"
   },
+  "301db1c71b28e3514bf7c1dc2e25cd3a626dcdeb76ddd1e8bcdb894cc13197ab": {
+    "classified_at": "2026-12-13T13:52:14.667057+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心是对企业级Agent框架Agno的SDK、AgentOS、任务编排、持久化队列、检查点恢复等工程化能力的分析，属AI软件工程改进层面"
+      }
+    ],
+    "reason": "AI Agent框架技术分析，不涉及底座大模型本身，归入AI软件层工程改进"
+  },
   "301eca382dd8ee8da800c33ee5eb7f68eaa5b4427b5f1240f9a53ba16fbad14b": {
     "classified_at": "2026-11-04T16:39:23.679060+00:00",
     "matches": [
@@ -253,6 +269,44 @@
       }
     ],
     "reason": "核心事件为DeepSeek Super-agent设计与LobeHub多Agent平台，聚焦Agent编排架构、Harness工程与RSI自我改进等AI系统工程"
+  },
+  "3027b0d2bacff8ee94dfe0ca9897405c8aae8f676cf6852dde64eba7dd0f2a98": {
+    "classified_at": "2026-12-13T13:34:35.142126+00:00",
+    "matches": [
+      {
+        "category_id": "C093",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "算力能源基础设施"
+        ],
+        "reason": "核心对象为智算中心（AIDC）的供配电基础设施风险与解决方案，属算力能源基础设施"
+      },
+      {
+        "category_id": "C043",
+        "confidence": 0.85,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量分配与运输",
+          "电网相关技术"
+        ],
+        "reason": "重点讨论宽频振荡、批量脱网、并网点功率波动等电网动态安全与网荷协同技术"
+      },
+      {
+        "category_id": "C042",
+        "confidence": 0.6,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量存储",
+          "其它储能技术"
+        ],
+        "reason": "方案核心建议是以多时间尺度储能作为电网与芯片间的解耦器，储能配置是关键手段"
+      }
+    ],
+    "reason": "AIDC涉网风险及储能治理方案，主属算力能源基础设施，辅以电网与储能技术"
   },
   "30288ca243930afe6bd62d84a4d90c81a7e6c0669ebbcb99c33dba9ae42de4f1": {
     "classified_at": "2026-11-08T05:59:28.568583+00:00",
