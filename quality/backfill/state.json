@@ -365,7 +365,9 @@
       "first": "2026-12-03",
       "kind": "channel",
       "name": "JEnergyChem",
-      "status": "exhausted",
+      "observed": "2026-12-12",
+      "resolved": "2026-12-13",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
     },
@@ -784,7 +786,9 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "低碳节能环保技术",
-      "status": "exhausted",
+      "observed": "2026-12-12",
+      "resolved": "2026-12-13",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -2003,7 +2007,8 @@
       "detected": "2026-12-13",
       "first": "2026-12-14",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-13",
+      "status": "recovered",
       "until": "2026-12-16"
     }
   },
