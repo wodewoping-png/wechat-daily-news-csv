@@ -3,7 +3,7 @@
     {
       "account_name": "未来智库",
       "channel_id": "wx:MzIyMzYxNDEzMg==",
-      "detail": "连续36个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续37个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-02",
       "key": "wx:MzIyMzYxNDEzMg==|suspected_silence",
       "rule": "suspected_silence",
@@ -13,7 +13,7 @@
     {
       "account_name": "集邦固态电池",
       "channel_id": "wx:Mzk0NTMxNTMyNA==",
-      "detail": "连续42个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续43个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-02",
       "key": "wx:Mzk0NTMxNTMyNA==|suspected_silence",
       "rule": "suspected_silence",
@@ -23,7 +23,7 @@
     {
       "account_name": "Gartner公司",
       "channel_id": "wx:MzA5NjQyNjMxNA==",
-      "detail": "连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续4个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-11",
       "key": "wx:MzA5NjQyNjMxNA==|suspected_silence",
       "rule": "suspected_silence",
@@ -33,7 +33,7 @@
     {
       "account_name": "SOFC-SOEC-氢能技术",
       "channel_id": "wx:Mzg2MjYwMjM0MQ==",
-      "detail": "连续4个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续5个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-10",
       "key": "wx:Mzg2MjYwMjM0MQ==|suspected_silence",
       "rule": "suspected_silence",
@@ -41,29 +41,19 @@
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
     {
-      "account_name": "中国能源研究会核能专委会",
-      "channel_id": "wx:MzU0Nzg5OTM1MA==",
-      "detail": "当天抓到1篇，同类工作日/周末基线中位数6篇；原因待核查",
-      "first_detected": "2026-12-11",
-      "key": "wx:MzU0Nzg5OTM1MA==|volume_drop",
+      "account_name": "东亚能源产业观察",
+      "channel_id": "wx:MzU0MTkxODU2Mw==",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
+      "first_detected": "2026-12-12",
+      "key": "wx:MzU0MTkxODU2Mw==|volume_drop",
       "rule": "volume_drop",
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
     {
-      "account_name": "低碳节能环保技术",
-      "channel_id": "wx:MzU2OTczMzI1MQ==",
-      "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-06",
-      "key": "wx:MzU2OTczMzI1MQ==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
-    {
       "account_name": "先进电池材料",
       "channel_id": "wx:MzIxMTQyMzE0OQ==",
-      "detail": "连续8个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续9个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-06",
       "key": "wx:MzIxMTQyMzE0OQ==|suspected_silence",
       "rule": "suspected_silence",
@@ -73,7 +63,7 @@
     {
       "account_name": "光本位",
       "channel_id": "wx:Mzg4OTgyMTc1OA==",
-      "detail": "连续23个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
+      "detail": "连续24个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
       "first_detected": "2026-12-09",
       "key": "wx:Mzg4OTgyMTc1OA==|suspected_silence",
       "rule": "suspected_silence",
@@ -81,19 +71,29 @@
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
     {
-      "account_name": "环球零碳",
-      "channel_id": "wx:MzkwMDcyODUwMg==",
-      "detail": "当天抓到0篇，同类工作日/周末基线中位数6篇；原因待核查",
-      "first_detected": "2026-12-11",
-      "key": "wx:MzkwMDcyODUwMg==|volume_drop",
+      "account_name": "新能源前沿",
+      "channel_id": "wx:MzkxMTg3MzgyNg==",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
+      "first_detected": "2026-12-12",
+      "key": "wx:MzkxMTg3MzgyNg==|volume_drop",
       "rule": "volume_drop",
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     },
     {
+      "account_name": "标准化战略研究",
+      "channel_id": "wx:MzI4ODczODU1Mg==",
+      "detail": "连续9个完整数据日未抓到文章，历史发文间隔中位数3天；原因待核查",
+      "first_detected": "2026-12-12",
+      "key": "wx:MzI4ODczODU1Mg==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
       "account_name": "落基山研究所RMI-北京",
       "channel_id": "wx:Mzg2ODg1NTYyNw==",
-      "detail": "连续22个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
+      "detail": "连续23个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查",
       "first_detected": "2026-12-10",
       "key": "wx:Mzg2ODg1NTYyNw==|suspected_silence",
       "rule": "suspected_silence",
@@ -103,7 +103,7 @@
     {
       "account_name": "风光储知识分享库",
       "channel_id": "wx:Mzk0NzY5Mzg1OA==",
-      "detail": "连续10个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "detail": "连续11个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
       "first_detected": "2026-12-04",
       "key": "wx:Mzk0NzY5Mzg1OA==|suspected_silence",
       "rule": "suspected_silence",
@@ -111,11 +111,11 @@
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     }
   ],
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "channel_count": 278,
   "enabled_channel_count": 183,
   "feed_status": "ok",
-  "observed_active_channels": 126,
-  "observed_articles": 603,
+  "observed_active_channels": 86,
+  "observed_articles": 347,
   "paused_channel_count": 95
 }
