@@ -189,6 +189,11 @@
             "errors": [],
             "start": "2026-11-20"
           }
+        },
+        {
+          "day": "2026-12-14",
+          "result": "reserved",
+          "run": "49156324229:1"
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -466,6 +471,24 @@
       "status": "recovered",
       "threshold": 9,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzI4ODczODU1Mg==:2026-12-03": {
+      "after": "2026-12-03",
+      "attempts": [
+        {
+          "day": "2026-12-14",
+          "result": "reserved",
+          "run": "49156324229:1"
+        }
+      ],
+      "channel": "wx:MzI4ODczODU1Mg==",
+      "detected": "2026-12-14",
+      "first": "2026-12-14",
+      "kind": "channel",
+      "name": "标准化战略研究",
+      "status": "pending",
+      "threshold": 9,
+      "until": "2026-12-16"
     },
     "channel:wx:MzI5MTcxMTA3Mw==:2026-12-05": {
       "after": "2026-12-05",
@@ -1086,6 +1109,11 @@
             "errors": [],
             "start": "2026-11-20"
           }
+        },
+        {
+          "day": "2026-12-14",
+          "result": "reserved",
+          "run": "49156324229:1"
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -1171,6 +1199,11 @@
             "errors": [],
             "start": "2026-11-20"
           }
+        },
+        {
+          "day": "2026-12-14",
+          "result": "reserved",
+          "run": "49156324229:1"
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -2010,6 +2043,15 @@
       "resolved": "2026-12-13",
       "status": "recovered",
       "until": "2026-12-16"
+    },
+    "file:2026-12-13": {
+      "attempts": [],
+      "date": "2026-12-13",
+      "detected": "2026-12-14",
+      "first": "2026-12-15",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-17"
     }
   },
   "version": 1
