@@ -191,9 +191,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-14",
-          "result": "reserved",
-          "run": "49156324229:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49156324229:1",
+          "unfiltered_check": {
+            "end": "2026-12-13",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -476,9 +483,16 @@
       "after": "2026-12-03",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-14",
-          "result": "reserved",
-          "run": "49156324229:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49156324229:1",
+          "unfiltered_check": {
+            "end": "2026-12-13",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:MzI4ODczODU1Mg==",
@@ -1111,9 +1125,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-14",
-          "result": "reserved",
-          "run": "49156324229:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49156324229:1",
+          "unfiltered_check": {
+            "end": "2026-12-13",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:Mzg2MjYwMjM0MQ==",
@@ -1121,7 +1142,7 @@
       "first": "2026-12-12",
       "kind": "channel",
       "name": "SOFC-SOEC-氢能技术",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-14"
     },
@@ -1201,9 +1222,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-14",
-          "result": "reserved",
-          "run": "49156324229:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49156324229:1",
+          "unfiltered_check": {
+            "end": "2026-12-13",
+            "errors": [],
+            "start": "2026-11-20"
+          }
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1211,7 +1239,7 @@
       "first": "2026-12-12",
       "kind": "channel",
       "name": "落基山研究所RMI-北京",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 21,
       "until": "2026-12-14"
     },
