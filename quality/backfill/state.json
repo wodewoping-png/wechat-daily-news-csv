@@ -2078,7 +2078,8 @@
       "detected": "2026-12-14",
       "first": "2026-12-15",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-14",
+      "status": "recovered",
       "until": "2026-12-17"
     }
   },
