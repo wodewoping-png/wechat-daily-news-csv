@@ -1396,6 +1396,23 @@
     "matches": [],
     "reason": "官员被查的纪检简讯，无产业或技术核心对象，不匹配任何类别"
   },
+  "c988bbdee060fd750a06963e0880e132972ea9f2ccb5f2c6435d7670c4b38eb4": {
+    "classified_at": "2026-12-14T14:18:52.863627+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.65,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件是密码学界联名要求OpenAI与Anthropic开放Claude等前沿文本模型用于密码学研究，涉及底座大模型的使用限制政策"
+      }
+    ],
+    "reason": "核心事件是密码学界联名要求OpenAI与Anthropic开放Claude等前沿文本模型用于密码学研究，涉及底座大模型的使用限制政策"
+  },
   "c989de483e104e9e102881f7946a8252ee7c1dec59cfec2d35bc3a1194c273af": {
     "classified_at": "2026-11-29T07:33:50.766720+00:00",
     "matches": [

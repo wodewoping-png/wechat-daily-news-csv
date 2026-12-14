@@ -2351,6 +2351,33 @@
     ],
     "reason": "核心事件是柔性钙钛矿光伏组件为智慧公交站台供电，属光伏发电应用落地"
   },
+  "bbcc15d5d4482eba7932fcdfee3c904ea0875a6d302ed7d0eb4f2ebd5212323e": {
+    "classified_at": "2026-12-14T14:18:52.863668+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "对谈主线围绕AGI、Gemini等底座大模型的发展、竞争格局与安全治理"
+      },
+      {
+        "category_id": "C088",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "大量讨论AlphaFold、AI药物设计、虚拟细胞等AI驱动科学发现的应用"
+      }
+    ],
+    "reason": "对谈主线围绕AGI、Gemini等底座大模型的发展、竞争格局与安全治理"
+  },
   "bbcc6cea1be79bf573e731700a8e0cff1e068dbfe9d03fcaaa6334293a66aacb": {
     "classified_at": "2026-12-13T13:49:50.053838+00:00",
     "matches": [

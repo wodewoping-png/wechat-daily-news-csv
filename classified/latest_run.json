@@ -1,5 +1,6 @@
 {
   "checked_dates": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-11",
     "2026-12-10",
@@ -63,7 +64,7 @@
     "2026-10-13",
     "2026-10-12"
   ],
-  "failed_articles": 0,
+  "failed_articles": 1,
   "model": "glm-5.3-flash",
   "taxonomy_paths": 125,
   "weeks": [

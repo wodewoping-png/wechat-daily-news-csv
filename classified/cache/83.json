@@ -1295,6 +1295,32 @@
     ],
     "reason": "示范基地中规模最大的路线为20MW/80MWh全钒液流电池，作为混合储能电站主分类"
   },
+  "834b1db9b628c606a2badb836608641eb019565c38106da2bbc770d1a8f3e9d7": {
+    "classified_at": "2026-12-14T14:34:55.869099+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心事件为英伟达Vera Rubin系统GPU芯片只租不卖及芯片位置追踪、最终用户审查等管控措施"
+      },
+      {
+        "category_id": "C091",
+        "confidence": 0.65,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "出租对象为区域云服务商的AI计算系统，涉及数据中心GPU核验与算力监管"
+      }
+    ],
+    "reason": "核心事件为英伟达Vera Rubin系统GPU芯片只租不卖及芯片位置追踪、最终用户审查等管控措施"
+  },
   "834be1141091c411937dc1c6a3da373d7dac48437ebdaebe785de4db4d1154bf": {
     "classified_at": "2026-11-12T08:17:05.336771+00:00",
     "matches": [
@@ -2893,6 +2919,33 @@
     ],
     "reason": "固态电池年会演讲预告，主题为硫化物固态电解质产业化与产品研发，核心产业对象为固态电池。"
   },
+  "83c1fd51b022415551246a107b1c9b0bfa7fb258d6c680721ebfac50655bb56c": {
+    "classified_at": "2026-12-14T14:22:15.452190+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心事件是OpenAI的GPT-6.2 Astra自主编写代码完成冷冻电镜蛋白质结构重建等科研分析，属AI for Science应用"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "GPT-6.2作为底座大模型在Codex环境中执行任务，模型能力是新闻主体"
+      }
+    ],
+    "reason": "AI模型自主完成科研分析任务"
+  },
   "83c90bec37610a3da3a5cea7a72d8ead4ee28aa15756decd66f94cdfaed1503b": {
     "classified_at": "2026-10-31T07:49:24.971431+00:00",
     "matches": [
@@ -3310,6 +3363,42 @@
     "classified_at": "2026-11-22T07:11:41.593029+00:00",
     "matches": [],
     "reason": "比特币价格下跌属加密货币金融市场行情，框架内无对应类别"
+  },
+  "83f7120bba12c40dc0fbb668f4ecd37a0576731d232075e9a755ec6b0a1b8677": {
+    "classified_at": "2026-12-14T14:13:08.568656+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心为MOFGen多智能体AI系统（语言模型+全原子扩散模型+量子力学筛选）驱动MOF发现并实验闭环，属AI for Science"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "提出七智能体模块化编排架构，将生成、筛选与合成评估串联，属AI软件工程层面创新"
+      },
+      {
+        "category_id": "C124",
+        "confidence": 0.5,
+        "path": [
+          "通用技术",
+          "材料工程",
+          "其它先进材料"
+        ],
+        "reason": "研究产出金属有机框架多孔晶体材料，涉及碳捕集、水收集等应用"
+      }
+    ],
+    "reason": "AI多智能体系统实现MOF材料从生成到实验合成的全流程发现"
   },
   "83f7219ee540098d15696af53730bae77e5c9e15ac65881bbdaf8c4dfc6595ad": {
     "classified_at": "2026-11-17T08:14:32.189756+00:00",

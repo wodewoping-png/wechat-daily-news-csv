@@ -2848,6 +2848,33 @@
     "matches": [],
     "reason": "二十届五中全会公报聚焦全面从严治党等党务政治议题，无明确产业对象"
   },
+  "6ee56a28dd8e007a1ed7b0fab6480e30cc0c8379225ba4acdeb6b9db88595694": {
+    "classified_at": "2026-12-14T14:22:35.436999+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "Magnitude项目核心是通过显存-内存-SSD分层调度、Kernel自动调优、推测解码等工程手段优化大模型推理，属AI工程改进"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "工程对象为DeepSeek V4.1 Flash、Qwen等文本大模型的本地部署推理"
+      }
+    ],
+    "reason": "开源项目通过存储分层与推理引擎优化让消费级显卡运行千亿参数MoE文本模型，以工程改进为主、文本模型为辅"
+  },
   "6ee5a7ed5c14cb517ed5dccded3b4d66dba60a75e7d8999242395f8e0b1d4f0c": {
     "classified_at": "2026-10-19T13:50:26.244574+00:00",
     "matches": [],
