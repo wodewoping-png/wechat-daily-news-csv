@@ -201,6 +201,11 @@
             "errors": [],
             "start": "2026-11-20"
           }
+        },
+        {
+          "day": "2026-12-15",
+          "result": "reserved",
+          "run": "49411006818:1"
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -493,6 +498,11 @@
             "errors": [],
             "start": "2026-11-20"
           }
+        },
+        {
+          "day": "2026-12-15",
+          "result": "reserved",
+          "run": "49411006818:1"
         }
       ],
       "channel": "wx:MzI4ODczODU1Mg==",
@@ -1922,6 +1932,24 @@
       "threshold": 3,
       "until": "2026-12-08"
     },
+    "channel:wx:MzkyOTczOTEyMg==:2026-12-10": {
+      "after": "2026-12-10",
+      "attempts": [
+        {
+          "day": "2026-12-15",
+          "result": "reserved",
+          "run": "49411006818:1"
+        }
+      ],
+      "channel": "wx:MzkyOTczOTEyMg==",
+      "detected": "2026-12-15",
+      "first": "2026-12-15",
+      "kind": "channel",
+      "name": "每日氢闻",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-17"
+    },
     "file:2026-08-07": {
       "attempts": [
         {
@@ -2081,6 +2109,15 @@
       "resolved": "2026-12-14",
       "status": "recovered",
       "until": "2026-12-17"
+    },
+    "file:2026-12-14": {
+      "attempts": [],
+      "date": "2026-12-14",
+      "detected": "2026-12-15",
+      "first": "2026-12-16",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-18"
     }
   },
   "version": 1
