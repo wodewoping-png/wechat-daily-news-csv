@@ -203,9 +203,18 @@
           }
         },
         {
+          "added": {
+            "2026-12-14": 1
+          },
           "day": "2026-12-15",
-          "result": "reserved",
-          "run": "49411006818:1"
+          "errors": [],
+          "result": "found",
+          "run": "49411006818:1",
+          "unfiltered_check": {
+            "end": "2026-12-14",
+            "errors": [],
+            "start": "2026-12-04"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -213,7 +222,8 @@
       "first": "2026-12-13",
       "kind": "channel",
       "name": "Gartner公司",
-      "status": "pending",
+      "resolved": "2026-12-15",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-15"
     },
@@ -500,9 +510,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-15",
-          "result": "reserved",
-          "run": "49411006818:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49411006818:1",
+          "unfiltered_check": {
+            "end": "2026-12-14",
+            "errors": [],
+            "start": "2026-12-04"
+          }
         }
       ],
       "channel": "wx:MzI4ODczODU1Mg==",
@@ -1936,9 +1953,18 @@
       "after": "2026-12-10",
       "attempts": [
         {
+          "added": {
+            "2026-12-14": 1
+          },
           "day": "2026-12-15",
-          "result": "reserved",
-          "run": "49411006818:1"
+          "errors": [],
+          "result": "found",
+          "run": "49411006818:1",
+          "unfiltered_check": {
+            "end": "2026-12-14",
+            "errors": [],
+            "start": "2026-12-04"
+          }
         }
       ],
       "channel": "wx:MzkyOTczOTEyMg==",
@@ -1946,7 +1972,8 @@
       "first": "2026-12-15",
       "kind": "channel",
       "name": "每日氢闻",
-      "status": "pending",
+      "resolved": "2026-12-15",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-17"
     },
