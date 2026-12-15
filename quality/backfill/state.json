@@ -522,9 +522,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-16",
-          "result": "reserved",
-          "run": "49627469316:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49627469316:1",
+          "unfiltered_check": {
+            "end": "2026-12-15",
+            "errors": [],
+            "start": "2026-12-04"
+          }
         }
       ],
       "channel": "wx:MzI4ODczODU1Mg==",
@@ -532,7 +539,7 @@
       "first": "2026-12-14",
       "kind": "channel",
       "name": "标准化战略研究",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 9,
       "until": "2026-12-16"
     },
@@ -2145,8 +2152,12 @@
     "file:2026-12-14": {
       "attempts": [
         {
+          "added": {
+            "2026-12-14": 710
+          },
           "day": "2026-12-16",
-          "result": "reserved",
+          "errors": [],
+          "result": "found",
           "run": "49627469316:1"
         }
       ],
@@ -2154,7 +2165,8 @@
       "detected": "2026-12-15",
       "first": "2026-12-16",
       "kind": "file",
-      "status": "pending",
+      "resolved": "2026-12-16",
+      "status": "recovered",
       "until": "2026-12-18"
     },
     "file:2026-12-15": {
