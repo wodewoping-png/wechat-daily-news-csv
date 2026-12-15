@@ -3182,6 +3182,22 @@
     ],
     "reason": "核心为水系锌离子电池仿生抗冻电解液研究，通过DMSO/棉子糖添加剂实现-30℃稳定运行，属水系二次电池技术"
   },
+  "93ede24331a5d1c03d9449ecbaafc373866bd426fbd5ac015388a7514eab207e": {
+    "classified_at": "2026-12-15T20:10:15.411382+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.95,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心为端到端机器学习系统WenHai-E2E用于全球涡旋分辨海洋预报，直接替代数值同化流程，是典型的AI for Science应用"
+      }
+    ],
+    "reason": "核心为端到端机器学习系统WenHai-E2E用于全球涡旋分辨海洋预报，直接替代数值同化流程，是典型的AI for Science应用"
+  },
   "93f040647c244f8686606b7c68edd12ba44ace8ead6175b2f7bfc0797ca046d2": {
     "classified_at": "2026-11-04T15:18:51.317384+00:00",
     "matches": [
