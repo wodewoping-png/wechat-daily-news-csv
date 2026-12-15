@@ -520,6 +520,11 @@
             "errors": [],
             "start": "2026-12-04"
           }
+        },
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49627469316:1"
         }
       ],
       "channel": "wx:MzI4ODczODU1Mg==",
@@ -2138,13 +2143,28 @@
       "until": "2026-12-17"
     },
     "file:2026-12-14": {
-      "attempts": [],
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49627469316:1"
+        }
+      ],
       "date": "2026-12-14",
       "detected": "2026-12-15",
       "first": "2026-12-16",
       "kind": "file",
-      "status": "waiting",
+      "status": "pending",
       "until": "2026-12-18"
+    },
+    "file:2026-12-15": {
+      "attempts": [],
+      "date": "2026-12-15",
+      "detected": "2026-12-16",
+      "first": "2026-12-17",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-19"
     }
   },
   "version": 1
