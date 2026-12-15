@@ -1,11 +1,13 @@
 from __future__ import annotations
 
 import csv
+import hashlib
+import urllib.error
 import json
 import os
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from unittest import mock
 
@@ -93,6 +95,59 @@ class CrossRepoTrendTests(unittest.TestCase):
             self.assertIn("跨来源 AI 趋势周度报告：2026-W29", report)
             self.assertIn("测试趋势", report)
             self.assertIn("glm-5.2", report)
+
+    def test_current_week_requires_exact_published_evidence(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            root = Path(temp_dir)
+            wechat, news, template = root / "wechat", root / "news", root / "template.md"
+            start, end, slug = resolve_week("2026-W50")
+            write_weekly_fixture(wechat, news, template)
+            (wechat / "reports" / "weekly" / f"{slug}.md").write_text("微信周报", encoding="utf-8")
+            csv_path = news / "data" / "weekly" / f"articles_week_{slug}_{start}_{end}.csv"
+            csv_path.write_text("title,published_at,url\n最后一天,2026-12-11,https://example.com/1\n", encoding="utf-8")
+            digest = hashlib.sha256(csv_path.read_bytes()).hexdigest()
+            manifest_path = csv_path.with_suffix(".json")
+            manifest = {
+                "schema_version": 1, "basis": "publication_date", "timezone": "Asia/Shanghai",
+                "start": str(start), "end": str(end), "status": "complete",
+                "missing_capture_files": [], "csv_sha256": digest, "row_count": 1,
+                "counts_by_publication_date": {str(start + timedelta(days=n)): int(n == 6) for n in range(7)},
+            }
+
+            def run(**kwargs):
+                return generate_one("week", slug, start, end, wechat, news, template, **kwargs)
+
+            # A daily capture is not a fallback when upstream coverage is unverified.
+            (news / "data" / f"articles-{start}.csv").write_text(
+                "title,published_at,url\n不应入模,2026-12-04,https://example.com/out\n", encoding="utf-8"
+            )
+            with mock.patch("scripts.generate_cross_repo_trend.call_zai") as model:
+                with self.assertRaisesRegex(FileNotFoundError, "pending"):
+                    run()
+                manifest_path.write_text(json.dumps(dict(manifest, status="pending")), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "pending"):
+                    run()
+                manifest_path.write_text(json.dumps(dict(manifest, csv_sha256="wrong")), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "checksum"):
+                    run()
+                manifest_path.write_text(json.dumps(dict(manifest, row_count=2)), encoding="utf-8")
+                with self.assertRaisesRegex(ValueError, "counts disagree"):
+                    run()
+                manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+                run(dry_run=True)
+                model.assert_not_called()
+                model.side_effect = urllib.error.HTTPError("https://api.z.ai", 429, "Too Many Requests", {}, None)
+                with self.assertRaisesRegex(urllib.error.HTTPError, "429"):
+                    run()
+                self.assertIn("最后一天", model.call_args.args[0])
+                self.assertNotIn("不应入模", model.call_args.args[0])
+                self.assertEqual(hashlib.sha256(csv_path.read_bytes()).hexdigest(), digest)
+                self.assertFalse((wechat / "reports" / "trends" / "weekly" / f"{slug}.md").exists())
+                model.side_effect = None
+                model.return_value = ("测试趋势", "test-model")
+                report = run().read_text(encoding="utf-8")
+                self.assertIn(digest, report)
+                self.assertIn(csv_path.name, report)
 
     def test_monthly_sampling_balances_sectors_and_month_thirds(self):
         rows = [dict(title=f"{field}验证{day}", published_at=f"2026-11-{day:02}",
