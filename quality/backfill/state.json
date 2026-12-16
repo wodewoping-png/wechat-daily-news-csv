@@ -289,6 +289,11 @@
             "errors": [],
             "start": "2026-12-12"
           }
+        },
+        {
+          "day": "2026-12-17",
+          "result": "reserved",
+          "run": "49839729816:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -1750,6 +1755,24 @@
       "threshold": 3,
       "until": "2026-12-07"
     },
+    "channel:wx:Mzk0MDYwMzI4NA==:2026-12-12": {
+      "after": "2026-12-12",
+      "attempts": [
+        {
+          "day": "2026-12-17",
+          "result": "reserved",
+          "run": "49839729816:1"
+        }
+      ],
+      "channel": "wx:Mzk0MDYwMzI4NA==",
+      "detected": "2026-12-17",
+      "first": "2026-12-17",
+      "kind": "channel",
+      "name": "GFC绿色工厂圈",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-19"
+    },
     "channel:wx:Mzk0NTMxNTMyNA==:2026-10-30": {
       "after": "2026-10-30",
       "attempts": [
@@ -1909,6 +1932,11 @@
             "errors": [],
             "start": "2026-12-12"
           }
+        },
+        {
+          "day": "2026-12-17",
+          "result": "reserved",
+          "run": "49839729816:1"
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
@@ -2286,6 +2314,15 @@
       "resolved": "2026-12-16",
       "status": "recovered",
       "until": "2026-12-19"
+    },
+    "file:2026-12-16": {
+      "attempts": [],
+      "date": "2026-12-16",
+      "detected": "2026-12-17",
+      "first": "2026-12-18",
+      "kind": "file",
+      "status": "waiting",
+      "until": "2026-12-20"
     }
   },
   "version": 1
