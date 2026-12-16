@@ -275,6 +275,24 @@
       "threshold": 3,
       "until": "2026-12-05"
     },
+    "channel:wx:MzAwMDE3Njk0OA==:2026-12-11": {
+      "after": "2026-12-11",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49690425548:1"
+        }
+      ],
+      "channel": "wx:MzAwMDE3Njk0OA==",
+      "detected": "2026-12-16",
+      "first": "2026-12-16",
+      "kind": "channel",
+      "name": "化学进展",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-18"
+    },
     "channel:wx:MzAwNTc5OTM3Mg==:2026-11-18": {
       "after": "2026-11-18",
       "attempts": [
@@ -743,6 +761,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
+    },
+    "channel:wx:MzIzMjQ2MjQyMA==:2026-12-11": {
+      "after": "2026-12-11",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49690425548:1"
+        }
+      ],
+      "channel": "wx:MzIzMjQ2MjQyMA==",
+      "detected": "2026-12-16",
+      "first": "2026-12-16",
+      "kind": "channel",
+      "name": "国家电投集团中央研究院",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-18"
     },
     "channel:wx:MzU2NTEwMTg0OQ==:2026-11-27": {
       "after": "2026-11-27",
@@ -1233,6 +1269,24 @@
       "threshold": 6,
       "until": "2026-12-05"
     },
+    "channel:wx:Mzg2NTQ5NTUwOQ==:2026-12-11": {
+      "after": "2026-12-11",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49690425548:1"
+        }
+      ],
+      "channel": "wx:Mzg2NTQ5NTUwOQ==",
+      "detected": "2026-12-16",
+      "first": "2026-12-16",
+      "kind": "channel",
+      "name": "智能新观察",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-18"
+    },
     "channel:wx:Mzg2ODg1NTYyNw==:2026-11-19": {
       "after": "2026-11-19",
       "attempts": [
@@ -1278,7 +1332,9 @@
       "first": "2026-12-12",
       "kind": "channel",
       "name": "落基山研究所RMI-北京",
-      "status": "exhausted",
+      "observed": "2026-12-14",
+      "resolved": "2026-12-16",
+      "status": "recovered",
       "threshold": 21,
       "until": "2026-12-14"
     },
@@ -1811,6 +1867,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-07"
+    },
+    "channel:wx:Mzk5MDYxMTA0OQ==:2026-12-11": {
+      "after": "2026-12-11",
+      "attempts": [
+        {
+          "day": "2026-12-16",
+          "result": "reserved",
+          "run": "49690425548:1"
+        }
+      ],
+      "channel": "wx:Mzk5MDYxMTA0OQ==",
+      "detected": "2026-12-16",
+      "first": "2026-12-16",
+      "kind": "channel",
+      "name": "新能见",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-18"
     },
     "channel:wx:MzkwMTYxMzY2MA==:2026-11-27": {
       "after": "2026-11-27",
