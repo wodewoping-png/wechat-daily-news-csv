@@ -291,9 +291,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-17",
-          "result": "reserved",
-          "run": "49839729816:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49839729816:1",
+          "unfiltered_check": {
+            "end": "2026-12-16",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -1759,9 +1766,16 @@
       "after": "2026-12-12",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-17",
-          "result": "reserved",
-          "run": "49839729816:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49839729816:1",
+          "unfiltered_check": {
+            "end": "2026-12-16",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -1934,9 +1948,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-17",
-          "result": "reserved",
-          "run": "49839729816:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "49839729816:1",
+          "unfiltered_check": {
+            "end": "2026-12-16",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
