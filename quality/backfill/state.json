@@ -576,7 +576,9 @@
       "first": "2026-12-14",
       "kind": "channel",
       "name": "标准化战略研究",
-      "status": "exhausted",
+      "observed": "2026-12-16",
+      "resolved": "2026-12-17",
+      "status": "recovered",
       "threshold": 9,
       "until": "2026-12-16"
     },
@@ -2342,7 +2344,8 @@
       "detected": "2026-12-17",
       "first": "2026-12-18",
       "kind": "file",
-      "status": "waiting",
+      "resolved": "2026-12-17",
+      "status": "recovered",
       "until": "2026-12-20"
     }
   },
