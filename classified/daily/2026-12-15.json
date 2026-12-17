@@ -1,18 +1,18 @@
 {
-  "articles": 701,
+  "articles": 717,
   "complete": false,
   "date": "2026-12-15",
   "duplicate_rows": 0,
   "excluded_rows": 0,
   "model": "glm-5.3-flash",
-  "output_sha256": "837408ed35b1f123252f123fccd593a20190bf9a11b0700cc823cf28fb62b915",
-  "source_fingerprint": "6a1b4e8d115d819abd86a49cf80706e7b85a906364abe18d564490c29e8c0892",
-  "source_rows": 701,
+  "output_sha256": "d9a45e9a883ab2adf4e2f96b51044fea6e4ccda61410242b5e8506bdf919a67d",
+  "source_fingerprint": "7e22f4d5ea4cda3244068676fdd8d07b9169bdf076a12f70cff4ef095fc1bfba",
+  "source_rows": 717,
   "statuses": {
-    "不在框架内": 170,
+    "不在框架内": 175,
     "分类失败": 1,
-    "已分类": 443,
-    "待复核": 87
+    "已分类": 452,
+    "待复核": 89
   },
   "taxonomy_version": "2026-10-16"
 }

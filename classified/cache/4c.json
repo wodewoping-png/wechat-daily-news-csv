@@ -1347,6 +1347,11 @@
     "matches": [],
     "reason": "美军航母在中东部署属军事时政新闻，不涉及框架内的产业技术对象"
   },
+  "4c767f25613f73f9140791166f16f1ffa48975170aca767f436791cac5adce3b": {
+    "classified_at": "2026-12-17T06:47:28.104699+00:00",
+    "matches": [],
+    "reason": "中美元首会晤的政治外交新闻，无明确产业对象"
+  },
   "4c779ed247632ec67d89c7ded4dcbc79a63203266febc27d0d8705acd670e54b": {
     "classified_at": "2026-11-01T11:49:42.314332+00:00",
     "matches": [
@@ -2336,6 +2341,22 @@
     "classified_at": "2026-10-30T07:26:50.152622+00:00",
     "matches": [],
     "reason": "新闻为《中国能源报》征订宣传，属媒体发行推广，无具体产业技术对象"
+  },
+  "4cd0c719eccf529fc7617c6dddc0fa3cd4ef963fb74b9dafb4e58291dd68ab23": {
+    "classified_at": "2026-12-17T05:53:20.922171+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心事件是火山引擎发布Managed Agents全托管Agent平台，涉及Agent基础设施工程化、模型与Harness协同训练、上下文压缩与记忆机制等AI软件工程改进"
+      }
+    ],
+    "reason": "核心事件是火山引擎发布Managed Agents全托管Agent平台，涉及Agent基础设施工程化、模型与Harness协同训练、上下文压缩与记忆机制等AI软件工程改进"
   },
   "4cd0e99d53670ad99076a2d1ef0d583c2eb7c06721a221778a38573889cbf78c": {
     "classified_at": "2026-11-10T08:59:37.369822+00:00",

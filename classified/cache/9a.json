@@ -3158,6 +3158,33 @@
     ],
     "reason": "核心事件是特斯拉AI5芯片因创意电子在台积电3nm、三星2nm的产能分配而推迟量产，属AI芯片供应链"
   },
+  "9af585830a1c39216d77ae3f4d6fcfe9c818d49e1d5adc333331cc4df35fed72": {
+    "classified_at": "2026-12-17T06:49:26.461056+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心研究对象是ChatGPT等文本大模型用于科研评价的效果，涉及模型版本、提示词与输入设计"
+      },
+      {
+        "category_id": "C088",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "AI赋能科研评价属AI4Science专题范畴，作为次要应用场景"
+      }
+    ],
+    "reason": "利用文本大模型（ChatGPT）评估论文质量的系统性研究"
+  },
   "9af9c97dcb7505fcf7fa9aee92ac94da1bab948ae17232a04eec7f2ab905b49b": {
     "classified_at": "2026-11-27T08:47:20.496490+00:00",
     "matches": [

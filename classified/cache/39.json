@@ -1733,6 +1733,22 @@
     ],
     "reason": "核心事件为东台H4#/H6#两海上风电场址打捆开发，308MW风电项目进入施工定标阶段"
   },
+  "397ee2db162a492e73ca8456ad10dc3d302b7e7cce7084881b0fa7a11ad2c4f5": {
+    "classified_at": "2026-12-17T06:19:48.327120+00:00",
+    "matches": [
+      {
+        "category_id": "C111",
+        "confidence": 0.85,
+        "path": [
+          "通用技术",
+          "基础学科",
+          "医学&生物学"
+        ],
+        "reason": "核心是FDA批准Galleri多癌种血液筛查技术，通过ctDNA甲基化和测序实现癌症早筛，属医学领域"
+      }
+    ],
+    "reason": "核心是FDA批准Galleri多癌种血液筛查技术，通过ctDNA甲基化和测序实现癌症早筛，属医学领域"
+  },
   "398068a9fa929e99fb779c94cdebd62a60d7ea4d9902b44cbe2bcff9dfa7de09": {
     "classified_at": "2026-11-01T09:13:19.289507+00:00",
     "matches": [],
