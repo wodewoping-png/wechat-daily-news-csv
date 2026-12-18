@@ -106,6 +106,8 @@ The model request sends representative article titles, sources, and short summar
 The `cross-repo-ai-trend-summary` workflow combines matching weekly/monthly summaries from this repository and [`wodewoping-png/news-spider`](https://github.com/wodewoping-png/news-spider), then asks Z.AI to produce one overall trend report.
 
 - Weekly output: `reports/trends/weekly/YYYY-Www.md`
+- For Saturday–Friday reports, weekly web evidence is the publication-date CSV produced by `news-spider`, with its matching JSON manifest. Missing/pending evidence, mismatched checksums, or date/count mismatches stop generation before the model call. The Markdown records the input SHA-256.
+- Saturday's trend schedule follows the news-spider CSV schedule. Sunday retries unpublished reports after the upstream retry; the upstream CSV remains usable if the model fails. Merge the paired news-spider producer change first.
 - Monthly output: `reports/trends/monthly/YYYY-MM.md`
 - Model: `ZAI_MODEL`, defaulting to the requested `glm-5.2`
 - Required secret: `ZAI_API_KEY`

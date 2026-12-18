@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
+import io
 import json
 import os
 import re
@@ -127,6 +129,40 @@ def load_news_weekly(path: Path) -> str:
     if not rows:
         raise ValueError(f"news-spider weekly summary is empty: {path}")
     return format_news_rows(rows)
+
+
+def load_verified_news_weekly(path: Path, start: date, end: date) -> tuple[str, str]:
+    manifest_path = path.with_suffix(".json")
+    if not manifest_path.is_file():
+        raise FileNotFoundError(f"Weekly web evidence pending: missing {manifest_path.name}")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    if (
+        manifest.get("schema_version") != 1
+        or manifest.get("basis") != "publication_date"
+        or manifest.get("timezone") != BEIJING_TZ.key
+        or manifest.get("start") != start.isoformat()
+        or manifest.get("end") != end.isoformat()
+    ):
+        raise ValueError(f"Weekly web evidence has incompatible manifest: {manifest_path.name}")
+    if manifest.get("status") != "complete" or manifest.get("missing_capture_files") != []:
+        raise ValueError(f"Weekly web evidence pending: {manifest.get('missing_capture_files')}")
+    payload = path.read_bytes()
+    digest = hashlib.sha256(payload).hexdigest()
+    if digest != manifest.get("csv_sha256"):
+        raise ValueError(f"Weekly web evidence checksum mismatch: {path.name}")
+    counts = {(start + timedelta(days=n)).isoformat(): 0 for n in range((end - start).days + 1)}
+    reader = csv.DictReader(io.StringIO(payload.decode("utf-8-sig"), newline=""))
+    if not {"published_at", "title", "url"}.issubset(reader.fieldnames or []):
+        raise ValueError(f"Weekly web evidence invalid header: {path.name}")
+    rows = list(reader)
+    for row in rows:
+        day = row.get("published_at")
+        if day not in counts:
+            raise ValueError(f"Weekly web evidence contains out-of-window date: {day}")
+        counts[day] += 1
+    if counts != manifest.get("counts_by_publication_date") or len(rows) != manifest.get("row_count"):
+        raise ValueError(f"Weekly web evidence counts disagree with manifest: {path.name}")
+    return format_news_rows(rows), digest
 
 
 def load_news_monthly(path: Path, slug: str | None = None) -> str:
@@ -303,6 +339,7 @@ def generate_one(
     dry_run: bool = False,
 ) -> Path | None:
     wechat_path, news_path, output_path = source_paths(period, slug, wechat_root, news_root)
+    news_digest = None
     if period == "month":
         def wechat_inputs(day):
             name = f"{day}.csv"
@@ -325,16 +362,11 @@ def generate_one(
         wechat_summary = compact_wechat_report(wechat_path)
         wechat_input = wechat_path.relative_to(wechat_root).as_posix()
         if start >= reporting_week.FIRST_SATURDAY:
-            # Independent repositories can use the same week label for different dates.
-            paths = [news_root / "data" / f"articles-{start + timedelta(days=n)}.csv" for n in range(7)]
-            rows = {}
-            for row in read_daily(paths):
-                key = row.get("url") or (row.get("source_name"),row.get("title"),row.get("published_at"))
-                rows.setdefault(key, row)
-            if not rows:
-                raise ValueError(f"No news articles in {start} .. {end}")
-            news_summary = format_news_rows(list(rows.values()))
-            news_input = f"data/articles-YYYY-MM-DD.csv ({start} .. {end})"
+            # The uploader and this consumer share the publication-date CSV,
+            # including the producer's evidence hash and seven-day coverage.
+            news_path = news_root / "data" / "weekly" / f"articles_week_{slug}_{start}_{end}.csv"
+            news_summary, news_digest = load_verified_news_weekly(news_path, start, end)
+            news_input = news_path.relative_to(news_root).as_posix()
         else:
             news_input = news_path.relative_to(news_root).as_posix()
             news_summary = load_news_weekly(news_path)
@@ -370,7 +402,7 @@ def generate_one(
         "## 输入文件",
         "",
         f"- `wechat-daily-news-csv/{wechat_input}`",
-        f"- `news-spider/{news_input}`",
+        f"- `news-spider/{news_input}`" + (f" (SHA-256: `{news_digest}`)" if news_digest else ""),
         "",
     ]
     output_path.parent.mkdir(parents=True, exist_ok=True)
