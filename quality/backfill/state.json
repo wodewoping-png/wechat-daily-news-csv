@@ -241,6 +241,11 @@
             "errors": [],
             "start": "2026-12-11"
           }
+        },
+        {
+          "day": "2026-12-18",
+          "result": "reserved",
+          "run": "50230062582:1"
         }
       ],
       "channel": "wx:MzA5OTcxODQ5Nw==",
@@ -333,7 +338,9 @@
       "first": "2026-12-16",
       "kind": "channel",
       "name": "化学进展",
-      "status": "pending",
+      "observed": "2026-12-17",
+      "resolved": "2026-12-18",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-18"
     },
@@ -1803,6 +1810,11 @@
             "errors": [],
             "start": "2026-12-12"
           }
+        },
+        {
+          "day": "2026-12-18",
+          "result": "reserved",
+          "run": "50230062582:1"
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -1992,7 +2004,9 @@
       "first": "2026-12-16",
       "kind": "channel",
       "name": "新能见",
-      "status": "pending",
+      "observed": "2026-12-17",
+      "resolved": "2026-12-18",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-18"
     },
