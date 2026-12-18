@@ -2205,9 +2205,16 @@
       "after": "2026-12-11",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-18",
-          "result": "reserved",
-          "run": "50284341504:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50284341504:1",
+          "unfiltered_check": {
+            "end": "2026-12-17",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzkzNTkzODIyMg==",
@@ -2223,9 +2230,16 @@
       "after": "2026-12-14",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-18",
-          "result": "reserved",
-          "run": "50284341504:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50284341504:1",
+          "unfiltered_check": {
+            "end": "2026-12-17",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzkzOTU2ODEzMw==",
