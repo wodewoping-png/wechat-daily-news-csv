@@ -1125,6 +1125,42 @@
     ],
     "reason": "核心事件为奇瑞密集采购固态电池中试设备，推进全固态电池（硫化物/原位聚合电解质路线）从中试走向量产"
   },
+  "d564276b60c741b1fc258d67036d7378d0ab0fbe348f35bb504f66e63b4120b6": {
+    "classified_at": "2026-12-18T06:00:24.776646+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心围绕AI芯片的显存墙问题：HBM成本与产能、存算一体/近存计算芯片架构（PIM、d-Matrix、HBM基底加计算），芯片是第一主对象"
+      },
+      {
+        "category_id": "C091",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "系统侧方案核心为推理集群层面的KV Cache分布式DRAM池化、GPU集群利用率与跨节点RDMA互联，属计算集群范畴"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.55,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "模型侧路径讨论KV压缩、MLA/GQA结构、CompilerKV稀疏化等推理工程优化，属AI软件工程改进"
+      }
+    ],
+    "reason": "核心围绕AI芯片的显存墙问题：HBM成本与产能、存算一体/近存计算芯片架构（PIM、d-Matrix、HBM基底加计算），芯片是第一主对象"
+  },
   "d56485fb5e5eda062ee6225e147badf475558c8c8256da08e463c7a9de8ecb3d": {
     "classified_at": "2026-10-19T13:45:38.697944+00:00",
     "matches": [

@@ -182,6 +182,11 @@
     ],
     "reason": "核心为评估中国生态环境分区管控政策的生态保护与PM2.5空气治理增量效益，属环境治理研究"
   },
+  "2a16046640aa1c86a499b1d488dec1cae7ddfb18d5fb544e9dcdee7f75da1044": {
+    "classified_at": "2026-12-18T05:43:05.496569+00:00",
+    "matches": [],
+    "reason": "菲律宾副总统弹劾案属政治新闻，与框架产业无关"
+  },
   "2a1860bbcaedad2af7663c80efa63d3d658fff5686b89e100c75e03c7e304632": {
     "classified_at": "2026-12-09T11:23:23.808093+00:00",
     "matches": [
@@ -1105,6 +1110,33 @@
       }
     ],
     "reason": "核心事件为利用大模型辅助量子引力理论研究，属AI4S范畴"
+  },
+  "2a5bb4d33b25c6ef00aa9ce5900a0de956985d41b6f7615d387eedda453027f6": {
+    "classified_at": "2026-12-18T05:55:45.105849+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "阿里Qoder智能体开发平台凭Harness工程、上下文工程、自主任务执行等AI工程化能力跻身Forrester全球领导者阵营，属AI软件层工程改进。"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.45,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "Qoder支持多模型适配并与Qwen文本大模型联合设计，模型代码生成能力是评估核心之一。"
+      }
+    ],
+    "reason": "阿里Qoder智能体开发平台凭Harness工程、上下文工程、自主任务执行等AI工程化能力跻身Forrester全球领导者阵营，属AI软件层工程改进。"
   },
   "2a5ed620ab8193dbb03bcc6f89ce704291c3a96477fe8ec6ca8be3546e5e331a": {
     "classified_at": "2026-10-31T06:23:24.729095+00:00",

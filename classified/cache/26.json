@@ -2633,6 +2633,22 @@
     ],
     "reason": "全文围绕超级电容器的原理、技术演进与适用区间展开"
   },
+  "26f20fcedd3a975bf87060f3789ba09e2f002db43e4acfbb656232be8beb0f49": {
+    "classified_at": "2026-12-18T06:05:04.041378+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心事件为SpaceX与博通合作开发定制AI芯片，属芯片产业动态"
+      }
+    ],
+    "reason": "SpaceX与博通合作开发AI芯片以降低对英伟达依赖，核心为AI芯片设计"
+  },
   "26f74e818d69c3dffd65db109630117dade10ac2e60820d75aff26898d6c9073": {
     "classified_at": "2026-11-03T09:33:26.697519+00:00",
     "matches": [
