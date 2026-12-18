@@ -2201,6 +2201,42 @@
       "threshold": 3,
       "until": "2026-12-17"
     },
+    "channel:wx:MzkzNTkzODIyMg==:2026-12-11": {
+      "after": "2026-12-11",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "result": "reserved",
+          "run": "50284341504:1"
+        }
+      ],
+      "channel": "wx:MzkzNTkzODIyMg==",
+      "detected": "2026-12-18",
+      "first": "2026-12-18",
+      "kind": "channel",
+      "name": "电碳前瞻",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-20"
+    },
+    "channel:wx:MzkzOTU2ODEzMw==:2026-12-14": {
+      "after": "2026-12-14",
+      "attempts": [
+        {
+          "day": "2026-12-18",
+          "result": "reserved",
+          "run": "50284341504:1"
+        }
+      ],
+      "channel": "wx:MzkzOTU2ODEzMw==",
+      "detected": "2026-12-18",
+      "first": "2026-12-18",
+      "kind": "channel",
+      "name": "钙钛矿工厂",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-20"
+    },
     "file:2026-08-07": {
       "attempts": [
         {
