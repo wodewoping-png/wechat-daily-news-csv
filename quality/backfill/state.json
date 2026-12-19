@@ -260,7 +260,9 @@
       "first": "2026-12-17",
       "kind": "channel",
       "name": "空天信息",
-      "status": "pending",
+      "observed": "2026-12-18",
+      "resolved": "2026-12-19",
+      "status": "recovered",
       "threshold": 6,
       "until": "2026-12-19"
     },
@@ -1829,6 +1831,11 @@
             "errors": [],
             "start": "2026-12-11"
           }
+        },
+        {
+          "day": "2026-12-19",
+          "result": "reserved",
+          "run": "50446388984:1"
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -2215,6 +2222,11 @@
             "errors": [],
             "start": "2026-12-12"
           }
+        },
+        {
+          "day": "2026-12-19",
+          "result": "reserved",
+          "run": "50446388984:1"
         }
       ],
       "channel": "wx:MzkzNTkzODIyMg==",
@@ -2247,7 +2259,9 @@
       "first": "2026-12-18",
       "kind": "channel",
       "name": "钙钛矿工厂",
-      "status": "pending",
+      "observed": "2026-12-18",
+      "resolved": "2026-12-19",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-20"
     },
