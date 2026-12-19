@@ -1833,9 +1833,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-19",
-          "result": "reserved",
-          "run": "50446388984:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50446388984:1",
+          "unfiltered_check": {
+            "end": "2026-12-18",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -1843,7 +1850,7 @@
       "first": "2026-12-17",
       "kind": "channel",
       "name": "GFC绿色工厂圈",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-19"
     },
@@ -2224,9 +2231,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-19",
-          "result": "reserved",
-          "run": "50446388984:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50446388984:1",
+          "unfiltered_check": {
+            "end": "2026-12-18",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzkzNTkzODIyMg==",
