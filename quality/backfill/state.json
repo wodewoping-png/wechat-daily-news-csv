@@ -1687,6 +1687,24 @@
       "threshold": 21,
       "until": "2026-12-12"
     },
+    "channel:wx:Mzg5NzA5NzQyMQ==:2026-12-15": {
+      "after": "2026-12-15",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "result": "reserved",
+          "run": "50477922995:1"
+        }
+      ],
+      "channel": "wx:Mzg5NzA5NzQyMQ==",
+      "detected": "2026-12-19",
+      "first": "2026-12-19",
+      "kind": "channel",
+      "name": "JimZ学习笔记",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-21"
+    },
     "channel:wx:Mzk0MDQ5MTE5OQ==:2026-12-01": {
       "after": "2026-12-01",
       "attempts": [
@@ -2135,6 +2153,24 @@
       "status": "recovered",
       "threshold": 9,
       "until": "2026-12-06"
+    },
+    "channel:wx:MzkyODY4MzU1Mw==:2026-12-15": {
+      "after": "2026-12-15",
+      "attempts": [
+        {
+          "day": "2026-12-19",
+          "result": "reserved",
+          "run": "50477922995:1"
+        }
+      ],
+      "channel": "wx:MzkyODY4MzU1Mw==",
+      "detected": "2026-12-19",
+      "first": "2026-12-19",
+      "kind": "channel",
+      "name": "能源环境经济文献精读",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-21"
     },
     "channel:wx:MzkyOTIwNzE3Mg==:2026-12-02": {
       "after": "2026-12-02",
