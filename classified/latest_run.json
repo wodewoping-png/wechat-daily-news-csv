@@ -69,7 +69,7 @@
     "2026-10-13",
     "2026-10-12"
   ],
-  "failed_articles": 2,
+  "failed_articles": 1,
   "model": "glm-5.3-flash",
   "taxonomy_paths": 125,
   "weeks": [
@@ -350,7 +350,6 @@
       "data_complete": true,
       "end": "2026-12-18",
       "failed_or_stale_dates": [
-        "2026-12-15",
         "2026-12-17"
       ],
       "file": "2026-W51.csv",
@@ -359,8 +358,8 @@
       "pending_classification_dates": [],
       "start": "2026-12-12",
       "statuses": {
-        "不在框架内": 1273,
-        "分类失败": 2,
+        "不在框架内": 1274,
+        "分类失败": 1,
         "已分类": 2784,
         "待复核": 500
       },
