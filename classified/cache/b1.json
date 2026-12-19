@@ -2195,6 +2195,33 @@
     ],
     "reason": "核心是Anthropic Claude 5.5系列文本大模型调用量暴涨及下一代Fable 5.5模型进展，属底座大模型文本模型范畴"
   },
+  "b1c9789ff35bd7cc5d952976afb893936be631d30c9bad9c31e5c70c4608995c": {
+    "classified_at": "2026-12-19T05:10:05.018959+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心是Anthropic发布内部AI智能体使用报告，涉及Claude大模型（Opus 4.8/5.5）能力与文本模型升级"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "报告讨论智能体协作流程、算力环节提速、审查流程等AI工程化改进问题"
+      }
+    ],
+    "reason": "核心是Anthropic发布内部AI智能体使用报告，涉及Claude大模型（Opus 4.8/5.5）能力与文本模型升级"
+  },
   "b1cfba6ad907c720b2cf9df0b959ca47d775ebd8a342ec1ea9f8ca849f9378f3": {
     "classified_at": "2026-12-10T21:25:34.779048+00:00",
     "matches": [
