@@ -1638,6 +1638,24 @@
       "threshold": 15,
       "until": "2026-12-06"
     },
+    "channel:wx:Mzg4NTY0OTk5OA==:2026-12-04": {
+      "after": "2026-12-04",
+      "attempts": [
+        {
+          "day": "2026-12-20",
+          "result": "reserved",
+          "run": "50615496616:1"
+        }
+      ],
+      "channel": "wx:Mzg4NTY0OTk5OA==",
+      "detected": "2026-12-20",
+      "first": "2026-12-20",
+      "kind": "channel",
+      "name": "CSSD气候变化工作委员会",
+      "status": "pending",
+      "threshold": 15,
+      "until": "2026-12-22"
+    },
     "channel:wx:Mzg4OTgyMTc1OA==:2026-11-18": {
       "after": "2026-11-18",
       "attempts": [
@@ -1715,6 +1733,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-21"
+    },
+    "channel:wx:Mzg5OTc1NzY5Nw==:2026-12-16": {
+      "after": "2026-12-16",
+      "attempts": [
+        {
+          "day": "2026-12-20",
+          "result": "reserved",
+          "run": "50615496616:1"
+        }
+      ],
+      "channel": "wx:Mzg5OTc1NzY5Nw==",
+      "detected": "2026-12-20",
+      "first": "2026-12-20",
+      "kind": "channel",
+      "name": "太空农业",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-22"
     },
     "channel:wx:Mzk0MDQ5MTE5OQ==:2026-12-01": {
       "after": "2026-12-01",
