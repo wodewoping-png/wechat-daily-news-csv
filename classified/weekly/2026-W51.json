@@ -1,7 +1,7 @@
 {
-  "articles": 4559,
-  "classification_complete": true,
-  "complete": true,
+  "articles": 4579,
+  "classification_complete": false,
+  "complete": false,
   "daily_fingerprints": {
     "2026-12-12": "26b7f12a30aef3bc65868473c8e09d6d86947a76ecf6cf3c107eac632bb1ffbf",
     "2026-12-13": "aa5183bfa5a62d0b92b71a21d98cd44937c17b565a48ecb5bf94ffa0bc992bf7",
@@ -9,7 +9,7 @@
     "2026-12-15": "7e22f4d5ea4cda3244068676fdd8d07b9169bdf076a12f70cff4ef095fc1bfba",
     "2026-12-16": "c076b8d388cf65a5e470a243c285ad3db60c9cc8258e9b8acbe8a1f371be11e6",
     "2026-12-17": "42727bf9990bbe2409775f20f45cd1a5d29aaeadf909d59a3636b74ed1f520f2",
-    "2026-12-18": "c3e2d933130cb2cc61a2599a30640fb184d80713518597df39cb3557656e0a54"
+    "2026-12-18": "bafea3dbccb335463af9085310e901f7c85c85374cbbb38fff5fffa543a6b76b"
   },
   "data_complete": true,
   "end": "2026-12-18",
@@ -17,11 +17,14 @@
   "file": "2026-W51.csv",
   "missing_dates": [],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [],
+  "pending_classification_dates": [
+    "2026-12-18"
+  ],
   "start": "2026-12-12",
   "statuses": {
     "不在框架内": 1275,
-    "已分类": 2784,
+    "已分类": 2785,
+    "待分类": 19,
     "待复核": 500
   },
   "taxonomy_version": "2026-10-16",
