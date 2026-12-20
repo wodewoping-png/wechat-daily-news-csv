@@ -198,6 +198,32 @@
     "matches": [],
     "reason": "也门政府军与胡塞武装军事冲突新闻，不涉及框架内产业对象"
   },
+  "b3089dcaddfcdf2bfd9b70a275c27ea0580bfb862056cfd015003e629f35f3bf": {
+    "classified_at": "2026-12-20T05:11:47.696625+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "核心事件为晶圆键合（W2W/D2W/混合键合/IR激光释放）等半导体先进封装与3D集成制造技术，属AI硬件层半导体工艺技术"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "技术主要应用于HBM多层堆叠、Chiplet异质集成、3D NAND、CFET等芯片互连与集成，芯片为重要应用对象"
+      }
+    ],
+    "reason": "半导体先进封装与3D集成技术深度解析，主分类为半导体工艺，芯片集成应用为辅"
+  },
   "b3095a79473eea67d1348da6a81c6165dda62a73c47dad559e76e46e1843e030": {
     "classified_at": "2026-10-19T14:07:46.845698+00:00",
     "matches": [

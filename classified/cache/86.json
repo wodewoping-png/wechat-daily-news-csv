@@ -1461,6 +1461,33 @@
     "matches": [],
     "reason": "核心内容为图书情报领域创新计量学论文的视频号分享，属学术传播活动，无框架内产业对象"
   },
+  "867d1a353a29db7714257caac41145bc1f4d4cdbd92f1c8f3150e65d3ecebf25": {
+    "classified_at": "2026-12-20T05:25:22.011792+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "报告核心是AI Agent智能体产业的架构（LLM+规划+记忆+工具）、MCP/A2A协议、安全治理与商业模式，属AI软件层工程与生态层面内容。"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.45,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "报告大量讨论底座大模型（DeepSeek、Kimi、MiniMax等）的调用量与性价比在Agent生态中的作用，作为支撑性内容。"
+      }
+    ],
+    "reason": "报告核心是AI Agent智能体产业的架构（LLM+规划+记忆+工具）、MCP/A2A协议、安全治理与商业模式，属AI软件层工程与生态层面内容。"
+  },
   "867e23d4fc540c2b2ff1c7a67f0db9b1eb026eb4a8ef40fd269d88a39ad52ea6": {
     "classified_at": "2026-12-04T03:38:57.508615+00:00",
     "matches": [],

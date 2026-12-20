@@ -1427,6 +1427,34 @@
     ],
     "reason": "核心事件为自研钠离子电池储能系统在喀什高寒高海拔光储项目的竣工验收及批量应用"
   },
+  "ea595ffecc61ed17d556ed07818c49c312e0781f638793ebb0763ac2f8784dcc": {
+    "classified_at": "2026-12-20T05:14:36.587599+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件是腾讯WorkBuddy接入千问Qwen4-Max大模型，该模型为2.4万亿参数的新一代旗舰文本大模型"
+      },
+      {
+        "category_id": "C086",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "Qwen4-Max具备原生视觉能力，具有多模态特征，作为次要属性列出"
+      }
+    ],
+    "reason": "核心事件是腾讯WorkBuddy接入千问Qwen4-Max大模型，该模型为2.4万亿参数的新一代旗舰文本大模型"
+  },
   "ea5b11e2c82e6529b0a2cf4bbd0d3c212ea51cad714b50470da8b8b51d7bd91a": {
     "classified_at": "2026-11-04T06:30:48.261392+00:00",
     "matches": [],

@@ -1673,6 +1673,22 @@
     "matches": [],
     "reason": "该新闻为英伟达高管薪酬降至1美元及放弃股权奖励的人事公告，属企业经营消息且无明确产业技术对象，不匹配任何类别。"
   },
+  "3a9c9f29a2cd7eb1572fcd9235ea62278ce971b330c92d7dbd0d1a77b8d10bfb": {
+    "classified_at": "2026-12-20T05:06:51.140383+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心事件为Anthropic开源面向AI编程代理的Rattle语言及证明助手AnTT，将形式化验证贯通至机器码层以自动验收AI生成代码，属AI软件层工程改进"
+      }
+    ],
+    "reason": "核心事件为Anthropic开源面向AI编程代理的Rattle语言及证明助手AnTT，将形式化验证贯通至机器码层以自动验收AI生成代码，属AI软件层工程改进"
+  },
   "3a9cdcd862a661787797d417548d64f84496727de110f07dcfdce92f8e47ff55": {
     "classified_at": "2026-11-02T07:26:28.383734+00:00",
     "matches": [
