@@ -1683,7 +1683,9 @@
       "first": "2026-12-10",
       "kind": "channel",
       "name": "光本位",
-      "status": "exhausted",
+      "observed": "2026-12-19",
+      "resolved": "2026-12-20",
+      "status": "recovered",
       "threshold": 21,
       "until": "2026-12-12"
     },
@@ -1708,7 +1710,9 @@
       "first": "2026-12-19",
       "kind": "channel",
       "name": "JimZ学习笔记",
-      "status": "pending",
+      "observed": "2026-12-19",
+      "resolved": "2026-12-20",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-21"
     },
@@ -2175,6 +2179,11 @@
             "errors": [],
             "start": "2026-12-16"
           }
+        },
+        {
+          "day": "2026-12-20",
+          "result": "reserved",
+          "run": "50582804371:1"
         }
       ],
       "channel": "wx:MzkyODY4MzU1Mw==",
@@ -2291,6 +2300,11 @@
             "errors": [],
             "start": "2026-12-12"
           }
+        },
+        {
+          "day": "2026-12-20",
+          "result": "reserved",
+          "run": "50582804371:1"
         }
       ],
       "channel": "wx:MzkzNTkzODIyMg==",
