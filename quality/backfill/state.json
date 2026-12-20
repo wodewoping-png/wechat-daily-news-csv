@@ -2181,9 +2181,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-20",
-          "result": "reserved",
-          "run": "50582804371:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50582804371:1",
+          "unfiltered_check": {
+            "end": "2026-12-19",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzkyODY4MzU1Mw==",
@@ -2302,9 +2309,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-20",
-          "result": "reserved",
-          "run": "50582804371:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50582804371:1",
+          "unfiltered_check": {
+            "end": "2026-12-19",
+            "errors": [],
+            "start": "2026-12-12"
+          }
         }
       ],
       "channel": "wx:MzkzNTkzODIyMg==",
@@ -2312,7 +2326,7 @@
       "first": "2026-12-18",
       "kind": "channel",
       "name": "电碳前瞻",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 6,
       "until": "2026-12-20"
     },
