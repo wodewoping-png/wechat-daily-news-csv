@@ -405,6 +405,24 @@
       "threshold": 18,
       "until": "2026-12-10"
     },
+    "channel:wx:MzI1NTc0MjEyMw==:2026-12-17": {
+      "after": "2026-12-17",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "result": "reserved",
+          "run": "50805824716:1"
+        }
+      ],
+      "channel": "wx:MzI1NTc0MjEyMw==",
+      "detected": "2026-12-21",
+      "first": "2026-12-21",
+      "kind": "channel",
+      "name": "大地量子 TerraQuanta",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-23"
+    },
     "channel:wx:MzI2NDE0Mjc1Ng==:2026-11-29": {
       "after": "2026-11-29",
       "attempts": [
@@ -851,6 +869,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-18"
+    },
+    "channel:wx:MzIzNDIzMjE2MA==:2026-12-17": {
+      "after": "2026-12-17",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "result": "reserved",
+          "run": "50805824716:1"
+        }
+      ],
+      "channel": "wx:MzIzNDIzMjE2MA==",
+      "detected": "2026-12-21",
+      "first": "2026-12-21",
+      "kind": "channel",
+      "name": "中国科讯",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-23"
     },
     "channel:wx:MzU2NTEwMTg0OQ==:2026-11-27": {
       "after": "2026-11-27",
@@ -1419,6 +1455,24 @@
       "status": "recovered",
       "threshold": 21,
       "until": "2026-12-14"
+    },
+    "channel:wx:Mzg2ODg1NTYyNw==:2026-12-17": {
+      "after": "2026-12-17",
+      "attempts": [
+        {
+          "day": "2026-12-21",
+          "result": "reserved",
+          "run": "50805824716:1"
+        }
+      ],
+      "channel": "wx:Mzg2ODg1NTYyNw==",
+      "detected": "2026-12-21",
+      "first": "2026-12-21",
+      "kind": "channel",
+      "name": "落基山研究所RMI-北京",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-23"
     },
     "channel:wx:Mzg3ODk3MTcwOA==:2026-12-02": {
       "after": "2026-12-02",
