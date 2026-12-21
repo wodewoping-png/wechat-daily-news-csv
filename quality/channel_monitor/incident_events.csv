@@ -925,3 +925,7 @@
 2026-12-19,recovered,wx:Mzg4OTgyMTc1OA==|suspected_silence,wx:Mzg4OTgyMTc1OA==,光本位,suspected_silence,warning,2026-12-09,连续30个完整数据日未抓到文章，历史发文间隔中位数7天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
 2026-12-19,recovered,wx:Mzg5NzA5NzQyMQ==|suspected_silence,wx:Mzg5NzA5NzQyMQ==,JimZ学习笔记,suspected_silence,warning,2026-12-18,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
 2026-12-19,recovered,wx:MzkyOTIwNzE3Mg==|volume_drop,wx:MzkyOTIwNzE3Mg==,碳中和资料库,volume_drop,warning,2026-12-18,当天抓到0篇，同类工作日/周末基线中位数4篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-20,opened,wx:MzIzNDIzMjE2MA==|suspected_silence,wx:MzIzNDIzMjE2MA==,中国科讯,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-20,opened,wx:MzI1NTc0MjEyMw==|suspected_silence,wx:MzI1NTc0MjEyMw==,大地量子 TerraQuanta,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-20,opened,wx:Mzg2ODg1NTYyNw==|suspected_silence,wx:Mzg2ODg1NTYyNw==,落基山研究所RMI-北京,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-20,recovered,wx:MzU0MTkxODU2Mw==|volume_drop,wx:MzU0MTkxODU2Mw==,东亚能源产业观察,volume_drop,warning,2026-12-18,当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
