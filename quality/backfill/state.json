@@ -426,7 +426,9 @@
       "first": "2026-12-21",
       "kind": "channel",
       "name": "大地量子 TerraQuanta",
-      "status": "pending",
+      "observed": "2026-12-21",
+      "resolved": "2026-12-22",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-23"
     },
@@ -898,7 +900,9 @@
       "first": "2026-12-21",
       "kind": "channel",
       "name": "中国科讯",
-      "status": "pending",
+      "observed": "2026-12-21",
+      "resolved": "2026-12-22",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-23"
     },
@@ -1484,6 +1488,11 @@
             "errors": [],
             "start": "2026-12-18"
           }
+        },
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "50992061317:1"
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1739,6 +1748,11 @@
             "errors": [],
             "start": "2026-12-05"
           }
+        },
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "50992061317:1"
         }
       ],
       "channel": "wx:Mzg4NTY0OTk5OA==",
@@ -1861,7 +1875,9 @@
       "first": "2026-12-20",
       "kind": "channel",
       "name": "太空农业",
-      "status": "pending",
+      "observed": "2026-12-21",
+      "resolved": "2026-12-22",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-22"
     },
@@ -2359,7 +2375,9 @@
       "first": "2026-12-19",
       "kind": "channel",
       "name": "能源环境经济文献精读",
-      "status": "exhausted",
+      "observed": "2026-12-21",
+      "resolved": "2026-12-22",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-21"
     },
