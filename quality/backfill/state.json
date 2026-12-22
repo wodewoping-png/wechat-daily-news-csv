@@ -1490,9 +1490,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "50992061317:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50992061317:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-05"
+          }
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1750,9 +1757,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "50992061317:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "50992061317:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-05"
+          }
         }
       ],
       "channel": "wx:Mzg4NTY0OTk5OA==",
@@ -1760,7 +1774,7 @@
       "first": "2026-12-20",
       "kind": "channel",
       "name": "CSSD气候变化工作委员会",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 15,
       "until": "2026-12-22"
     },
