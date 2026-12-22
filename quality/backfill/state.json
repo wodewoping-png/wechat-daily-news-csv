@@ -231,9 +231,16 @@
       "after": "2026-12-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "51060212864:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51060212864:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -427,9 +434,16 @@
       "after": "2026-12-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "51060212864:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51060212864:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzI0MjcxNDQwNQ==",
@@ -614,9 +628,16 @@
       "after": "2026-12-18",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "51060212864:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51060212864:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -1230,9 +1251,16 @@
       "after": "2026-12-15",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-22",
-          "result": "reserved",
-          "run": "51060212864:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51060212864:1",
+          "unfiltered_check": {
+            "end": "2026-12-21",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzUzMTEyOTEyMA==",
