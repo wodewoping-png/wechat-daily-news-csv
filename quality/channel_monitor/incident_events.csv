@@ -929,3 +929,12 @@
 2026-12-20,opened,wx:MzI1NTc0MjEyMw==|suspected_silence,wx:MzI1NTc0MjEyMw==,大地量子 TerraQuanta,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
 2026-12-20,opened,wx:Mzg2ODg1NTYyNw==|suspected_silence,wx:Mzg2ODg1NTYyNw==,落基山研究所RMI-北京,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
 2026-12-20,recovered,wx:MzU0MTkxODU2Mw==|volume_drop,wx:MzU0MTkxODU2Mw==,东亚能源产业观察,volume_drop,warning,2026-12-18,当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查,对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应
+2026-12-21,severity_changed,wx:Mzg2MjYwMjM0MQ==|suspected_silence,wx:Mzg2MjYwMjM0MQ==,SOFC-SOEC-氢能技术,suspected_silence,critical,2026-12-10,连续14个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,opened,wx:MzA5NjQyNjMxNA==|suspected_silence,wx:MzA5NjQyNjMxNA==,Gartner公司,suspected_silence,warning,2026-12-21,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,opened,wx:MzI0MjcxNDQwNQ==|suspected_silence,wx:MzI0MjcxNDQwNQ==,世界科技研究与发展,suspected_silence,warning,2026-12-21,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,opened,wx:MzI4NTE0MTI5MQ==|suspected_silence,wx:MzI4NTE0MTI5MQ==,地热能在线,suspected_silence,warning,2026-12-21,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,opened,wx:MzUzMTEyOTEyMA==|suspected_silence,wx:MzUzMTEyOTEyMA==,战略与政策论坛,suspected_silence,warning,2026-12-21,连续6个完整数据日未抓到文章，历史发文间隔中位数2天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,recovered,wx:MzI1NTc0MjEyMw==|suspected_silence,wx:MzI1NTc0MjEyMw==,大地量子 TerraQuanta,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,recovered,wx:MzIzNDIzMjE2MA==|suspected_silence,wx:MzIzNDIzMjE2MA==,中国科讯,suspected_silence,warning,2026-12-20,连续3个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,recovered,wx:Mzg5OTc1NzY5Nw==|suspected_silence,wx:Mzg5OTc1NzY5Nw==,太空农业,suspected_silence,warning,2026-12-19,连续4个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
+2026-12-21,recovered,wx:MzkyODY4MzU1Mw==|suspected_silence,wx:MzkyODY4MzU1Mw==,能源环境经济文献精读,suspected_silence,warning,2026-12-18,连续5个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查,先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓
