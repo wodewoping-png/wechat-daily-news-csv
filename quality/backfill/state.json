@@ -227,6 +227,24 @@
       "threshold": 3,
       "until": "2026-12-15"
     },
+    "channel:wx:MzA5NjQyNjMxNA==:2026-12-18": {
+      "after": "2026-12-18",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "51060212864:1"
+        }
+      ],
+      "channel": "wx:MzA5NjQyNjMxNA==",
+      "detected": "2026-12-22",
+      "first": "2026-12-22",
+      "kind": "channel",
+      "name": "Gartner公司",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-24"
+    },
     "channel:wx:MzA5OTcxODQ5Nw==:2026-12-10": {
       "after": "2026-12-10",
       "attempts": [
@@ -405,6 +423,24 @@
       "threshold": 18,
       "until": "2026-12-10"
     },
+    "channel:wx:MzI0MjcxNDQwNQ==:2026-12-18": {
+      "after": "2026-12-18",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "51060212864:1"
+        }
+      ],
+      "channel": "wx:MzI0MjcxNDQwNQ==",
+      "detected": "2026-12-22",
+      "first": "2026-12-22",
+      "kind": "channel",
+      "name": "世界科技研究与发展",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-24"
+    },
     "channel:wx:MzI1NTc0MjEyMw==:2026-12-17": {
       "after": "2026-12-17",
       "attempts": [
@@ -573,6 +609,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzI4NTE0MTI5MQ==:2026-12-18": {
+      "after": "2026-12-18",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "51060212864:1"
+        }
+      ],
+      "channel": "wx:MzI4NTE0MTI5MQ==",
+      "detected": "2026-12-22",
+      "first": "2026-12-22",
+      "kind": "channel",
+      "name": "地热能在线",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-24"
     },
     "channel:wx:MzI4ODczODU1Mg==:2026-11-06": {
       "after": "2026-11-06",
@@ -1171,6 +1225,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-05"
+    },
+    "channel:wx:MzUzMTEyOTEyMA==:2026-12-15": {
+      "after": "2026-12-15",
+      "attempts": [
+        {
+          "day": "2026-12-22",
+          "result": "reserved",
+          "run": "51060212864:1"
+        }
+      ],
+      "channel": "wx:MzUzMTEyOTEyMA==",
+      "detected": "2026-12-22",
+      "first": "2026-12-22",
+      "kind": "channel",
+      "name": "战略与政策论坛",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-24"
     },
     "channel:wx:MzY4MjA3MDE4MA==:2026-12-02": {
       "after": "2026-12-02",
