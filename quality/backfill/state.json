@@ -243,9 +243,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-23",
-          "result": "reserved",
-          "run": "51260337877:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51260337877:1",
+          "unfiltered_check": {
+            "end": "2026-12-22",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -451,9 +458,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-23",
-          "result": "reserved",
-          "run": "51260337877:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51260337877:1",
+          "unfiltered_check": {
+            "end": "2026-12-22",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzI0MjcxNDQwNQ==",
@@ -650,9 +664,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-23",
-          "result": "reserved",
-          "run": "51260337877:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51260337877:1",
+          "unfiltered_check": {
+            "end": "2026-12-22",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -1278,9 +1299,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-23",
-          "result": "reserved",
-          "run": "51260337877:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51260337877:1",
+          "unfiltered_check": {
+            "end": "2026-12-22",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:MzUzMTEyOTEyMA==",
@@ -1622,9 +1650,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-23",
-          "result": "reserved",
-          "run": "51260337877:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51260337877:1",
+          "unfiltered_check": {
+            "end": "2026-12-22",
+            "errors": [],
+            "start": "2026-12-16"
+          }
         }
       ],
       "channel": "wx:Mzg2ODg1NTYyNw==",
@@ -1632,7 +1667,7 @@
       "first": "2026-12-21",
       "kind": "channel",
       "name": "落基山研究所RMI-北京",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-23"
     },
