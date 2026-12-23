@@ -140,16 +140,6 @@
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     },
-    "wx:Mzk0MDYwMzI4NA==|suspected_silence": {
-      "account_name": "GFC绿色工厂圈",
-      "channel_id": "wx:Mzk0MDYwMzI4NA==",
-      "detail": "连续10个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
-      "first_detected": "2026-12-15",
-      "key": "wx:Mzk0MDYwMzI4NA==|suspected_silence",
-      "rule": "suspected_silence",
-      "severity": "warning",
-      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
-    },
     "wx:Mzk0NTMxNTMyNA==|suspected_silence": {
       "account_name": "集邦固态电池",
       "channel_id": "wx:Mzk0NTMxNTMyNA==",
@@ -11510,6 +11500,18 @@
       "rule": "volume_drop",
       "severity": "warning",
       "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
+    {
+      "account_name": "GFC绿色工厂圈",
+      "channel_id": "wx:Mzk0MDYwMzI4NA==",
+      "date": "2026-12-22",
+      "detail": "连续10个完整数据日未抓到文章，历史发文间隔中位数1天；原因待核查",
+      "event": "recovered",
+      "first_detected": "2026-12-15",
+      "key": "wx:Mzk0MDYwMzI4NA==|suspected_silence",
+      "rule": "suspected_silence",
+      "severity": "warning",
+      "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
     }
   ]
 }
