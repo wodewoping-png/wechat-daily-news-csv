@@ -390,6 +390,24 @@
       "threshold": 3,
       "until": "2026-12-18"
     },
+    "channel:wx:MzAwMDE3Njk0OA==:2026-12-19": {
+      "after": "2026-12-19",
+      "attempts": [
+        {
+          "day": "2026-12-23",
+          "result": "reserved",
+          "run": "51330510057:1"
+        }
+      ],
+      "channel": "wx:MzAwMDE3Njk0OA==",
+      "detected": "2026-12-23",
+      "first": "2026-12-23",
+      "kind": "channel",
+      "name": "化学进展",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-25"
+    },
     "channel:wx:MzAwNTc5OTM3Mg==:2026-11-18": {
       "after": "2026-11-18",
       "attempts": [
@@ -2218,7 +2236,9 @@
       "first": "2026-12-17",
       "kind": "channel",
       "name": "GFC绿色工厂圈",
-      "status": "exhausted",
+      "observed": "2026-12-21",
+      "resolved": "2026-12-23",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-19"
     },
