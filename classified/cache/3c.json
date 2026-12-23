@@ -2464,6 +2464,27 @@
     ],
     "reason": "BNEF全球储能Tier1榜单为储能行业经营动态，上榜企业以宁德时代、亿纬锂能等锂电池储能系统厂商为主，未明确具体技术细节故置信度适中"
   },
+  "3cc119c2132331329aa9434134cd43a7714d32774d94d388138d062dfa867f25": {
+    "classified_at": "2026-12-23T06:49:44.032450+00:00",
+    "matches": [
+      {
+        "category_id": "C020",
+        "confidence": 0.9,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能量存储",
+          "电化学储能",
+          "二次电池",
+          "传统蓄电池",
+          "有机体系",
+          "锂电"
+        ],
+        "reason": "华科团队研发MOF基复合聚合物电解质用于锂金属电池、锂硫及LFP/LMFP体系，属锂电池技术研究"
+      }
+    ],
+    "reason": "核心对象为锂电池用聚合物电解质材料研究，归入锂电类别"
+  },
   "3cc190a06eb45df5b938868eb25cd73f7df4e193d3ea1eede2107caf05ad0d73": {
     "classified_at": "2026-10-18T05:13:24.490395+00:00",
     "matches": [
@@ -3084,6 +3105,23 @@
       }
     ],
     "reason": "核心事件是阳光电源澳大利亚光伏逆变器业务的转售价格违规诉讼，主要产业对象为光伏逆变器，属光伏产业"
+  },
+  "3ce98dee7a94406e57d709c03aeaf01e14e4eb05449e61532a30af669086ffb7": {
+    "classified_at": "2026-12-23T06:58:17.702004+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "OpenAI与Anthropic同日发布GPT-6.2 Cyber、GPT-Ada及Claude Opus/Sonnet 5.6等新语言大模型，核心对象为文本底座大模型及其安全部署"
+      }
+    ],
+    "reason": "OpenAI与Anthropic同日发布GPT-6.2 Cyber、GPT-Ada及Claude Opus/Sonnet 5.6等新语言大模型，核心对象为文本底座大模型及其安全部署"
   },
   "3ce9af360afcd12311e807afe9c07cecbaacb6b3999d3d3e156be0f1b48a8f13": {
     "classified_at": "2026-11-25T08:33:41.959655+00:00",

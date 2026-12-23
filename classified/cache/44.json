@@ -2873,6 +2873,33 @@
     ],
     "reason": "核心对象为垂直双面光伏（VBPV）技术及其在中国高比例光伏电力系统中的部署价值，属光伏发电技术"
   },
+  "44fb54cc4c134ee5bf86312fc8b2552fd418f5b60f47b8b22b4e6f6aee59c07f": {
+    "classified_at": "2026-12-23T06:02:55.649140+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "OpenAI发布GPT-Ada前沿大模型，展示芯片设计与内核优化等能力，核心是底座大模型突破"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "模型主要应用为重写GPU软件栈、从零设计RISC-V CPU核等芯片设计工作"
+      }
+    ],
+    "reason": "OpenAI发布GPT-Ada前沿大模型，展示芯片设计与内核优化等能力，核心是底座大模型突破"
+  },
   "44fbbd97ad20aee53eed3ae4db038e3dc09f7101e7cb321348ee5c4e7d42c610": {
     "classified_at": "2026-11-01T08:56:05.166940+00:00",
     "matches": [

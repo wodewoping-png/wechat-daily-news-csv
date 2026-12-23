@@ -3149,6 +3149,33 @@
     ],
     "reason": "生物质乙醇催化制丁二烯的催化剂与工艺进展，主分类为丁二烯平台化工品"
   },
+  "24f78c9e1073c97ad433ba7a614586e68d1e3683fee71ae47192bc53ef6b9837": {
+    "classified_at": "2026-12-23T06:57:28.810217+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.95,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "Anthropic发布Claude Opus 5.6与Sonnet 5.6两款文本大模型，涉及定价、推理能力与安全策略，核心对象为底座文本模型"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.45,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "文中大量讨论推理效率压缩、输出Token削减、运行时分类器等模型工程改进内容"
+      }
+    ],
+    "reason": "Anthropic发布Claude Opus 5.6与Sonnet 5.6两款文本大模型，涉及定价、推理能力与安全策略，核心对象为底座文本模型"
+  },
   "24fbf817b526b55e3fea9b1e1fef0b8afbd382640990b1580819a29619b89f5e": {
     "classified_at": "2026-11-25T17:31:08.538015+00:00",
     "matches": [
