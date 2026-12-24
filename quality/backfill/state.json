@@ -1231,6 +1231,24 @@
       "threshold": 3,
       "until": "2026-12-11"
     },
+    "channel:wx:MzU3ODUwMDM4Ng==:2026-12-20": {
+      "after": "2026-12-20",
+      "attempts": [
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51584967758:1"
+        }
+      ],
+      "channel": "wx:MzU3ODUwMDM4Ng==",
+      "detected": "2026-12-24",
+      "first": "2026-12-24",
+      "kind": "channel",
+      "name": "现代情报",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-26"
+    },
     "channel:wx:MzUyMDk5MjA2NQ==:2026-12-01": {
       "after": "2026-12-01",
       "attempts": [
@@ -2482,6 +2500,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-18"
+    },
+    "channel:wx:Mzk5MDYxMTA0OQ==:2026-12-20": {
+      "after": "2026-12-20",
+      "attempts": [
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51584967758:1"
+        }
+      ],
+      "channel": "wx:Mzk5MDYxMTA0OQ==",
+      "detected": "2026-12-24",
+      "first": "2026-12-24",
+      "kind": "channel",
+      "name": "新能见",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-26"
     },
     "channel:wx:MzkwMTYxMzY2MA==:2026-11-27": {
       "after": "2026-11-27",
