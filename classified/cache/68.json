@@ -35,6 +35,32 @@
     ],
     "reason": "应变感知集流体传感器用于锂电池原位表征"
   },
+  "6802e9a61e5ecb7a63f20dad41d13e9a203313a1a4b2417daead1e28f9b1d8b7": {
+    "classified_at": "2026-12-24T06:20:21.021862+00:00",
+    "matches": [
+      {
+        "category_id": "C089",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "半导体"
+        ],
+        "reason": "Lam Research介绍2nm先进半导体制造核心工艺（ALD、ALE、GAA、CFET等），属半导体制造技术"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "工艺应用对象为先进逻辑芯片及3D NAND/DRAM存储芯片的制造与集成"
+      }
+    ],
+    "reason": "Lam Research介绍2nm先进半导体制造核心工艺（ALD、ALE、GAA、CFET等），属半导体制造技术"
+  },
   "6805ba81bbbe791165fb279fa9c5496fbda533a49fb0a50c25c78bc16bd4a503": {
     "classified_at": "2026-12-18T05:54:33.732488+00:00",
     "matches": [
