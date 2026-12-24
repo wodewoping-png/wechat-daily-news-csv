@@ -253,6 +253,11 @@
             "errors": [],
             "start": "2026-12-16"
           }
+        },
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51522189737:1"
         }
       ],
       "channel": "wx:MzA5NjQyNjMxNA==",
@@ -404,6 +409,11 @@
             "errors": [],
             "start": "2026-12-20"
           }
+        },
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51522189737:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -500,7 +510,9 @@
       "first": "2026-12-22",
       "kind": "channel",
       "name": "世界科技研究与发展",
-      "status": "pending",
+      "observed": "2026-12-23",
+      "resolved": "2026-12-24",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-24"
     },
@@ -699,6 +711,11 @@
             "errors": [],
             "start": "2026-12-16"
           }
+        },
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51522189737:1"
         }
       ],
       "channel": "wx:MzI4NTE0MTI5MQ==",
@@ -1334,6 +1351,11 @@
             "errors": [],
             "start": "2026-12-16"
           }
+        },
+        {
+          "day": "2026-12-24",
+          "result": "reserved",
+          "run": "51522189737:1"
         }
       ],
       "channel": "wx:MzUzMTEyOTEyMA==",
