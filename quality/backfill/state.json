@@ -432,9 +432,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-25",
-          "result": "reserved",
-          "run": "51734891621:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51734891621:1",
+          "unfiltered_check": {
+            "end": "2026-12-24",
+            "errors": [],
+            "start": "2026-12-20"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -442,7 +449,7 @@
       "first": "2026-12-23",
       "kind": "channel",
       "name": "化学进展",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-25"
     },
@@ -1254,9 +1261,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-25",
-          "result": "reserved",
-          "run": "51734891621:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51734891621:1",
+          "unfiltered_check": {
+            "end": "2026-12-24",
+            "errors": [],
+            "start": "2026-12-20"
+          }
         }
       ],
       "channel": "wx:MzU3ODUwMDM4Ng==",
@@ -2536,9 +2550,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-25",
-          "result": "reserved",
-          "run": "51734891621:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51734891621:1",
+          "unfiltered_check": {
+            "end": "2026-12-24",
+            "errors": [],
+            "start": "2026-12-20"
+          }
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
