@@ -468,6 +468,25 @@
     ],
     "reason": "航展以军用航空装备为核心对象，辅以少量具身智能与脑机交互展示"
   },
+  "7e288f864a7f3818574c89e668cae37942ace2964ad5fac24bfdc1f6e6f7a490": {
+    "classified_at": "2026-12-25T06:45:56.219664+00:00",
+    "matches": [
+      {
+        "category_id": "C003",
+        "confidence": 0.95,
+        "path": [
+          "零碳产业",
+          "能量转化",
+          "能源测",
+          "一次能源转化",
+          "太阳能转化",
+          "光伏"
+        ],
+        "reason": "报道有机光伏电池（OPV）电子传输层低功函数稳定化研究，提升室内外光伏器件效率与稳定性，核心对象为光伏技术"
+      }
+    ],
+    "reason": "Nature论文核心为有机太阳能电池器件界面材料改进"
+  },
   "7e2be7e214ba8b0ab3ed569c612b39a0b7da4c5359fb02f226fad6a5744eb964": {
     "classified_at": "2026-12-15T20:04:17.735930+00:00",
     "matches": [
@@ -3687,6 +3706,23 @@
       }
     ],
     "reason": "要闻重点报道OpenAI内部底座大模型证明挂谷猜想、证伪ETH等模型能力突破"
+  },
+  "7efabadcd143715054434db7732e4e4fb7120e9849c95c17d6c9c409571b3f7d": {
+    "classified_at": "2026-12-25T06:46:13.509527+00:00",
+    "matches": [
+      {
+        "category_id": "C086",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "核心事件为OpenAI、Anthropic、Meta密集发布语音交互产品与语音到语音模型（如GPT-Live-1.2、Muse Realtime Voice），属于底座大模型中多模态语音模型的产品竞争"
+      }
+    ],
+    "reason": "核心事件为OpenAI、Anthropic、Meta密集发布语音交互产品与语音到语音模型（如GPT-Live-1.2、Muse Realtime Voice），属于底座大模型中多模态语音模型的产品竞争"
   },
   "7efb5a1e533c980654478c60163fb8a6c3746d4836cb3b9f3914e3de400ee9a5": {
     "classified_at": "2026-12-16T12:17:47.060051+00:00",

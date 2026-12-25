@@ -971,6 +971,32 @@
     ],
     "reason": "三星SDI与美国储能开发商签约，自2029年起供应16GWh磷酸铁锂电池，核心对象为锂离子电池的储能供货订单"
   },
+  "e45b67fcbc7782fd356561890a52f761809ca4cb3abc125ad5fa2b1baa0f40b4": {
+    "classified_at": "2026-12-25T06:19:37.744353+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "核心事件是SpaceX拟豪掷2500亿美元采购英伟达AI芯片并推进自建芯片工厂，核心对象为AI芯片"
+      },
+      {
+        "category_id": "C092",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "数据中心"
+        ],
+        "reason": "所购芯片用于SpaceX约200万颗规模的AI数据中心"
+      }
+    ],
+    "reason": "核心事件是SpaceX拟豪掷2500亿美元采购英伟达AI芯片并推进自建芯片工厂，核心对象为AI芯片"
+  },
   "e45c1b46c2f9871234aa958ddacb7ebd987dcf7b2b28ee22681b5acf80e044be": {
     "classified_at": "2026-11-17T08:02:51.047946+00:00",
     "matches": [

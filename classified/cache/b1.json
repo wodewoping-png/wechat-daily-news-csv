@@ -1490,6 +1490,22 @@
     ],
     "reason": "正文核心是宁德时代重卡换电生态发布，固态电池会议为结尾广告信息"
   },
+  "b177da3fb57c077881a1965510a09e1259f678b6b62bb7ea6930a8ed031cee0a": {
+    "classified_at": "2026-12-25T06:14:13.160746+00:00",
+    "matches": [
+      {
+        "category_id": "C087",
+        "confidence": 0.9,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "核心事件为企业级Agent Skill评测方法与工程实践（对照实验、六维评测、Eval Harness与回归测试），属AI软件层工程改进"
+      }
+    ],
+    "reason": "核心事件为企业级Agent Skill评测方法与工程实践（对照实验、六维评测、Eval Harness与回归测试），属AI软件层工程改进"
+  },
   "b178bc2d72631083e3cdf4861afc129c8cfdcb2e9ec7db3b3a431afc55d660ec": {
     "classified_at": "2026-12-06T07:26:58.358087+00:00",
     "matches": [
@@ -2430,6 +2446,11 @@
       }
     ],
     "reason": "核心是Anthropic发布内部AI智能体使用报告，涉及Claude大模型（Opus 4.8/5.5）能力与文本模型升级"
+  },
+  "b1cd03ecda1ecc9a9249e8d2b2d83d07e101c8a3a8bb00fd3de15756a3d5dc1b": {
+    "classified_at": "2026-12-25T06:07:14.477518+00:00",
+    "matches": [],
+    "reason": "跨年科学演讲为科普活动新闻，涉及内容宽泛（天文、气候、深海等），无明确核心产业对象，不匹配框架内分类"
   },
   "b1cf3a183267b21b9ea9c319feb68f882551fd65211869fda95a124257e074e6": {
     "classified_at": "2026-12-22T07:42:30.549363+00:00",

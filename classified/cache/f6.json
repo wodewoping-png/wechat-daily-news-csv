@@ -2682,6 +2682,44 @@
     "matches": [],
     "reason": "核心事件是高校对智慧教室系统（课堂音视频、到课率统计）的情况说明，属教育信息化与校园管理事务，未涉及框架内产业的核心技术对象。"
   },
+  "f6a1180c7cf0dc3a72162dece26eda9e41e2c662f0b357d6ca2257837b12fe6d": {
+    "classified_at": "2026-12-25T07:03:26.631142+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "AI日报主体为底座大模型与智能体进展：OpenAI万级智能体实验与安全审批、Anthropic Claude密码学研究笔记、Meta Muse智能体互通、商汤SenseNova Decision模型开源、Gemini后训练工程"
+      },
+      {
+        "category_id": "C096",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "具身智能",
+          "模型和具身操作系统"
+        ],
+        "reason": "包含Figure AI 400台人形机器人真机大规模训练共享模型及宇树G1-D在汽配工厂调用具身模型作业的具身智能模型进展"
+      },
+      {
+        "category_id": "C104",
+        "confidence": 0.65,
+        "path": [
+          "通用技术",
+          "通信和运输",
+          "物质运输",
+          "航天"
+        ],
+        "reason": "包含SpaceX星舰首次实现助推器与飞船两级完整回收的重要航天事件"
+      }
+    ],
+    "reason": "AI日报主体为底座大模型与智能体进展：OpenAI万级智能体实验与安全审批、Anthropic Claude密码学研究笔记、Meta Muse智能体互通、商汤SenseNova Decision模型开源、Gemini后训练工程"
+  },
   "f6a349fdc0cca155aeed2c63cc715d85f0573113f159f7dade938a91515ec514": {
     "classified_at": "2026-12-20T05:24:33.754184+00:00",
     "matches": [

@@ -481,6 +481,33 @@
     ],
     "reason": "锂电池企业经营新闻（业绩下滑、终止IPO），匹配锂电产业"
   },
+  "a5278cd63c169f92ba8b4ccadf6214c07595fa6c38368f2d4eb5b9608dd767f2": {
+    "classified_at": "2026-12-25T05:59:36.173543+00:00",
+    "matches": [
+      {
+        "category_id": "C088",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "AI4S"
+        ],
+        "reason": "核心主题是人工智能驱动科研范式（AI4S）变革及科研组织模式重塑"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.4,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "以ChatGPT、DeepSeek等文本大模型及科学大模型作为推动科研范式转型的技术基础"
+      }
+    ],
+    "reason": "核心主题是人工智能驱动科研范式（AI4S）变革及科研组织模式重塑"
+  },
   "a528adfea20a9f7d781473de83e8f28e05776f3088d628e37da9671916f86341": {
     "classified_at": "2026-12-13T13:24:41.339388+00:00",
     "matches": [
@@ -644,6 +671,43 @@
       }
     ],
     "reason": "TNO、Perovion与Toyo Seikan三方合作推进钙钛矿太阳能电池产业化，核心为光伏电池技术开发"
+  },
+  "a53218c54f2390db66581288001df95811ffabb8eed27fe87470964e1f575197": {
+    "classified_at": "2026-12-25T06:08:49.433464+00:00",
+    "matches": [
+      {
+        "category_id": "C086",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "多模态模型"
+        ],
+        "reason": "新闻核心为RunningHub平台聚合与首发多款AI视频生成模型（Seedance 2.6、Kling 4.5、HappyWan、自研RH-H3 Infinite视频模型等），视频生成属多模态模型范畴，为主分类。"
+      },
+      {
+        "category_id": "C087",
+        "confidence": 0.65,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "工程改进"
+        ],
+        "reason": "文中重点阐述海马云对开源模型的后训练与工程优化，如H3 Lightning生成提速约12倍、RH Upscale超分、单位视频算力开销降低40%等，属AI工程改进的实质内容，为辅分类。"
+      },
+      {
+        "category_id": "C091",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "海马云全球布局69个计算节点、6 EFLOPS算力池，通过异构GPU池化与渲推一体调度提升算力利用率70%，涉及计算集群资源调度，为支撑低价的次要技术点。"
+      }
+    ],
+    "reason": "新闻核心为RunningHub平台聚合与首发多款AI视频生成模型（Seedance 2.6、Kling 4.5、HappyWan、自研RH-H3 Infinite视频模型等），视频生成属多模态模型范畴，为主分类。"
   },
   "a532ce85bba3843defc1c8765e3a0a5028aae4887069292f38891fa5190a1b5b": {
     "classified_at": "2026-12-17T05:55:35.950503+00:00",
