@@ -272,7 +272,9 @@
       "first": "2026-12-22",
       "kind": "channel",
       "name": "Gartner公司",
-      "status": "exhausted",
+      "observed": "2026-12-24",
+      "resolved": "2026-12-25",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-24"
     },
@@ -428,6 +430,11 @@
             "errors": [],
             "start": "2026-12-16"
           }
+        },
+        {
+          "day": "2026-12-25",
+          "result": "reserved",
+          "run": "51734891621:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -1245,6 +1252,11 @@
             "errors": [],
             "start": "2026-12-21"
           }
+        },
+        {
+          "day": "2026-12-25",
+          "result": "reserved",
+          "run": "51734891621:1"
         }
       ],
       "channel": "wx:MzU3ODUwMDM4Ng==",
@@ -2522,6 +2534,11 @@
             "errors": [],
             "start": "2026-12-21"
           }
+        },
+        {
+          "day": "2026-12-25",
+          "result": "reserved",
+          "run": "51734891621:1"
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
