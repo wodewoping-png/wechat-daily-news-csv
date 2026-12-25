@@ -1094,6 +1094,24 @@
       "threshold": 3,
       "until": "2026-12-23"
     },
+    "channel:wx:MzU0NTE1MTgxNg==:2026-12-18": {
+      "after": "2026-12-18",
+      "attempts": [
+        {
+          "day": "2026-12-25",
+          "result": "reserved",
+          "run": "51783308028:1"
+        }
+      ],
+      "channel": "wx:MzU0NTE1MTgxNg==",
+      "detected": "2026-12-25",
+      "first": "2026-12-25",
+      "kind": "channel",
+      "name": "北京大学能源研究院",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2026-12-27"
+    },
     "channel:wx:MzU2NTEwMTg0OQ==:2026-11-27": {
       "after": "2026-11-27",
       "attempts": [
@@ -1217,6 +1235,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
+    },
+    "channel:wx:MzU2OTczMzI1MQ==:2026-12-21": {
+      "after": "2026-12-21",
+      "attempts": [
+        {
+          "day": "2026-12-25",
+          "result": "reserved",
+          "run": "51783308028:1"
+        }
+      ],
+      "channel": "wx:MzU2OTczMzI1MQ==",
+      "detected": "2026-12-25",
+      "first": "2026-12-25",
+      "kind": "channel",
+      "name": "低碳节能环保技术",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-27"
     },
     "channel:wx:MzU3Mjk1OTQ0Ng==:2026-12-04": {
       "after": "2026-12-04",
