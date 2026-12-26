@@ -2620,9 +2620,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-26",
-          "result": "reserved",
-          "run": "51904677616:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "51904677616:1",
+          "unfiltered_check": {
+            "end": "2026-12-25",
+            "errors": [],
+            "start": "2026-12-21"
+          }
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
@@ -2630,7 +2637,7 @@
       "first": "2026-12-24",
       "kind": "channel",
       "name": "新能见",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-26"
     },
