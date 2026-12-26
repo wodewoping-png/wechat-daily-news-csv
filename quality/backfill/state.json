@@ -507,6 +507,24 @@
       "threshold": 18,
       "until": "2026-12-10"
     },
+    "channel:wx:MzAxMzY0OTYyNA==:2026-12-22": {
+      "after": "2026-12-22",
+      "attempts": [
+        {
+          "day": "2026-12-26",
+          "result": "reserved",
+          "run": "51942545848:1"
+        }
+      ],
+      "channel": "wx:MzAxMzY0OTYyNA==",
+      "detected": "2026-12-26",
+      "first": "2026-12-26",
+      "kind": "channel",
+      "name": "碳加铁",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-28"
+    },
     "channel:wx:MzI0MjcxNDQwNQ==:2026-12-18": {
       "after": "2026-12-18",
       "attempts": [
@@ -2840,6 +2858,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-08"
+    },
+    "channel:wx:MzkyOTIwNzE3Mg==:2026-12-22": {
+      "after": "2026-12-22",
+      "attempts": [
+        {
+          "day": "2026-12-26",
+          "result": "reserved",
+          "run": "51942545848:1"
+        }
+      ],
+      "channel": "wx:MzkyOTIwNzE3Mg==",
+      "detected": "2026-12-26",
+      "first": "2026-12-26",
+      "kind": "channel",
+      "name": "碳中和资料库",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-28"
     },
     "channel:wx:MzkyOTczOTEyMg==:2026-12-10": {
       "after": "2026-12-10",
