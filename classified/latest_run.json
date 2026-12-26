@@ -1,5 +1,6 @@
 {
   "checked_dates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -75,7 +76,7 @@
     "2026-10-13",
     "2026-10-12"
   ],
-  "failed_articles": 0,
+  "failed_articles": 1,
   "model": "glm-5.3-flash",
   "taxonomy_paths": 125,
   "weeks": [
@@ -368,6 +369,38 @@
       },
       "taxonomy_version": "2026-10-16",
       "week": "2026-W51"
+    },
+    {
+      "articles": 4717,
+      "classification_complete": false,
+      "complete": false,
+      "daily_fingerprints": {
+        "2026-12-19": "0667570451eb495fe88bef40906530b149fcb4523670442bb2b07cba886cb6db",
+        "2026-12-20": "e40d2f8ff036f3f416ddabc7de4e9b4736456575c72bc0f2a00b79566e2021d4",
+        "2026-12-21": "f033954bcec04593e6ee7974cd539ddad67be7027e9d4b5232027229cc1383d1",
+        "2026-12-22": "3d026c43ed683c4a18c91f97b2b0940c5233564449d9359e3d2519ef667fda1b",
+        "2026-12-23": "0e14a51d970fe87cfff9587814b78774ccb0f25f03ea289db320ee91aa4ebd98",
+        "2026-12-24": "8fadd28566c97eb3e9644fe77da4788d4aca8e482bfe21bbd6fc2578895f9304",
+        "2026-12-25": "80d31f7d90ba41d81c8b788a701f9626d8059096e6af3325ea5c3dd999048f2e"
+      },
+      "data_complete": true,
+      "end": "2026-12-25",
+      "failed_or_stale_dates": [
+        "2026-12-25"
+      ],
+      "file": "2026-W52.csv",
+      "missing_dates": [],
+      "model": "glm-5.3-flash",
+      "pending_classification_dates": [],
+      "start": "2026-12-19",
+      "statuses": {
+        "不在框架内": 1230,
+        "分类失败": 1,
+        "已分类": 2982,
+        "待复核": 504
+      },
+      "taxonomy_version": "2026-10-16",
+      "week": "2026-W52"
     }
   ]
 }
