@@ -449,7 +449,9 @@
       "first": "2026-12-23",
       "kind": "channel",
       "name": "化学进展",
-      "status": "exhausted",
+      "observed": "2026-12-25",
+      "resolved": "2026-12-26",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-25"
     },
@@ -1115,7 +1117,9 @@
       "first": "2026-12-25",
       "kind": "channel",
       "name": "北京大学能源研究院",
-      "status": "pending",
+      "observed": "2026-12-25",
+      "resolved": "2026-12-26",
+      "status": "recovered",
       "threshold": 6,
       "until": "2026-12-27"
     },
@@ -1264,7 +1268,9 @@
       "first": "2026-12-25",
       "kind": "channel",
       "name": "低碳节能环保技术",
-      "status": "pending",
+      "observed": "2026-12-25",
+      "resolved": "2026-12-26",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-27"
     },
@@ -1328,7 +1334,9 @@
       "first": "2026-12-24",
       "kind": "channel",
       "name": "现代情报",
-      "status": "pending",
+      "observed": "2026-12-25",
+      "resolved": "2026-12-26",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-26"
     },
@@ -2610,6 +2618,11 @@
             "errors": [],
             "start": "2026-12-20"
           }
+        },
+        {
+          "day": "2026-12-26",
+          "result": "reserved",
+          "run": "51904677616:1"
         }
       ],
       "channel": "wx:Mzk5MDYxMTA0OQ==",
