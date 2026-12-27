@@ -306,6 +306,23 @@
     ],
     "reason": "青海光热发展专项规划及塔式/线性菲涅尔光热电站产业深度分析，核心为太阳能光热发电"
   },
+  "621687c063639a9f7fc133d65e8bb84e563d4f08e96e29efb291897527af1f9b": {
+    "classified_at": "2026-12-27T05:50:12.877859+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件为OpenAI、Anthropic、DeepMind等前沿大模型实验室研究人员因AI安全担忧离职，产业对象明确指向大语言模型研发（GPT-4o、Claude等），属文本模型领域的机构人事与安全动态"
+      }
+    ],
+    "reason": "核心事件为OpenAI、Anthropic、DeepMind等前沿大模型实验室研究人员因AI安全担忧离职，产业对象明确指向大语言模型研发（GPT-4o、Claude等），属文本模型领域的机构人事与安全动态"
+  },
   "621821b9fa05a51086f3f2f3047784896623a5d5abce58f9fb35f402b3c638ef": {
     "classified_at": "2026-11-24T10:38:27.583712+00:00",
     "matches": [

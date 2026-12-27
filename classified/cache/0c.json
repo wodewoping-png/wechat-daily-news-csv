@@ -731,6 +731,32 @@
     "matches": [],
     "reason": "核心是美国空军ERAM低成本巡航导弹项目扩展纳入滑翔炸弹的采购计划，属军工弹药装备项目，框架内无对应类目"
   },
+  "0c34cbe26315573f867dad5f220fe78ac9c4a5484f670a59d7190abb87bcad20": {
+    "classified_at": "2026-12-27T05:47:35.897932+00:00",
+    "matches": [
+      {
+        "category_id": "C090",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "文章重点讨论AWS自研Trainium芯片、Nitro及Annapurna Labs体系，以芯片主权巩固AI算力底座"
+      },
+      {
+        "category_id": "C092",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "数据中心"
+        ],
+        "reason": "主线为AWS云计算基础设施的演进，涉及云上AI算力承载、托管服务与Agent时代新底座"
+      }
+    ],
+    "reason": "文章重点讨论AWS自研Trainium芯片、Nitro及Annapurna Labs体系，以芯片主权巩固AI算力底座"
+  },
   "0c35dc02a4624a0e0a2a662e28c4a299223dffb115ca1a88ef49e04d6aa74410": {
     "classified_at": "2026-12-02T21:45:17.395390+00:00",
     "matches": [],

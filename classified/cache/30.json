@@ -2989,6 +2989,43 @@
     ],
     "reason": "核心事件为英伟达推出预制集装箱式AI算力数据中心产品"
   },
+  "30eddfc09c0725b8641b2dddfcd1dcc73f5cc45641fe8aac6c77d1cfa8486aa6": {
+    "classified_at": "2026-12-27T05:53:25.492240+00:00",
+    "matches": [
+      {
+        "category_id": "C092",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "数据中心"
+        ],
+        "reason": "以AI基建为主线，数据中心监管与AI资本开支是行情核心变量之一"
+      },
+      {
+        "category_id": "C090",
+        "confidence": 0.55,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "芯片"
+        ],
+        "reason": "算力芯片（英伟达）发放节奏被视为AI产业中枢，是文中核心硬件对象"
+      },
+      {
+        "category_id": "C085",
+        "confidence": 0.5,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "展望大模型应用验证成为AI行情主线，work agent、大模型能力验证有实质讨论"
+      }
+    ],
+    "reason": "以AI基建为主线，数据中心监管与AI资本开支是行情核心变量之一"
+  },
   "30efd47a42166c24b213602c94cc0a8df7363f617f3b67b609682fd9897575ba": {
     "classified_at": "2026-11-01T11:13:57.965180+00:00",
     "matches": [],

@@ -1,0 +1,17 @@
+{
+  "articles": 403,
+  "complete": true,
+  "date": "2026-12-26",
+  "duplicate_rows": 0,
+  "excluded_rows": 0,
+  "model": "glm-5.3-flash",
+  "output_sha256": "16632f52097e7a22e593c78d482371a0828a7570606925f50d79ce7c25ccd318",
+  "source_fingerprint": "04093d2f5a2b00ae94c3e0e96cfd8765fe77a387bc713edd4b21487386c80927",
+  "source_rows": 403,
+  "statuses": {
+    "不在框架内": 117,
+    "已分类": 234,
+    "待复核": 52
+  },
+  "taxonomy_version": "2026-10-16"
+}
