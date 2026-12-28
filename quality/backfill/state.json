@@ -540,7 +540,9 @@
       "first": "2026-12-26",
       "kind": "channel",
       "name": "碳加铁",
-      "status": "pending",
+      "observed": "2026-12-27",
+      "resolved": "2026-12-28",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-28"
     },
@@ -2904,6 +2906,11 @@
             "errors": [],
             "start": "2026-12-23"
           }
+        },
+        {
+          "day": "2026-12-28",
+          "result": "reserved",
+          "run": "52236958866:1"
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
