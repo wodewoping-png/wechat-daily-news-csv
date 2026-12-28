@@ -2908,9 +2908,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-28",
-          "result": "reserved",
-          "run": "52236958866:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52236958866:1",
+          "unfiltered_check": {
+            "end": "2026-12-27",
+            "errors": [],
+            "start": "2026-12-23"
+          }
         }
       ],
       "channel": "wx:MzkyOTIwNzE3Mg==",
@@ -2918,7 +2925,7 @@
       "first": "2026-12-26",
       "kind": "channel",
       "name": "碳中和资料库",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2026-12-28"
     },
