@@ -1053,6 +1053,24 @@
       "threshold": 3,
       "until": "2026-12-05"
     },
+    "channel:wx:MzIyNzYxNjY3Mg==:2026-12-24": {
+      "after": "2026-12-24",
+      "attempts": [
+        {
+          "day": "2026-12-28",
+          "result": "reserved",
+          "run": "52313361837:1"
+        }
+      ],
+      "channel": "wx:MzIyNzYxNjY3Mg==",
+      "detected": "2026-12-28",
+      "first": "2026-12-28",
+      "kind": "channel",
+      "name": "机工文献",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-30"
+    },
     "channel:wx:MzIzMjAwNzAyOA==:2026-12-04": {
       "after": "2026-12-04",
       "attempts": [
@@ -1445,6 +1463,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-11"
+    },
+    "channel:wx:MzUyMDk5MjA2NQ==:2026-12-24": {
+      "after": "2026-12-24",
+      "attempts": [
+        {
+          "day": "2026-12-28",
+          "result": "reserved",
+          "run": "52313361837:1"
+        }
+      ],
+      "channel": "wx:MzUyMDk5MjA2NQ==",
+      "detected": "2026-12-28",
+      "first": "2026-12-28",
+      "kind": "channel",
+      "name": "The Hydrogen Online",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-30"
     },
     "channel:wx:MzUyMzk5OTg3Ng==:2026-11-21": {
       "after": "2026-11-21",
@@ -2447,6 +2483,24 @@
       "threshold": 3,
       "until": "2026-12-19"
     },
+    "channel:wx:Mzk0MDYwMzI4NA==:2026-12-24": {
+      "after": "2026-12-24",
+      "attempts": [
+        {
+          "day": "2026-12-28",
+          "result": "reserved",
+          "run": "52313361837:1"
+        }
+      ],
+      "channel": "wx:Mzk0MDYwMzI4NA==",
+      "detected": "2026-12-28",
+      "first": "2026-12-28",
+      "kind": "channel",
+      "name": "GFC绿色工厂圈",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-30"
+    },
     "channel:wx:Mzk0NTMxNTMyNA==:2026-10-30": {
       "after": "2026-10-30",
       "attempts": [
@@ -2777,6 +2831,24 @@
       "status": "recovered",
       "threshold": 9,
       "until": "2026-12-06"
+    },
+    "channel:wx:MzkyMDU5OTAyNg==:2026-12-24": {
+      "after": "2026-12-24",
+      "attempts": [
+        {
+          "day": "2026-12-28",
+          "result": "reserved",
+          "run": "52313361837:1"
+        }
+      ],
+      "channel": "wx:MzkyMDU5OTAyNg==",
+      "detected": "2026-12-28",
+      "first": "2026-12-28",
+      "kind": "channel",
+      "name": "智见AGI",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-30"
     },
     "channel:wx:MzkyODY4MzU1Mw==:2026-12-15": {
       "after": "2026-12-15",
