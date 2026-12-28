@@ -1,5 +1,15 @@
 {
   "active": {
+    "wx:MzA5NDEwMzMzMw==|volume_drop": {
+      "account_name": "中国电力知库",
+      "channel_id": "wx:MzA5NDEwMzMzMw==",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
+      "first_detected": "2026-12-27",
+      "key": "wx:MzA5NDEwMzMzMw==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
+    },
     "wx:MzI4NTE0MTI5MQ==|suspected_silence": {
       "account_name": "地热能在线",
       "channel_id": "wx:MzI4NTE0MTI5MQ==",
@@ -11930,6 +11940,18 @@
       "rule": "suspected_silence",
       "severity": "warning",
       "suggested_action": "先核对公众号实际发文，排除节假日/停更；若实际有文章，检查渠道配置与接口并补抓"
+    },
+    {
+      "account_name": "中国电力知库",
+      "channel_id": "wx:MzA5NDEwMzMzMw==",
+      "date": "2026-12-27",
+      "detail": "当天抓到0篇，同类工作日/周末基线中位数3篇；原因待核查",
+      "event": "opened",
+      "first_detected": "2026-12-27",
+      "key": "wx:MzA5NDEwMzMzMw==|volume_drop",
+      "rule": "volume_drop",
+      "severity": "warning",
+      "suggested_action": "对照公众号当天实际发文，核查翻页、去重、时间范围及数据源响应"
     }
   ]
 }
