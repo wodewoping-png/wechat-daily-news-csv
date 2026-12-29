@@ -71,6 +71,24 @@
       "threshold": 8,
       "until": "2026-12-05"
     },
+    "channel:wx:MzA3Njc0NzA0MA==:2026-12-19": {
+      "after": "2026-12-19",
+      "attempts": [
+        {
+          "day": "2026-12-29",
+          "result": "reserved",
+          "run": "52531340091:1"
+        }
+      ],
+      "channel": "wx:MzA3Njc0NzA0MA==",
+      "detected": "2026-12-29",
+      "first": "2026-12-29",
+      "kind": "channel",
+      "name": "数据小魔方",
+      "status": "pending",
+      "threshold": 9,
+      "until": "2026-12-31"
+    },
     "channel:wx:MzA5Mjg4MDczMw==:2026-11-22": {
       "after": "2026-11-22",
       "attempts": [
@@ -277,6 +295,24 @@
       "status": "recovered",
       "threshold": 3,
       "until": "2026-12-24"
+    },
+    "channel:wx:MzA5NjQyNjMxNA==:2026-12-25": {
+      "after": "2026-12-25",
+      "attempts": [
+        {
+          "day": "2026-12-29",
+          "result": "reserved",
+          "run": "52531340091:1"
+        }
+      ],
+      "channel": "wx:MzA5NjQyNjMxNA==",
+      "detected": "2026-12-29",
+      "first": "2026-12-29",
+      "kind": "channel",
+      "name": "Gartner公司",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2026-12-31"
     },
     "channel:wx:MzA5OTcxODQ5Nw==:2026-12-10": {
       "after": "2026-12-10",
