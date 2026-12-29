@@ -1074,7 +1074,9 @@
       "first": "2026-12-28",
       "kind": "channel",
       "name": "机工文献",
-      "status": "pending",
+      "observed": "2026-12-28",
+      "resolved": "2026-12-29",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-30"
     },
@@ -1492,7 +1494,9 @@
       "first": "2026-12-28",
       "kind": "channel",
       "name": "The Hydrogen Online",
-      "status": "pending",
+      "observed": "2026-12-28",
+      "resolved": "2026-12-29",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-30"
     },
@@ -2511,6 +2515,11 @@
             "errors": [],
             "start": "2026-12-25"
           }
+        },
+        {
+          "day": "2026-12-29",
+          "result": "reserved",
+          "run": "52468895760:1"
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -2867,6 +2876,11 @@
             "errors": [],
             "start": "2026-12-25"
           }
+        },
+        {
+          "day": "2026-12-29",
+          "result": "reserved",
+          "run": "52468895760:1"
         }
       ],
       "channel": "wx:MzkyMDU5OTAyNg==",
