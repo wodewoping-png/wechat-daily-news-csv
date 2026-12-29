@@ -3762,6 +3762,11 @@
     ],
     "reason": "核心事件为AI应用公司融资，其LibTV/Liblib业务依托图像与视频生成，文中实质讨论Seedance、Kling等多模态生成模型的价格与竞争格局，为框架内最相关类别"
   },
+  "effa9be81cfbd099125c3caf76ac00ae518e9713434b06520d78b778efe2a70b": {
+    "classified_at": "2026-12-29T07:42:11.137511+00:00",
+    "matches": [],
+    "reason": "核心事件是黑客借助AI工具攻击金融支付端口的安全事件，属网络安全/社会新闻，框架中无对应产业技术类别"
+  },
   "effade036adbbf0b6d192847b96ec8e6d1caa7028f4ae46d1412ef94d7a3c3df": {
     "classified_at": "2026-12-14T14:20:15.220795+00:00",
     "matches": [
