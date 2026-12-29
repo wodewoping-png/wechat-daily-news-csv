@@ -2517,9 +2517,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-29",
-          "result": "reserved",
-          "run": "52468895760:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52468895760:1",
+          "unfiltered_check": {
+            "end": "2026-12-28",
+            "errors": [],
+            "start": "2026-12-25"
+          }
         }
       ],
       "channel": "wx:Mzk0MDYwMzI4NA==",
@@ -2878,9 +2885,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-29",
-          "result": "reserved",
-          "run": "52468895760:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52468895760:1",
+          "unfiltered_check": {
+            "end": "2026-12-28",
+            "errors": [],
+            "start": "2026-12-25"
+          }
         }
       ],
       "channel": "wx:MzkyMDU5OTAyNg==",
