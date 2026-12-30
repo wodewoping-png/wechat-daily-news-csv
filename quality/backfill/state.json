@@ -523,9 +523,16 @@
       "after": "2026-12-26",
       "attempts": [
         {
+          "added": {},
           "day": "2026-12-30",
-          "result": "reserved",
-          "run": "52753552316:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52753552316:1",
+          "unfiltered_check": {
+            "end": "2026-12-29",
+            "errors": [],
+            "start": "2026-12-27"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
