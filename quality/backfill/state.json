@@ -519,6 +519,24 @@
       "threshold": 3,
       "until": "2026-12-25"
     },
+    "channel:wx:MzAwMDE3Njk0OA==:2026-12-26": {
+      "after": "2026-12-26",
+      "attempts": [
+        {
+          "day": "2026-12-30",
+          "result": "reserved",
+          "run": "52753552316:1"
+        }
+      ],
+      "channel": "wx:MzAwMDE3Njk0OA==",
+      "detected": "2026-12-30",
+      "first": "2026-12-30",
+      "kind": "channel",
+      "name": "化学进展",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2027-01-01"
+    },
     "channel:wx:MzAwNTc5OTM3Mg==:2026-11-18": {
       "after": "2026-11-18",
       "attempts": [
