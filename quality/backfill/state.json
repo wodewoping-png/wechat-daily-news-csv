@@ -99,9 +99,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-31",
-          "result": "reserved",
-          "run": "52913253222:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52913253222:1",
+          "unfiltered_check": {
+            "end": "2026-12-30",
+            "errors": [],
+            "start": "2026-12-20"
+          }
         }
       ],
       "channel": "wx:MzA3Njc0NzA0MA==",
@@ -109,7 +116,7 @@
       "first": "2026-12-29",
       "kind": "channel",
       "name": "数据小魔方",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 9,
       "until": "2026-12-31"
     },
@@ -540,9 +547,16 @@
           }
         },
         {
+          "added": {},
           "day": "2026-12-31",
-          "result": "reserved",
-          "run": "52913253222:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "52913253222:1",
+          "unfiltered_check": {
+            "end": "2026-12-30",
+            "errors": [],
+            "start": "2026-12-20"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
