@@ -659,6 +659,24 @@
       "threshold": 3,
       "until": "2026-12-28"
     },
+    "channel:wx:MzAxMzY0OTYyNA==:2026-12-27": {
+      "after": "2026-12-27",
+      "attempts": [
+        {
+          "day": "2026-12-31",
+          "result": "reserved",
+          "run": "52970030112:1"
+        }
+      ],
+      "channel": "wx:MzAxMzY0OTYyNA==",
+      "detected": "2026-12-31",
+      "first": "2026-12-31",
+      "kind": "channel",
+      "name": "碳加铁",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2027-01-02"
+    },
     "channel:wx:MzI0MjcxNDQwNQ==:2026-12-18": {
       "after": "2026-12-18",
       "attempts": [
@@ -2104,6 +2122,24 @@
       "status": "recovered",
       "threshold": 6,
       "until": "2026-12-11"
+    },
+    "channel:wx:Mzg3ODk3MTcwOA==:2026-12-15": {
+      "after": "2026-12-15",
+      "attempts": [
+        {
+          "day": "2026-12-31",
+          "result": "reserved",
+          "run": "52970030112:1"
+        }
+      ],
+      "channel": "wx:Mzg3ODk3MTcwOA==",
+      "detected": "2026-12-31",
+      "first": "2026-12-31",
+      "kind": "channel",
+      "name": "中国国际可再生能源署合作办公室",
+      "status": "pending",
+      "threshold": 15,
+      "until": "2027-01-02"
     },
     "channel:wx:Mzg3OTY0MDk1MQ==:2026-07-24": {
       "after": "2026-07-24",
