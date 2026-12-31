@@ -97,6 +97,11 @@
             "errors": [],
             "start": "2026-12-20"
           }
+        },
+        {
+          "day": "2026-12-31",
+          "result": "reserved",
+          "run": "52913253222:1"
         }
       ],
       "channel": "wx:MzA3Njc0NzA0MA==",
@@ -533,6 +538,11 @@
             "errors": [],
             "start": "2026-12-27"
           }
+        },
+        {
+          "day": "2026-12-31",
+          "result": "reserved",
+          "run": "52913253222:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -1069,7 +1079,9 @@
       "first": "2026-12-08",
       "kind": "channel",
       "name": "先进电池材料",
-      "status": "exhausted",
+      "observed": "2026-12-30",
+      "resolved": "2026-12-31",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-10"
     },
@@ -2637,7 +2649,9 @@
       "first": "2026-12-28",
       "kind": "channel",
       "name": "GFC绿色工厂圈",
-      "status": "exhausted",
+      "observed": "2026-12-30",
+      "resolved": "2026-12-31",
+      "status": "recovered",
       "threshold": 3,
       "until": "2026-12-30"
     },
