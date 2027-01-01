@@ -2324,6 +2324,34 @@
     "matches": [],
     "reason": "俄乌外交谈判与访俄邀请新闻，无框架内产业对象"
   },
+  "c0b3ad11dde8b0f6f8cb1b5011833e9027fb90fe6535ecd6507d5670af4cd0ff": {
+    "classified_at": "2027-01-01T06:56:16.537095+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心对象为基于DeepSeek底座大模型的行业解决方案，DeepSeek属文本大模型"
+      },
+      {
+        "category_id": "C051",
+        "confidence": 0.4,
+        "path": [
+          "零碳产业",
+          "物质循环",
+          "资源获取",
+          "种植养殖技术"
+        ],
+        "reason": "应用场景为农业农村行业，但内容仅为PPT标题，证据较薄"
+      }
+    ],
+    "reason": "核心对象为基于DeepSeek底座大模型的行业解决方案，DeepSeek属文本大模型"
+  },
   "c0b50fcf74c22d74590841c69d73eed7afd65ea7e940f378f1cdb322530aebec": {
     "classified_at": "2026-12-20T05:22:05.134940+00:00",
     "matches": [

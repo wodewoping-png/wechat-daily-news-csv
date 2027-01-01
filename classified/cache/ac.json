@@ -2751,6 +2751,43 @@
     ],
     "reason": "液冷技术作为AI数据中心散热底座，制冷散热为主，数据中心为辅"
   },
+  "acb83e8a0a0b38de0d7dbe2c7dd8a44f5fcbaa12c6427f915254f52d690281e2": {
+    "classified_at": "2027-01-01T07:18:47.457858+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.75,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件是SpaceX被指蒸馏Claude训练Grok文本大模型的争议及马斯克回应"
+      },
+      {
+        "category_id": "C091",
+        "confidence": 0.7,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "计算集群"
+        ],
+        "reason": "围绕Colossus 2集群及超120万颗GPU算力规模展开，是事件的另一核心对象"
+      },
+      {
+        "category_id": "C092",
+        "confidence": 0.6,
+        "path": [
+          "AI与智能科技",
+          "AI硬件层",
+          "数据中心"
+        ],
+        "reason": "涉及SpaceX向Anthropic出租数据中心算力及配套电力散热基础设施建设"
+      }
+    ],
+    "reason": "核心事件是SpaceX被指蒸馏Claude训练Grok文本大模型的争议及马斯克回应"
+  },
   "acbb537b8de1edefe8481714cdcd7f9d084af38dd5dfcf771421e44671cc6dec": {
     "classified_at": "2026-11-29T07:21:56.515158+00:00",
     "matches": [],

@@ -1757,6 +1757,23 @@
     ],
     "reason": "核心成果为RuCr异质双原子电催化剂的设计与稳定机制，属催化材料研究"
   },
+  "587cf80ff5faa417465bc7bbb5fe631edbeafa8c1f87322f9e3cc41362ebc619": {
+    "classified_at": "2027-01-01T07:49:19.679492+00:00",
+    "matches": [
+      {
+        "category_id": "C085",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "AI软件层",
+          "底座大模型",
+          "文本模型"
+        ],
+        "reason": "核心事件围绕Anthropic文本大模型（Claude）被SpaceX用于训练Grok聊天机器人并切断访问权限，属于文本大模型领域的产业事件"
+      }
+    ],
+    "reason": "核心事件围绕Anthropic文本大模型（Claude）被SpaceX用于训练Grok聊天机器人并切断访问权限，属于文本大模型领域的产业事件"
+  },
   "587f3725876385ec7741ce64c62ec2c97cd232dc7c299ebab58ab71c5bc17aff": {
     "classified_at": "2026-12-05T07:53:20.389637+00:00",
     "matches": [],
@@ -2068,6 +2085,11 @@
     "classified_at": "2026-11-04T15:04:13.097398+00:00",
     "matches": [],
     "reason": "新闻为南网储能董事长因退休年龄辞职的人事变动公告，未涉及储能技术、项目或产业实质内容，不满足匹配条件"
+  },
+  "58a8f3d7d0df63735b2a1722edf22d2f84aefda3a4d1b6a19cb029304acb1a8f": {
+    "classified_at": "2027-01-01T07:23:34.893148+00:00",
+    "matches": [],
+    "reason": "内容为Nature文献合集电子书与测试服务的推广广告，无具体产业事件或技术进展"
   },
   "58ab5826aca19e30460b72e23cec9fa7656f8f6db57a7c8d237d8028044217fc": {
     "classified_at": "2026-10-19T13:41:18.186998+00:00",
