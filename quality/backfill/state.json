@@ -559,9 +559,16 @@
           }
         },
         {
+          "added": {},
           "day": "2027-01-01",
-          "result": "reserved",
-          "run": "53102036371:1"
+          "errors": [],
+          "result": "no_match",
+          "run": "53102036371:1",
+          "unfiltered_check": {
+            "end": "2026-12-31",
+            "errors": [],
+            "start": "2026-12-27"
+          }
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -569,7 +576,7 @@
       "first": "2026-12-30",
       "kind": "channel",
       "name": "化学进展",
-      "status": "pending",
+      "status": "exhausted",
       "threshold": 3,
       "until": "2027-01-01"
     },
