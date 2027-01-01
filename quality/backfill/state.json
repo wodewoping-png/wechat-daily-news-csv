@@ -393,6 +393,24 @@
       "threshold": 6,
       "until": "2026-12-19"
     },
+    "channel:wx:MzA5OTcxODQ5Nw==:2026-12-25": {
+      "after": "2026-12-25",
+      "attempts": [
+        {
+          "day": "2027-01-01",
+          "result": "reserved",
+          "run": "53146343629:1"
+        }
+      ],
+      "channel": "wx:MzA5OTcxODQ5Nw==",
+      "detected": "2027-01-01",
+      "first": "2027-01-01",
+      "kind": "channel",
+      "name": "空天信息",
+      "status": "pending",
+      "threshold": 6,
+      "until": "2027-01-03"
+    },
     "channel:wx:MzAwMDE3Njk0OA==:2026-11-26": {
       "after": "2026-11-26",
       "attempts": [
