@@ -557,6 +557,11 @@
             "errors": [],
             "start": "2026-12-20"
           }
+        },
+        {
+          "day": "2027-01-01",
+          "result": "reserved",
+          "run": "53102036371:1"
         }
       ],
       "channel": "wx:MzAwMDE3Njk0OA==",
@@ -680,7 +685,9 @@
       "first": "2026-12-31",
       "kind": "channel",
       "name": "碳加铁",
-      "status": "pending",
+      "observed": "2026-12-31",
+      "resolved": "2027-01-01",
+      "status": "recovered",
       "threshold": 3,
       "until": "2027-01-02"
     },
@@ -2151,7 +2158,9 @@
       "first": "2026-12-31",
       "kind": "channel",
       "name": "中国国际可再生能源署合作办公室",
-      "status": "pending",
+      "observed": "2026-12-31",
+      "resolved": "2027-01-01",
+      "status": "recovered",
       "threshold": 15,
       "until": "2027-01-02"
     },
