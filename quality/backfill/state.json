@@ -356,6 +356,24 @@
       "threshold": 3,
       "until": "2026-12-31"
     },
+    "channel:wx:MzA5NjQyNjMxNA==:2026-12-29": {
+      "after": "2026-12-29",
+      "attempts": [
+        {
+          "day": "2027-01-02",
+          "result": "reserved",
+          "run": "53295824640:1"
+        }
+      ],
+      "channel": "wx:MzA5NjQyNjMxNA==",
+      "detected": "2027-01-02",
+      "first": "2027-01-02",
+      "kind": "channel",
+      "name": "Gartner公司",
+      "status": "pending",
+      "threshold": 3,
+      "until": "2027-01-04"
+    },
     "channel:wx:MzA5OTcxODQ5Nw==:2026-12-10": {
       "after": "2026-12-10",
       "attempts": [
