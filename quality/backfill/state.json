@@ -116,7 +116,9 @@
       "first": "2026-12-29",
       "kind": "channel",
       "name": "数据小魔方",
-      "status": "exhausted",
+      "observed": "2027-01-01",
+      "resolved": "2027-01-02",
+      "status": "recovered",
       "threshold": 9,
       "until": "2026-12-31"
     },
@@ -414,7 +416,9 @@
       "first": "2027-01-01",
       "kind": "channel",
       "name": "空天信息",
-      "status": "pending",
+      "observed": "2027-01-01",
+      "resolved": "2027-01-02",
+      "status": "recovered",
       "threshold": 6,
       "until": "2027-01-03"
     },
@@ -601,7 +605,9 @@
       "first": "2026-12-30",
       "kind": "channel",
       "name": "化学进展",
-      "status": "exhausted",
+      "observed": "2027-01-01",
+      "resolved": "2027-01-02",
+      "status": "recovered",
       "threshold": 3,
       "until": "2027-01-01"
     },
