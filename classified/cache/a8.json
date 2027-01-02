@@ -3922,6 +3922,32 @@
     ],
     "reason": "粤芯半导体上市及广东国资持续投入，核心产业对象为12英寸晶圆制造及半导体产业链建设"
   },
+  "a8e83404dc0cb0734e0c4c870a66b88cab3eaf23fdcddee34c1e550df7a89191": {
+    "classified_at": "2027-01-02T06:36:49.905135+00:00",
+    "matches": [
+      {
+        "category_id": "C096",
+        "confidence": 0.85,
+        "path": [
+          "AI与智能科技",
+          "具身智能",
+          "模型和具身操作系统"
+        ],
+        "reason": "核心是Optimus人形机器人的全自主决策、机载AI感知与Optimus Academy自学习训练机制，属具身智能模型与操作系统层面"
+      },
+      {
+        "category_id": "C097",
+        "confidence": 0.8,
+        "path": [
+          "AI与智能科技",
+          "具身智能",
+          "硬件和控制"
+        ],
+        "reason": "实测展示机器人纯视觉传感、运动控制、手部精细操作与容错自愈等硬件和控制能力"
+      }
+    ],
+    "reason": "核心是Optimus人形机器人的全自主决策、机载AI感知与Optimus Academy自学习训练机制，属具身智能模型与操作系统层面"
+  },
   "a8ea78517882e5f718fa5a4606a6302fc10ade49e92e1fe575de21ca1d9ac6d2": {
     "classified_at": "2026-12-12T15:10:32.888051+00:00",
     "matches": [

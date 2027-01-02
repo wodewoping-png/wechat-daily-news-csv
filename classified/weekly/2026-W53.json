@@ -19,17 +19,13 @@
   "file": "2026-W53.csv",
   "missing_dates": [],
   "model": "glm-5.3-flash",
-  "pending_classification_dates": [
-    "2026-12-31",
-    "2027-01-01"
-  ],
+  "pending_classification_dates": [],
   "start": "2026-12-26",
   "statuses": {
-    "不在框架内": 1127,
+    "不在框架内": 1296,
     "分类失败": 2,
-    "已分类": 2265,
-    "待分类": 410,
-    "待复核": 408
+    "已分类": 2464,
+    "待复核": 450
   },
   "taxonomy_version": "2026-10-16",
   "week": "2026-W53"
